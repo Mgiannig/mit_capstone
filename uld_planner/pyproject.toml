@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uld-planner"
+version = "0.1.0"
+description = "Decision support prototype for air cargo ULD build up of flowers and blueberries (MIT GCLOG capstone, Elite Flower)."
+readme = "README.md"
+requires-python = ">=3.10"
+# Core: what the HTTP API needs (kept small for the Vercel function bundle).
+dependencies = [
+    "numpy>=1.24",
+    "pulp>=2.8,<3",
+    "highspy>=1.5",
+    "fastapi>=0.100",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+# Sponsor data pipeline, experiments and figures (command line only).
+analysis = ["pandas>=2.0", "openpyxl>=3.1", "matplotlib>=3.7"]
+# Local server for "python -m uld_planner serve".
+server = ["uvicorn>=0.22"]
+dev = ["pytest>=7", "httpx>=0.24"]
+gurobi = ["gurobipy>=11"]
+
+[project.scripts]
+uld-planner = "uld_planner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+uld_planner = ["py.typed"]
+
+[tool.vercel]
+# Root app.py exposes the FastAPI instance of uld_planner.api.
+entrypoint = "app:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

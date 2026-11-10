@@ -1,0 +1,8 @@
+# Never upload the virtual environment, caches or results derived from the sponsor's records.
+.venv/
+.cache/
+outputs/
+tests/
+.pytest_cache/
+__pycache__/
+*.egg-info/

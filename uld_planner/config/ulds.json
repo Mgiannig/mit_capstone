@@ -1,0 +1,108 @@
+{
+  "_note": "Lengths in cm, weights in kg. 'status' is 'reference' when the shape and limits come from cited public sources and 'assumption' when a value was chosen by the team and must be confirmed with the sponsor or the airline. 'max_gross_kg' is the ULD's own rating; the binding limit on the aircraft is the position limit in config/aircraft/*.json. Usable length and width exclude a 2.5 cm lashing rim on each side of the pallet base (assumption, not stated by any source; Amerijet's drawings imply 1 to 3 cm). Heights are taken from the top of the pallet base; no source states whether the published heights start at the floor or at the base (gap). Sources are in research/767_capacity/03_uld_contours.md.",
+  "ulds": [
+    {
+      "code": "PAG_MD767",
+      "name": "PAG pallet 88x125 in, B767F main deck side by side contour (96 in)",
+      "base_length": 317.5,
+      "base_width": 223.5,
+      "rim": 2.5,
+      "height": 243.8,
+      "profile": {
+        "side": "right",
+        "points": [[108.4, 223.5], [157.5, 200.9], [207.7, 162.3], [243.8, 116.3]],
+        "_points": "[height, width from the inboard edge] break points of the outboard side"
+      },
+      "max_gross_kg": 6804.0,
+      "tare_kg": 105.0,
+      "deck": "main",
+      "status": "reference",
+      "source": "Base 88x125 in: Boeing (2003d) TBC-LL-0037F. Side by side contour of the 767 freighter, only the outboard side tapers: full 223.5 cm width up to 108.4 cm, 200.9 cm at 157.5 cm, 162.3 cm at 207.7 cm, 116.3 cm at the 243.8 cm (96 in) top, Avianca Cargo (n.d.) contour drawing; Amerijet (2024) and ANA Cargo (2019) agree within 1 to 2 in; 96 in build height also in Boeing (2008) and Cargojet (2021). Rating 6,804 kg (A7 load case): VRR (n.d.); tare 105 kg: Boeing (2003d). Built for the right hand side; positions on the left side are mirror images."
+    },
+    {
+      "code": "PAG_MD767_END",
+      "name": "PAG pallet 88x125 in loaded across the aircraft at the nose or tail of the B767F main deck",
+      "base_length": 317.5,
+      "base_width": 223.5,
+      "rim": 2.5,
+      "height": 200.7,
+      "chamfers": [
+        {"axis": "x", "side": "front", "from_z": 109.2, "inset": 63.5},
+        {"axis": "x", "side": "back", "from_z": 109.2, "inset": 63.5}
+      ],
+      "max_gross_kg": 6804.0,
+      "tare_kg": 105.0,
+      "deck": "main",
+      "status": "assumption",
+      "source": "Amerijet (2024) 767-300 BDSF positions A1 and A13: 311 cm usable across the aircraft (the 125 in side) up to 109.2 cm, narrowing on both sides to 184 cm at the top; 200.7 cm (79 in) at A13, 193 cm (76 in) at A1 (position height limit). Boeing (2008): forward and aft positions reduced to 79 in. The drawing shows a curve; a straight chamfer of 63.5 cm per side between 109.2 cm and the top is a team simplification. Rating and tare as PAG_MD767."
+    },
+    {
+      "code": "PMC_MD767",
+      "name": "PMC pallet 96x125 in, B767F main deck centerline position (96 in)",
+      "base_length": 317.5,
+      "base_width": 243.8,
+      "rim": 2.5,
+      "height": 243.8,
+      "max_gross_kg": 6804.0,
+      "tare_kg": 120.0,
+      "deck": "main",
+      "status": "reference",
+      "source": "Base 125x96 in and tare 120 kg: Boeing (2003f) TBC-LL-0043F. A PMC is not loaded side by side on the 767F; on the 11 centerline positions the envelope is 244 cm high and 237.5 cm wide, drawn rectangular (Amerijet 2024, configuration C). Rating 6,804 kg: VRR (n.d.). Not part of the side by side layout in config/aircraft/b767-300f.json."
+    },
+    {
+      "code": "PMC_LD",
+      "name": "PMC pallet 96x125 in, B767 lower deck (64 in)",
+      "base_length": 317.5,
+      "base_width": 243.8,
+      "rim": 2.5,
+      "height": 162.6,
+      "max_gross_kg": 6804.0,
+      "tare_kg": 120.0,
+      "deck": "lower",
+      "status": "reference",
+      "source": "64 in (162.6 cm) build height: Boeing (2008), Amerijet (2024), ANA Cargo (2019). Boeing (2008) and ANA (2019) draw the 767 lower deck pallet as a rectangular build 96 in across the aircraft, with no chamfer. Base and tare: Boeing (2003f). Rating 6,804 kg: VRR (n.d.); the position limit (5,102.91 kg) is in the aircraft file."
+    },
+    {
+      "code": "DPE_LD2",
+      "name": "LD2 container (DPE), B767 lower deck",
+      "base_length": 153.4,
+      "base_width": 156.2,
+      "rim": 0.0,
+      "height": 162.6,
+      "base_bevel": {"side": "right", "floor_width": 119.4, "to_z": 42.2},
+      "max_gross_kg": 1225.0,
+      "tare_kg": 92.0,
+      "deck": "lower",
+      "status": "assumption",
+      "source": "Base 119.4 cm (47 in), overall width 156.2 cm (61.5 in), depth 153.4 cm (60.4 in), height 162.6 cm (64 in), 1,225 kg, tare 92 kg: Boeing (2003a) TBC-LL-0033F. The height of the angled side is not published; 42.2 cm assumes that an unlabeled 47.4 in vertical dimension on Cargojet's (2021) LD2 drawing is the straight upper part of that side (low confidence)."
+    },
+    {
+      "code": "DQF_LD8",
+      "name": "LD8 container (DQF), B767 lower deck",
+      "base_length": 153.4,
+      "base_width": 317.5,
+      "rim": 0.0,
+      "height": 162.6,
+      "base_bevel": {"side": "both", "floor_width": 243.8, "to_z": 42.2},
+      "max_gross_kg": 2450.0,
+      "tare_kg": 127.0,
+      "deck": "lower",
+      "status": "assumption",
+      "source": "Base 243.8 cm (96 in), overall width 317.5 cm (125 in), depth 153.4 cm (60.4 in), height 162.6 cm (64 in), angled at both lower sides, 2,450 kg, tare 127 kg: Boeing (2003h) TBC-LL-0039F. The height of the angled sides is not published; the 42.2 cm of DPE_LD2 is reused (assumption)."
+    },
+    {
+      "code": "AKE_LD3",
+      "name": "LD3 container (AKE), wide body lower deck",
+      "base_length": 153.4,
+      "base_width": 200.7,
+      "rim": 0.0,
+      "height": 162.6,
+      "base_bevel": {"side": "right", "floor_width": 156.2, "to_z": 114.0},
+      "max_gross_kg": 1588.0,
+      "tare_kg": 80.0,
+      "deck": "lower",
+      "status": "assumption",
+      "source": "Commonly published LD3 dimensions (base 156.2 cm, overall width 200.7 cm, depth 153.4 cm, height 162.6 cm, 1,588 kg). Bevel height and tare are assumptions. The 767 lower deck takes LD2 and LD8, not LD3 (Boeing, 2008); kept for other aircraft."
+    }
+  ]
+}

@@ -1,0 +1,789 @@
+{
+  "code": "B767-300F",
+  "name": "Boeing 767-300 freighter, 24 main deck positions (configuration A) and a 4 pallet plus 7 LD8 lower deck",
+  "illustrative": true,
+  "_note": "Built from public sources (research/767_capacity, notes 01 to 04), not from the weight and balance manual of the carrier that flies the sponsor's cargo. Arms are meters aft of the leading edge of the mean aerodynamic chord (LEMAC), positive aft, so that arms and %MAC limits share one origin. Where sources disagree on a weight limit the lower value is used. Replace with the carrier's AHM560 values before operational use.",
+  "payload_kg": 53000.0,
+  "payload_source": "Sponsor statement, N. Montoya (Elite packaging), meeting of 20 October 2026: a 767 carries 53 tons physical and 57 tons volumetric. Consistent with Boeing (2008) revenue payload of 53,660 kg (767-300F) and 52,625 kg (767-300BCF).",
+  "max_volumetric_kg": 57000.0,
+  "volumetric_divisor_cm3_per_kg": 6000.0,
+  "divisor_source": "Standard air freight divisor; consistent with the seven fully dimensioned waybills (team analysis, 16 September 2026) and with the volume regression on 264 waybills (29 October 2026).",
+  "position_source": "Main deck configuration A, 24 positions of 88x125 in, 22 side by side plus A1 and A13 loaded across the aircraft: Boeing (2008), Amerijet (2024, 767-300 BDSF), Cargojet (2021). Height limits A1 193 cm and A13 200 cm for netted pallets: Amerijet (2024). Lower deck 4 forward 96x125 in pallets and 7 aft LD8 rows: Wolfová (2026) and the Atlas Air 767-300BCF loadsheet in NTSB docket DCA19MA086; Boeing (2008) gives 4 pallets plus 14 LD2 for the BCF, the same space. The factory 767-300F lower deck (7 pallets plus 2 LD2) has no public arms for its aft positions.",
+  "arm_source": "Balance arms per position: Wolfová (2026) Table 1, citing Boeing's Loading Schedule Substantiation, converted to meters aft of LEMAC (balance arm 913.2 in); consistent with the Atlas Air 3591 loadsheet (NTSB docket DCA19MA086). Lateral arm 1.138 m (44.8 in) for side by side pallets: Wolfová (2026). MAC 237.5 in (6.0325 m): FAA TCDS A1NM Rev. 41.",
+  "weight_limit_source": "Position limits, lower value of Wolfová (2026, Boeing LSS) and Amerijet (2024, 767-300 BDSF): side by side 3,429.16 kg, row 6 3,701 kg, row 7 4,626.64 kg, A1 2,072 kg, A13 1,975 kg, lower deck pallets 5,102 kg, LD8 rows 2,448 kg. Row limits (left plus right) 4,853 kg and 6,803 kg for row 7: both sources. Zone and cumulative limits: Wolfová (2026) Tables 7 and 8 (secondary). The within row asymmetry table of Boeing's LSS is not modeled; the row and position limits are.",
+  "cg_source": "Cargo center of gravity kept between 7% MAC (0.422 m aft of LEMAC) and 35% MAC (2.111 m), the limits printed on the Atlas Air 3591 loadsheet (NTSB docket DCA19MA086, one flight at light weights), and steered to 27% MAC (1.629 m), the operator target for lowest fuel burn reported by Wolfová (2026). Applying aircraft %MAC limits to the cargo alone treats the operating empty weight and fuel as balanced at the target, a team assumption: their arms for the sponsor's aircraft are not public.",
+  "lateral_source": "Maximum lateral imbalance 2,000,000 in lb (23,042 kg m): Atlas Air 3591 loadsheet (NTSB docket DCA19MA086); same value in Wolfová (2026).",
+  "cg_target_arm_m": 1.629,
+  "cg_fwd_limit_arm_m": 0.422,
+  "cg_aft_limit_arm_m": 2.111,
+  "lateral_imbalance_max_kg_m": 23042.0,
+  "positions": [
+    {
+      "id": "A1",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767_END"
+      ],
+      "arm_m": -18.039,
+      "lat_m": 0.0,
+      "max_kg": 2072.0,
+      "max_height": 193.0
+    },
+    {
+      "id": "A2L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -15.309,
+      "lat_m": -1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A2R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -15.309,
+      "lat_m": 1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A3L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -12.057,
+      "lat_m": -1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A3R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -12.057,
+      "lat_m": 1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A4L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -8.806,
+      "lat_m": -1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A4R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -8.806,
+      "lat_m": 1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A5L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -5.606,
+      "lat_m": -1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A5R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -5.606,
+      "lat_m": 1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A6L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -2.405,
+      "lat_m": -1.138,
+      "max_kg": 3701.0,
+      "max_height": null
+    },
+    {
+      "id": "A6R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": -2.405,
+      "lat_m": 1.138,
+      "max_kg": 3701.0,
+      "max_height": null
+    },
+    {
+      "id": "A7L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 0.795,
+      "lat_m": -1.138,
+      "max_kg": 4626.64,
+      "max_height": null
+    },
+    {
+      "id": "A7R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 0.795,
+      "lat_m": 1.138,
+      "max_kg": 4626.64,
+      "max_height": null
+    },
+    {
+      "id": "A8L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 3.995,
+      "lat_m": -1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A8R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 3.995,
+      "lat_m": 1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A9L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 7.196,
+      "lat_m": -1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A9R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 7.196,
+      "lat_m": 1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A10L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 10.396,
+      "lat_m": -1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A10R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 10.396,
+      "lat_m": 1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A11L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 13.597,
+      "lat_m": -1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A11R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 13.597,
+      "lat_m": 1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A12L",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 16.797,
+      "lat_m": -1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A12R",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767"
+      ],
+      "arm_m": 16.797,
+      "lat_m": 1.138,
+      "max_kg": 3429.16,
+      "max_height": null
+    },
+    {
+      "id": "A13",
+      "deck": "main",
+      "uld_types": [
+        "PAG_MD767_END"
+      ],
+      "arm_m": 19.528,
+      "lat_m": 0.0,
+      "max_kg": 1975.0,
+      "max_height": 200.0
+    },
+    {
+      "id": "11P",
+      "deck": "lower",
+      "uld_types": [
+        "PMC_LD"
+      ],
+      "arm_m": -15.613,
+      "lat_m": 0.0,
+      "max_kg": 5102.0,
+      "max_height": null
+    },
+    {
+      "id": "12P",
+      "deck": "lower",
+      "uld_types": [
+        "PMC_LD"
+      ],
+      "arm_m": -12.349,
+      "lat_m": 0.0,
+      "max_kg": 5102.0,
+      "max_height": null
+    },
+    {
+      "id": "21P",
+      "deck": "lower",
+      "uld_types": [
+        "PMC_LD"
+      ],
+      "arm_m": -9.144,
+      "lat_m": 0.0,
+      "max_kg": 5102.0,
+      "max_height": null
+    },
+    {
+      "id": "22P",
+      "deck": "lower",
+      "uld_types": [
+        "PMC_LD"
+      ],
+      "arm_m": -5.944,
+      "lat_m": 0.0,
+      "max_kg": 5102.0,
+      "max_height": null
+    },
+    {
+      "id": "31",
+      "deck": "lower",
+      "uld_types": [
+        "DQF_LD8"
+      ],
+      "arm_m": 5.624,
+      "lat_m": 0.0,
+      "max_kg": 2448.0,
+      "max_height": null
+    },
+    {
+      "id": "32",
+      "deck": "lower",
+      "uld_types": [
+        "DQF_LD8"
+      ],
+      "arm_m": 7.163,
+      "lat_m": 0.0,
+      "max_kg": 2448.0,
+      "max_height": null
+    },
+    {
+      "id": "33",
+      "deck": "lower",
+      "uld_types": [
+        "DQF_LD8"
+      ],
+      "arm_m": 8.702,
+      "lat_m": 0.0,
+      "max_kg": 2448.0,
+      "max_height": null
+    },
+    {
+      "id": "34",
+      "deck": "lower",
+      "uld_types": [
+        "DQF_LD8"
+      ],
+      "arm_m": 10.241,
+      "lat_m": 0.0,
+      "max_kg": 2448.0,
+      "max_height": null
+    },
+    {
+      "id": "41",
+      "deck": "lower",
+      "uld_types": [
+        "DQF_LD8"
+      ],
+      "arm_m": 11.781,
+      "lat_m": 0.0,
+      "max_kg": 2448.0,
+      "max_height": null
+    },
+    {
+      "id": "42",
+      "deck": "lower",
+      "uld_types": [
+        "DQF_LD8"
+      ],
+      "arm_m": 13.381,
+      "lat_m": 0.0,
+      "max_kg": 2448.0,
+      "max_height": null
+    },
+    {
+      "id": "43",
+      "deck": "lower",
+      "uld_types": [
+        "DQF_LD8"
+      ],
+      "arm_m": 14.996,
+      "lat_m": 0.0,
+      "max_kg": 2448.0,
+      "max_height": null
+    }
+  ],
+  "group_limits": [
+    {
+      "name": "row A2 (left plus right)",
+      "positions": [
+        "A2L",
+        "A2R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "row A3 (left plus right)",
+      "positions": [
+        "A3L",
+        "A3R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "row A4 (left plus right)",
+      "positions": [
+        "A4L",
+        "A4R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "row A5 (left plus right)",
+      "positions": [
+        "A5L",
+        "A5R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "row A6 (left plus right)",
+      "positions": [
+        "A6L",
+        "A6R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "row A7 (left plus right)",
+      "positions": [
+        "A7L",
+        "A7R"
+      ],
+      "max_kg": 6803.0
+    },
+    {
+      "name": "row A8 (left plus right)",
+      "positions": [
+        "A8L",
+        "A8R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "row A9 (left plus right)",
+      "positions": [
+        "A9L",
+        "A9R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "row A10 (left plus right)",
+      "positions": [
+        "A10L",
+        "A10R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "row A11 (left plus right)",
+      "positions": [
+        "A11L",
+        "A11R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "row A12 (left plus right)",
+      "positions": [
+        "A12L",
+        "A12R"
+      ],
+      "max_kg": 4853.0
+    },
+    {
+      "name": "zone A1",
+      "positions": [
+        "A1"
+      ],
+      "max_kg": 2072.0
+    },
+    {
+      "name": "zone A2",
+      "positions": [
+        "A2L",
+        "A2R",
+        "11P"
+      ],
+      "max_kg": 8001.0
+    },
+    {
+      "name": "zone A3",
+      "positions": [
+        "A3L",
+        "A3R",
+        "12P"
+      ],
+      "max_kg": 8001.0
+    },
+    {
+      "name": "zone A4",
+      "positions": [
+        "A4L",
+        "A4R",
+        "21P"
+      ],
+      "max_kg": 8001.0
+    },
+    {
+      "name": "zone A5",
+      "positions": [
+        "A5L",
+        "A5R",
+        "22P"
+      ],
+      "max_kg": 8001.0
+    },
+    {
+      "name": "zone A6",
+      "positions": [
+        "A6L",
+        "A6R"
+      ],
+      "max_kg": 4851.0
+    },
+    {
+      "name": "zone A7",
+      "positions": [
+        "A7L",
+        "A7R"
+      ],
+      "max_kg": 6854.0
+    },
+    {
+      "name": "zone A8",
+      "positions": [
+        "A8L",
+        "A8R"
+      ],
+      "max_kg": 5600.0
+    },
+    {
+      "name": "zone A9",
+      "positions": [
+        "A9L",
+        "A9R",
+        "31",
+        "32"
+      ],
+      "max_kg": 7871.0
+    },
+    {
+      "name": "zone A10",
+      "positions": [
+        "A10L",
+        "A10R",
+        "33",
+        "34",
+        "41"
+      ],
+      "max_kg": 9381.0
+    },
+    {
+      "name": "zone A11",
+      "positions": [
+        "A11L",
+        "A11R",
+        "42",
+        "43"
+      ],
+      "max_kg": 7871.0
+    },
+    {
+      "name": "zone A12",
+      "positions": [
+        "A12L",
+        "A12R"
+      ],
+      "max_kg": 6739.0
+    },
+    {
+      "name": "zone A13",
+      "positions": [
+        "A13"
+      ],
+      "max_kg": 1975.0
+    },
+    {
+      "name": "cumulative nose to A1",
+      "positions": [
+        "A1"
+      ],
+      "max_kg": 2072.0
+    },
+    {
+      "name": "cumulative nose to A2",
+      "positions": [
+        "A1",
+        "A2L",
+        "A2R",
+        "11P"
+      ],
+      "max_kg": 10147.0
+    },
+    {
+      "name": "cumulative nose to A3",
+      "positions": [
+        "A1",
+        "A2L",
+        "A2R",
+        "11P",
+        "A3L",
+        "A3R",
+        "12P"
+      ],
+      "max_kg": 18416.0
+    },
+    {
+      "name": "cumulative nose to A4",
+      "positions": [
+        "A1",
+        "A2L",
+        "A2R",
+        "11P",
+        "A3L",
+        "A3R",
+        "12P",
+        "A4L",
+        "A4R",
+        "21P"
+      ],
+      "max_kg": 26563.0
+    },
+    {
+      "name": "cumulative nose to A5",
+      "positions": [
+        "A1",
+        "A2L",
+        "A2R",
+        "11P",
+        "A3L",
+        "A3R",
+        "12P",
+        "A4L",
+        "A4R",
+        "21P",
+        "A5L",
+        "A5R",
+        "22P"
+      ],
+      "max_kg": 34179.0
+    },
+    {
+      "name": "cumulative nose to A6",
+      "positions": [
+        "A1",
+        "A2L",
+        "A2R",
+        "11P",
+        "A3L",
+        "A3R",
+        "12P",
+        "A4L",
+        "A4R",
+        "21P",
+        "A5L",
+        "A5R",
+        "22P",
+        "A6L",
+        "A6R"
+      ],
+      "max_kg": 40430.0
+    },
+    {
+      "name": "cumulative tail to A13",
+      "positions": [
+        "A13"
+      ],
+      "max_kg": 1975.0
+    },
+    {
+      "name": "cumulative tail to A12",
+      "positions": [
+        "A13",
+        "A12L",
+        "A12R"
+      ],
+      "max_kg": 8700.0
+    },
+    {
+      "name": "cumulative tail to A11",
+      "positions": [
+        "A13",
+        "A12L",
+        "A12R",
+        "A11L",
+        "A11R",
+        "42",
+        "43"
+      ],
+      "max_kg": 17900.0
+    },
+    {
+      "name": "cumulative tail to A10",
+      "positions": [
+        "A13",
+        "A12L",
+        "A12R",
+        "A11L",
+        "A11R",
+        "42",
+        "43",
+        "A10L",
+        "A10R",
+        "33",
+        "34",
+        "41"
+      ],
+      "max_kg": 25950.0
+    },
+    {
+      "name": "cumulative tail to A9",
+      "positions": [
+        "A13",
+        "A12L",
+        "A12R",
+        "A11L",
+        "A11R",
+        "42",
+        "43",
+        "A10L",
+        "A10R",
+        "33",
+        "34",
+        "41",
+        "A9L",
+        "A9R",
+        "31",
+        "32"
+      ],
+      "max_kg": 33975.0
+    },
+    {
+      "name": "cumulative tail to A8",
+      "positions": [
+        "A13",
+        "A12L",
+        "A12R",
+        "A11L",
+        "A11R",
+        "42",
+        "43",
+        "A10L",
+        "A10R",
+        "33",
+        "34",
+        "41",
+        "A9L",
+        "A9R",
+        "31",
+        "32",
+        "A8L",
+        "A8R"
+      ],
+      "max_kg": 40993.0
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "_note": "Blueberry records are not in the sponsor data (team analysis, 16 September 2026). Every blueberry value below is an ASSUMPTION to be replaced with Elite Blue's carton specification. Density is the key parameter and is varied in the sensitivity analysis.",
+  "blueberry_boxes": [
+    {
+      "id": "BLUEBERRY_12x6OZ",
+      "name": "Blueberry tray 12 x 6 oz clamshells",
+      "length": 40.0,
+      "width": 30.0,
+      "height": 10.0,
+      "weight": 2.3,
+      "net_kg": 2.04,
+      "orientation": "upright",
+      "status": "assumption",
+      "source": "Net 2.04 kg for 12 x six ounce packs: FreshPlaza (2024) on Peruvian blueberry packaging. Carton dimensions (40 x 30 x 10 cm) and gross weight (2.3 kg) are team assumptions; the sponsor said blueberries travel in standard fruit cartons, as in Chile and Peru (meeting of 20 October 2026)."
+    },
+    {
+      "id": "BLUEBERRY_12x125G",
+      "name": "Blueberry tray 12 x 125 g clamshells",
+      "length": 40.0,
+      "width": 30.0,
+      "height": 9.0,
+      "weight": 1.75,
+      "net_kg": 1.5,
+      "orientation": "upright",
+      "status": "assumption",
+      "source": "Net 1.5 kg for 12 x 125 g clamshells: FreshPlaza (2024). Dimensions and gross weight are team assumptions."
+    }
+  ],
+  "flower_defaults": {
+    "orientation": "upright",
+    "orientation_note": "Flower boxes travel lying flat; turning around the vertical axis is allowed. Confirm permitted orientations with the box master file (request 2 to the sponsor).",
+    "max_full_box_kg": 16.0,
+    "max_full_box_kg_source": "Sponsor statement, N. Montoya, meeting of 20 October 2026: a flower box holds at most 16 kg."
+  }
+}
