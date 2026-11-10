@@ -1,0 +1,274 @@
+TY  - THES
+AU  - Paquay, Célia
+PY  - 2017
+TI  - The three-dimensional rectangular Multiple Bin Size Bin Packing Problem with transportation constraints: A case study in the field of air transportation
+PB  - HEC Liège, Université de Liège
+CY  - Liège, Belgium
+M3  - Doctoral dissertation
+L1  - file:///C:/Users/Mariano/Documents/MIT/Capstone%20project/bin%20packing.pdf
+KW  - bin packing
+KW  - unit load device
+KW  - air cargo
+KW  - capstone core
+ER  -
+
+TY  - JOUR
+AU  - Paquay, Célia
+AU  - Limbourg, Sabine
+AU  - Schyns, Michaël
+AU  - Oliveira, José Fernando
+PY  - 2018
+TI  - MIP-based constructive heuristics for the three-dimensional bin packing problem with transportation constraints
+JO  - International Journal of Production Research
+VL  - 56
+IS  - 4
+SP  - 1581
+EP  - 1592
+L1  - file:///C:/Users/Mariano/Documents/MIT/Capstone%20project/mipbasedheuristics.pdf
+KW  - matheuristics
+KW  - bin packing
+KW  - capstone core
+N1  - PDF in the folder is the accepted manuscript (July 2017). Add the DOI from Zotero's metadata lookup before submission.
+ER  -
+
+TY  - JOUR
+AU  - Paquay, Célia
+AU  - Schyns, Michaël
+AU  - Limbourg, Sabine
+PY  - 2016
+TI  - A mixed integer programming formulation for the three-dimensional bin packing problem deriving from an air cargo application
+JO  - International Transactions in Operational Research
+VL  - 23
+IS  - 1-2
+SP  - 187
+EP  - 213
+KW  - bin packing
+KW  - not in folder
+N1  - Not in the project folder. Citation details taken from the reference lists of Desai et al. (2023) and Paquay et al. (2018). Content covered by Chapter 3 of Paquay (2017).
+ER  -
+
+TY  - JOUR
+AU  - Paquay, Célia
+AU  - Limbourg, Sabine
+AU  - Schyns, Michaël
+PY  - 2018
+TI  - A tailored two-phase constructive heuristic for the three-dimensional multiple bin size bin packing problem with transportation constraints
+JO  - European Journal of Operational Research
+VL  - 267
+IS  - 1
+SP  - 52
+EP  - 64
+KW  - bin packing
+KW  - not in folder
+N1  - Not in the project folder. Citation details taken from the reference list of Desai et al. (2023). Content covered by Chapter 5 of Paquay (2017).
+ER  -
+
+TY  - JOUR
+AU  - Desai, Jitamitra
+AU  - Srivathsan, Sandeep
+AU  - Lai, Woen Yon
+AU  - Li, Liqun
+AU  - Yu, Chuhang
+PY  - 2023
+TI  - An optimization-based decision support tool for air cargo loading
+JO  - Computers & Industrial Engineering
+VL  - 175
+SP  - 108816
+DO  - 10.1016/j.cie.2022.108816
+L1  - file:///C:/Users/Mariano/Documents/MIT/Capstone%20project/1-s2.0-S036083522200804X-main.pdf
+KW  - air cargo loading
+KW  - decision support
+KW  - capstone core
+ER  -
+
+TY  - CHAP
+AU  - Chaomuang, Nattawut
+AU  - Jantapirak, Suveena
+PY  - 2026
+TI  - Temperature dynamics in air transport and their impact on fresh fruit quality: Lessons from Thai mango exports to France
+BT  - Comprehensive Food Refrigeration
+PB  - Elsevier
+SP  - 1
+EP  - 14
+DO  - 10.1016/B978-0-443-33360-6.00001-X
+L1  - file:///C:/Users/Mariano/Documents/MIT/Capstone%20project/3-s2.0-B978044333360600001X-main.pdf
+KW  - unit load device
+KW  - temperature
+KW  - perishables
+N1  - Editors not given in the PDF; add from the publisher's page.
+ER  -
+
+TY  - CHAP
+AU  - Kim, Su Il
+AU  - Lee, Dong Sun
+PY  - 2026
+TI  - Secondary packaging focusing on fresh foods
+BT  - Encyclopedia of Food Packaging
+PB  - Elsevier
+SP  - 1
+EP  - 11
+DO  - 10.1016/B978-0-443-34158-8.00127-4
+L1  - file:///C:/Users/Mariano/Documents/MIT/Capstone%20project/3-s2.0-B9780443341588001274-main.pdf
+KW  - packaging
+KW  - pallet
+KW  - corrugated box
+N1  - Editors not given in the PDF; add from the publisher's page.
+ER  -
+
+TY  - JOUR
+AU  - Ikegaya, Atsushi
+AU  - Toyoizumi, Tomoyasu
+AU  - Nagafuji, Akihiko
+AU  - Yamazaki, Shigehiro
+AU  - Saika, Takehiro
+AU  - Kosugi, Toru
+PY  - 2023
+TI  - Development of a low-cost and simplified technology to maintain the quality of fresh produce in mixed cargo shipments
+JO  - Food and Humanity
+VL  - 1
+SP  - 524
+EP  - 535
+DO  - 10.1016/j.foohum.2023.06.030
+L1  - file:///C:/Users/Mariano/Documents/MIT/Capstone%20project/1-s2.0-S2949824423000642-main.pdf
+KW  - mixed cargo
+KW  - perishables
+ER  -
+
+TY  - JOUR
+AU  - Hoffmann, Tuany Gabriela
+AU  - Krebs de Souza, Carolina
+AU  - Sonawane, Akshay D.
+AU  - Praeger, Ulrike
+AU  - Büchele, Felix
+AU  - Neuwald, Daniel Alexandre
+AU  - Jedermann, Reiner
+AU  - Linke, Manfred
+AU  - Sturm, Barbara
+AU  - Mahajan, Pramod V.
+PY  - 2025
+TI  - Challenges and future perspectives in postharvest cold storage: Technological review on sustainable and efficient cold storage of fresh produce
+JO  - Food Research International
+VL  - 221
+SP  - 117406
+DO  - 10.1016/j.foodres.2025.117406
+L1  - file:///C:/Users/Mariano/Documents/MIT/Capstone%20project/1-s2.0-S0963996925017442-main.pdf
+KW  - cold storage
+KW  - context
+ER  -
+
+TY  - JOUR
+AU  - Nkwocha, Chijioke Leonard
+AU  - Tsige, Alemayehu Ambaw
+AU  - Maphosa, Buhle
+AU  - Coetzee, Corné
+AU  - Opara, Umezuruike Linus
+PY  - 2026
+TI  - Optimising refrigerated container cooling performance: A virtual modelling approach for temperature and quality management in fresh fruit cold chain
+JO  - Biosystems Engineering
+VL  - 262
+SP  - 104357
+DO  - 10.1016/j.biosystemseng.2025.104357
+L1  - file:///C:/Users/Mariano/Documents/MIT/Capstone%20project/1-s2.0-S1537511025002934-main.pdf
+KW  - reefer
+KW  - CFD
+KW  - context
+ER  -
+
+TY  - CHAP
+AU  - Lukasse, L. J. S.
+AU  - Harbers, C. J.
+AU  - Schouten, R. E.
+AU  - Castelein, R. B.
+AU  - Lawton, R.
+AU  - Paillart, M. J. M.
+AU  - Guo, X.
+AU  - Woltering, E. J.
+AU  - Tromp, S.
+AU  - Snels, J. C. M. A.
+PY  - 2026
+TI  - Reefer containers for maritime transport of fresh produce
+BT  - Comprehensive Food Refrigeration
+PB  - Elsevier
+SP  - 1
+EP  - 14
+DO  - 10.1016/B978-0-443-33360-6.00027-6
+L1  - file:///C:/Users/Mariano/Documents/MIT/Capstone%20project/3-s2.0-B9780443333606000276-main.pdf
+KW  - reefer
+KW  - context
+N1  - Editors not given in the PDF; add from the publisher's page. Authors declare use of generative AI in drafting.
+ER  -
+
+TY  - CHAP
+AU  - Gutiérrez, E.
+AU  - Ballesteros, F.
+AU  - Torres, J. F.
+PY  - 2012
+TI  - A study of cargo receipt logistics for flower exportation at El Dorado International Airport in Bogotá D.C.
+BT  - Production systems and supply chain management in emerging countries: Best practices
+A2  - Mejía, G.
+A2  - Velasco, N.
+PB  - Springer
+SP  - 61
+EP  - 80
+KW  - introduction
+N1  - Carried over from the first deliverable's reference list. First names of the first author and editors were not given there; confirm.
+ER  -
+
+TY  - RPRT
+AU  - Airports Council International
+PY  - 2010
+TI  - ACI annual world airport traffic report (WATR) 2008–2009
+PB  - Airports Council International
+CY  - Geneva, Switzerland
+KW  - introduction
+N1  - Carried over from the first deliverable's reference list.
+ER  -
+
+TY  - UNPB
+AU  - Bonetti, J.
+AU  - Zidziunas, A.
+PY  - 2022
+TI  - Air freight impact on the Colombian flower industry
+PB  - Lynn University
+M3  - Student paper
+KW  - introduction
+N1  - Carried over from the first deliverable's reference list.
+ER  -
+
+TY  - RPRT
+AU  - Llorente, A.
+PY  - 2007
+TI  - Exportación de flores colombianas requieren nuevas rutas
+PB  - Publicaciones Escuela de Economía, Universidad Sergio Arboleda
+KW  - introduction
+N1  - Carried over from the first deliverable's reference list.
+ER  -
+
+TY  - ELEC
+AU  - Pizano, M.
+PY  - 2021
+DA  - 2021/11/29
+TI  - Colombia and Ecuador struggle to keep the farm-fresh flower promise as supply chain disruption continues
+PB  - AIPH
+KW  - introduction
+N1  - Carried over from the first deliverable's reference list. URL missing; add it.
+ER  -
+
+TY  - ELEC
+AU  - ProColombia
+PY  - 2026
+DA  - 2026/05/07
+TI  - Colombia florece en el mundo: Exportaciones de flores superaron los USD 2.376 millones en 2025 de cara al Día de la Madre
+UR  - https://procolombia.co/sala-de-prensa/noticias/colombia-florece-en-el-mundo-exportaciones-de-flores-superaron-los-usd-2376-millones-en-2025-de-cara-al-dia-de-la-madre
+KW  - introduction
+ER  -
+
+TY  - RPRT
+AU  - Ruiz, H.
+AU  - Perez, J. E.
+PY  - 2008
+TI  - Comportamiento del sector floricultor 2005–2007
+PB  - Superintendencia de Sociedades
+KW  - introduction
+N1  - Carried over from the first deliverable's reference list.
+ER  -
