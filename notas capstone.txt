@@ -1,0 +1,19 @@
+1: dados que son resutlados preliminares, intro cuiudadosa de lo que vmaos a presentar
+que conecte bien con la metodología, se están sigueind los pasos que me prometieron en la metodología?
+Ok , muesteren ese análisis, presentar cómo luce este modelo matemático. 
+Cómo es el resultado que el heurístico nos da?
+una intereppretacion que ayude a quien lo vaya a leer cómo se construyó y qué implica para la empresa
+luego se van a robustecer.
+
+Puede ser las resultados de la primera etapa. Cajas en los pallets
+
+
+
+El heurístico son dos stages, el primero la ubicación de las cajas en los pallets. 
+lo que los reviewsa van a buscar es entender cómo este método o forma de armado es mejor que la actual. Tratemos de agregar una comparativa con métricas claras. Por ej utilización del espacio, número de cajas que pueden meter.
+Cuanto proyectaríamos que se podría reducir? Se vale decir que en el siguiente entregable vamos a hacer otras cosas. 
+
+
+que tal si metemos un pallet entero de berries, donde lo ponemos? por que? lo principal es que las flores lleguen
+
+ver escenarios donde mezclamos productos
