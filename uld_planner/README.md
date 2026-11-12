@@ -2,7 +2,7 @@
 
 Decision support prototype for building air cargo contours (ULDs) of flowers and blueberries and placing them in the aircraft. MIT GCLOG capstone, sponsor The Elite Flower Group, Bogotá to Miami.
 
-* **Stage one (building the contours):** the heuristics were removed on 9 November 2026 to start again from a simpler design. Until a new one is written in `build_contours` (`service.py`), the `plan` command and `POST /v1/plan` stop with a message.
+* **Stage one (building the contours):** version 0 of the heuristic, greedy columns (`packing/columns.py`): boxes sorted by product priority and size, stacked in columns contour by contour, with an optional core of blueberry pallets in the middle of a contour and flowers around it. The earlier heuristics were removed on 9 November 2026 to start again from this simpler design; later versions will be measured against it.
 * **Stage two:** assignment of built contours to aircraft positions by mixed integer programming (after Desai et al., 2023), with a greedy fallback.
 * **Validation:** independent check of every contour (inside the contour, no overlap, support, weight, center of gravity), and an exact MIP with a knapsack bound for small instances.
 * **Data:** baseline of the sponsor's records, box catalog, imputation and calibration of missing box dimensions.
@@ -15,7 +15,7 @@ python -m venv .venv
 .venv/Scripts/python -m pip install -e ".[analysis,server,dev]"
 ```
 
-The core install (no extras) is what the HTTP API needs; `analysis` adds pandas, openpyxl and matplotlib for the sponsor data pipeline and figures. The sponsor workbooks are read from `../data/` (or the folder in `ULD_PLANNER_DATA`). Results are written to `outputs/`, which git ignores because its tables are derived from the sponsor's records; the commands below regenerate them.
+On macOS and Linux the interpreter is `.venv/bin/python`. The core install (no extras) is what the HTTP API needs; `analysis` adds pandas, openpyxl and matplotlib for the sponsor data pipeline and figures. The sponsor workbooks are read from `../data/` (or the folder in `ULD_PLANNER_DATA`) and the team's test scenarios from `../data_sets/sets_prueba_heuristico_v1.xlsx` (or the file in `ULD_PLANNER_SCENARIOS`). Results are written to `outputs/`, which git ignores because its tables are derived from the sponsor's records; the commands below regenerate them.
 
 ## Deploy on Vercel
 
@@ -25,6 +25,10 @@ The repository deploys as one FastAPI function: root `app.py` is the entrypoint 
 
 ```bash
 .venv/Scripts/python -m uld_planner baseline
+```
+
+```bash
+.venv/Scripts/python -m uld_planner scenarios
 ```
 
 ```bash

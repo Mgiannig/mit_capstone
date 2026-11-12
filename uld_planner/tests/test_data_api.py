@@ -74,13 +74,20 @@ def _request(**kw):
     return body
 
 
-def test_api_plan_waits_for_a_stage_one_heuristic():
+def test_api_plan_builds_contours_and_assigns_positions():
     c = TestClient(app)
     assert c.get("/health").json()["status"] == "ok"
     for body in (_request(), _request(aircraft="b767-300f", uld_counts=None)):
         r = c.post("/v1/plan", json=body)
-        assert r.status_code == 501, r.text
-        assert "no heuristic" in r.json()["detail"]
+        assert r.status_code == 200, r.text
+        d = r.json()
+        # Flowers come first and all fit; blueberries take what is left.
+        assert d["summary"]["flower_boxes_loaded"] == 500
+        assert d["summary"]["boxes_loaded"] + d["summary"]["unplaced_boxes"] == 1000
+        # Version 0 does not steer the center of gravity; nothing else may be violated.
+        assert {v for u in d["ulds"] for v in u["violations"]} <= {"center of gravity outside the tolerance"}
+        assert all(u["build_instructions"] for u in d["ulds"])
+    assert d["stage2"]["positions"]
 
 
 def test_api_catalog_errors_and_economics():

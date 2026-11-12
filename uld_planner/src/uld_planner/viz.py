@@ -57,6 +57,10 @@ def _contour_outline(load: ULDLoad):
             top = np.minimum(top, (h.b - h.ay * ys) / h.az)
         elif h.az < 0:
             bottom = np.maximum(bottom, (h.b - h.ay * ys) / h.az)
+    z_from = 0.0
+    for z_to, bw in u.bands:  # stepped contour: above each band's base the side is at its width
+        top = np.where(ys > bw, np.minimum(top, z_from), top)
+        z_from = z_to
     return ys, np.clip(bottom, 0, u.height), np.clip(top, 0, u.height)
 
 

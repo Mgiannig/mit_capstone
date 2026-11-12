@@ -31,6 +31,15 @@ def validate_uld(load: ULDLoad, rules: PackingRules, weight_cap: Optional[float]
         if (lhs > h.b + 1e-3).any():
             errors.append("box outside the contour")
             break
+    if u.bands and "box outside the contour" not in errors:
+        # Stepped contour: the outer side of a box stays within the narrowest band it reaches.
+        limit = np.full(len(P), u.width)
+        z_from = 0.0
+        for z_to, bw in u.bands:
+            limit = np.where(a[:, 5] > z_from + EPS, np.minimum(limit, bw), limit)
+            z_from = z_to
+        if (a[:, 4] > limit + 1e-3).any():
+            errors.append("box outside the contour")
     ov = np.ones((len(P), len(P)), dtype=bool)
     for k in range(3):
         ov &= (a[:, None, k] < a[None, :, k + 3] - EPS) & (a[:, None, k + 3] > a[None, :, k] + EPS)

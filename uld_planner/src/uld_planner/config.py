@@ -36,10 +36,16 @@ def uld_from_spec(spec: dict) -> ULDType:
       outboard side tapers). Each segment becomes a half space; the region is convex
       because the drawn widths shrink faster with height.
     * ``base_bevel``: the angled lower side of a lower deck container.
+    * ``bands``: a stepped side given as [top height, usable width] per band, the width
+      measured from the inboard edge of the usable base (y = 0). Not convex, so it is
+      kept as bands instead of half spaces.
+
+    ``usable_length`` and ``usable_width`` replace the base minus the rim when the
+    source states the usable base directly.
     """
     rim = float(spec.get("rim", 0.0))
-    L = float(spec["base_length"]) - 2 * rim
-    W = float(spec["base_width"]) - 2 * rim
+    L = float(spec.get("usable_length", float(spec["base_length"]) - 2 * rim))
+    W = float(spec.get("usable_width", float(spec["base_width"]) - 2 * rim))
     H = float(spec["height"])
     hs: List[HalfSpace] = []
     for c in spec.get("chamfers", []):
@@ -89,6 +95,7 @@ def uld_from_spec(spec: dict) -> ULDType:
         deck=spec.get("deck", "main"),
         source=spec.get("source", ""),
         status=spec.get("status", "assumption"),
+        bands=[(float(z), float(w)) for z, w in spec.get("bands", [])],
     )
 
 

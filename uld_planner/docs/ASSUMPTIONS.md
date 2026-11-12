@@ -1,6 +1,6 @@
 # Assumptions register
 
-Last updated: 29 October 2026.
+Last updated: 10 November 2026.
 
 This register lists every input of the ULD planner that the sponsor's data does not provide, the value the tool uses, where that value comes from, and what changes if it is wrong. It covers the data gaps listed in Section 5 of `CAPSTONE_CONTEXT.md` and the open questions to the sponsor. The research notes behind the aircraft and ULD values are in `research/767_capacity/` of the capstone folder (outside this repository):
 
@@ -54,6 +54,7 @@ Values are in centimeters, kilograms and meters unless stated otherwise. Where t
 |---|---|---|---|
 | PAG base | 317.5 x 223.5 cm | Reference | Boeing (2003d); VRR (n.d.). |
 | Main deck side by side contour | 243.8 cm high; only the outboard side tapers: full 223.5 cm width up to 108.4 cm, 200.9 cm at 157.5 cm, 162.3 cm at 207.7 cm, 116.3 cm at the top | Reference | Avianca Cargo (n.d.) drawing; Amerijet (2024) and ANA Cargo (2019) agree within 1 to 2 in. Usable volume 14.96 m3 per position in the tool. The earlier contour (205 cm, symmetric chamfers from 135 cm) is withdrawn. |
+| Main deck side by side contour, sponsor file (`PAG_MD767_ELITE`) | Usable base 303 x 210 cm, 254 cm high, in four bands: 210 cm wide up to 119 cm, 187 cm up to 157 cm, 150 cm up to 210 cm, 107 cm up to the top; 13.56 m3 | Sponsor values through the team's test set; anchoring is an assumption | The sponsor's file `767.xlsx` as transcribed in `sets_prueba_heuristico_v1.xlsx` (sheet Contorno_PAG, 7 November 2026); the sponsor file itself was not read in this repository. The volume equals the sponsor's chargeable weight target per position (2,082 kg) with its 7.9% shape loss. Anchoring every band to the inboard edge, so that only the outboard side steps in, is the team's interpretation and must be confirmed. Used by the test scenarios; the aircraft file still uses the public contour above. |
 | Nose and tail contour | 200.7 cm high; 311 cm usable along the 125 in side up to 109.2 cm, narrowing on both sides to 184 cm at the top | Reference, with a team simplification | Amerijet (2024). The drawn curve is replaced by a straight chamfer of 63.5 cm per side. |
 | Height datum | Heights measured from the top of the pallet base | Assumption | No source says whether the 96 in starts at the floor or at the base (note 03, gap 2). If it starts at the floor, every contour loses about the base thickness. |
 | Lashing rim | 2.5 cm per side of the base | Assumption | No source; Amerijet's drawings imply 1 to 3 cm (derived), ANA's internal dimensions about 8 cm. |
@@ -75,6 +76,19 @@ Values are in centimeters, kilograms and meters unless stated otherwise. Where t
 | Orientation | Upright: boxes turn around the vertical axis only | Assumption | To confirm with the box master (request 2 to the sponsor). |
 | Load on top of a box | Not limited | Assumption | The parameter exists (`max_load_on_top`) but there is no crush data. |
 | Wet and dry pack | Same treatment | Derived | Wet pack share does not change waybill density (data report, Section 5) and does not change weight per box consistently (regression, 29 October 2026). Whether wet boxes may travel on their side is a question for the sponsor. |
+
+### Boxes and parameters of the test scenarios
+
+The command `scenarios` reads every value from the team's workbook `sets_prueba_heuristico_v1.xlsx`, which flags its own assumptions. Those that shape the results:
+
+| Item | Value used | Status | Source and comment |
+|---|---|---|---|
+| Flower boxes | F 100 x 50 x 21, H 100 x 25 x 21, Q 100 x 25 x 10.5, T 100 x 33 x 10.5, O 100 x 12.5 x 10.5 cm; weight 14.35 kg per full box equivalent | Assumption | Workbook, sheet Items: modular shapes calibrated to the volume per full box equivalent of the waybills. They stack without gaps, which favors any column rule; real dimensions are requested from the sponsor. |
+| Flower pool | Physical mix of the records (F 22.4%, H 41.4%, Q 31.2%, T 3.9%, O 1.1%), sized to the free volume plus 5% | Derived and assumption | Workbook, sheet Escenarios. The pool is a ceiling: the heuristic loads what fits. |
+| Blueberry pallet | Built pallet 120 x 103 x 151.6 cm, 452 kg (240 cartons of 12 x 125 g); a rigid unit on the floor, nothing stacked on it | Sponsor (height and carton count) and assumption | Workbook, sheet Pallets_arandano. |
+| Blueberry core | At most 2 pallets per contour, side by side along the length, at least 25 cm of floor between the core and the usable edges, no flowers on top | Assumption | Workbook, sheets Parametros and Modos. The tool centers the core on the base. Whether the mode was asked for by the advisors, as the workbook says, is not in the meeting notes of the capstone folder; confirm before citing it that way. |
+| Payload in the scenarios | 52,480 kg, no ULD tare counted against it; the rest of the aircraft (18,903 kg of chargeable weight) is taken full of flowers at 137.4 kg/m3, about 15,586 kg gross | Reference and assumption | Workbook, sheet Parametros. The aircraft file uses the sponsor's 53,000 kg with tare; `--payload` reruns a scenario with another value. |
+| Real fill used for comparison | Median 81% and best 93% of the chargeable weight target, 24 groupings of flights not coded 5Y | Derived | Workbook, sheet Supuestos_pendientes; computed by the team from the sponsor's records. |
 
 ## 5. Blueberries
 

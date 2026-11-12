@@ -20,6 +20,22 @@
       "source": "Base 88x125 in: Boeing (2003d) TBC-LL-0037F. Side by side contour of the 767 freighter, only the outboard side tapers: full 223.5 cm width up to 108.4 cm, 200.9 cm at 157.5 cm, 162.3 cm at 207.7 cm, 116.3 cm at the 243.8 cm (96 in) top, Avianca Cargo (n.d.) contour drawing; Amerijet (2024) and ANA Cargo (2019) agree within 1 to 2 in; 96 in build height also in Boeing (2008) and Cargojet (2021). Rating 6,804 kg (A7 load case): VRR (n.d.); tare 105 kg: Boeing (2003d). Built for the right hand side; positions on the left side are mirror images."
     },
     {
+      "code": "PAG_MD767_ELITE",
+      "name": "PAG pallet 88x125 in, B767F main deck side by side contour as stepped bands (sponsor file)",
+      "base_length": 317.5,
+      "base_width": 223.5,
+      "usable_length": 303.0,
+      "usable_width": 210.0,
+      "height": 254.0,
+      "bands": [[119.0, 210.0], [157.0, 187.0], [210.0, 150.0], [254.0, 107.0]],
+      "_bands": "[top height, usable width from the inboard edge] per band",
+      "max_gross_kg": 6804.0,
+      "tare_kg": 105.0,
+      "deck": "main",
+      "status": "assumption",
+      "source": "Usable base 303 x 210 cm and four bands (210 cm wide up to 119 cm, 187 cm up to 157 cm, 150 cm up to 210 cm, 107 cm up to the 254 cm top): the sponsor's file 767.xlsx as transcribed in the team's test set sets_prueba_heuristico_v1.xlsx (sheet Contorno_PAG, 7 November 2026); 13.56 m3, equal to the sponsor's chargeable weight target per position (2,082 kg) with its 7.9% shape loss. Anchoring every band to the inboard edge (only the outboard side steps in) is the team's interpretation and must be confirmed with the sponsor; the sponsor file was not read in this repository. Rating and tare as PAG_MD767."
+    },
+    {
       "code": "PAG_MD767_END",
       "name": "PAG pallet 88x125 in loaded across the aircraft at the nose or tail of the B767F main deck",
       "base_length": 317.5,

@@ -74,6 +74,9 @@ class RulesIn(BaseModel):
     berry_policy: Literal["residual", "reserved", "weighted"] = "residual"
     berry_reserved_kg: float = 0.0
     berry_share_max: Optional[float] = Field(None, ge=0, lt=1)
+    segregate: bool = Field(False, description="a contour holds flowers or blueberries, never both")
+    berry_core: int = Field(0, ge=0, description="blueberry units placed as a core in the middle of each contour (0: none)")
+    core_margin: float = Field(0.0, ge=0, description="cm of floor kept between the core and the usable edges")
 
     def to_rules(self) -> PackingRules:
         return PackingRules(**self.model_dump())

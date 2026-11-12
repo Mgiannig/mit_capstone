@@ -3,7 +3,8 @@
 Commands
   baseline    baseline tables from the sponsor records (Step 2)
   flights     list the historical flight instances
-  plan        build plan for one historical flight (needs a stage one heuristic)
+  plan        build plan for one historical flight
+  scenarios   run the team's test scenarios through stage one and compare them
   request     run a JSON request file through the same logic as the API
   serve       start the HTTP API
 """
@@ -110,6 +111,44 @@ def cmd_plan(args):
     print(f"written: {out / (stem + '.json')}" + ("" if args.no_html else f" and {out / (stem + '.html')}"))
 
 
+def cmd_scenarios(args):
+    from .data.scenarios import load_scenarios
+    from .scenarios import run_scenario, scenario_table
+    from .service import plan_to_dict
+    from .viz import html_report, save_uld_png
+
+    out = _out(args) / "scenarios"
+    out.mkdir(parents=True, exist_ok=True)
+    scenarios = load_scenarios()
+    ids = args.ids or [k for k, v in scenarios.items() if v.supported]
+    rows = []
+    for sid in ids:
+        if sid not in scenarios:
+            sys.exit(f"unknown scenario {sid}; options: {sorted(scenarios)}")
+        for seed in range(args.seed, args.seed + (args.seeds if args.order == "arrival" else 1)):
+            try:
+                plan, m = run_scenario(scenarios[sid], args.order, seed, payload_kg=args.payload, core_pallets=args.core)
+            except NotImplementedError as exc:
+                sys.exit(str(exc))
+            rows.append(m)
+            stem = f"{sid}_{args.order}" + (f"_seed{seed}" if args.order == "arrival" else "")
+            d = plan_to_dict(plan, scenarios[sid].demand, include_placements=args.placements)
+            d["scenario"] = m
+            (out / f"{stem}.json").write_text(json.dumps(d, indent=2, default=str))
+            if not args.no_html:
+                html_report(plan, d, f"Scenario {sid} ({args.order})", out / f"{stem}.html")
+            if args.png:
+                for u in plan.ulds:
+                    if u.placements:
+                        save_uld_png(u, plan, out / stem / f"{u.uld_id}.png")
+    table = scenario_table(rows)
+    (out / f"summary_{args.order}.md").write_text(table + "\n", encoding="utf8")
+    (out / f"summary_{args.order}.json").write_text(json.dumps(rows, indent=2, default=str))
+    print(table)
+    print(f"\nreal flights (workbook): median {rows[0]['real_median_fill']:.0%} and best {rows[0]['real_best_fill']:.0%} of the chargeable weight target")
+    print(f"files written to {out}")
+
+
 def cmd_request(args):
     from fastapi.testclient import TestClient
 
@@ -160,6 +199,19 @@ def build_parser() -> argparse.ArgumentParser:
     pl.add_argument("--placements", action="store_true", help="include every box coordinate in the JSON")
     pl.add_argument("--out")
     pl.set_defaults(func=cmd_plan)
+
+    sc = sub.add_parser("scenarios")
+    sc.add_argument("ids", nargs="*", help="scenario ids of the workbook (default: every scenario the heuristic covers)")
+    sc.add_argument("--order", choices=["size", "arrival"], default="size", help="sorted by size (version 0) or random arrival order")
+    sc.add_argument("--seed", type=int, default=0, help="first seed of the arrival order")
+    sc.add_argument("--seeds", type=int, default=1, help="number of arrival orders to draw")
+    sc.add_argument("--payload", type=float, default=None, help="aircraft payload in kg instead of the workbook's")
+    sc.add_argument("--core", type=int, default=None, help="blueberry pallets per contour in the core mode instead of the workbook's maximum")
+    sc.add_argument("--no-html", action="store_true")
+    sc.add_argument("--png", action="store_true", help="one PNG per contour")
+    sc.add_argument("--placements", action="store_true", help="include every box coordinate in the JSON")
+    sc.add_argument("--out")
+    sc.set_defaults(func=cmd_scenarios)
 
     rq = sub.add_parser("request")
     rq.add_argument("file")

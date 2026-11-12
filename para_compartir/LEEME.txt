@@ -1,0 +1,18 @@
+Archivos para compartir (copias; los originales siguen en sus carpetas)
+Armado el 12 de noviembre de 2026.
+
+PARA LOS ADVISORS
+  avance_etapa1_advisors_es.pdf     Avance de la etapa 1: heurístico, resultados y próximos pasos (8 páginas).
+  sets_prueba_heuristico_v1.xlsx    Parámetros y escenarios de prueba (el Excel de Pedro).
+  fig_share_of_target_es.png        Gráfico comparativo, para pegar en el cuerpo del mail.
+
+SOLO PARA EL EQUIPO (no enviar tal cual)
+  resumen_heuristico_es.pdf         Resumen completo, con las notas internas y los pendientes del equipo.
+  D3_results_draft.pdf              Borrador en inglés de la sección de resultados del D3. Tiene puntos
+                                    marcados [TEAM: ...] y hay que reescribirlo en la voz del equipo.
+
+De dónde sale cada uno
+  Los PDF se generan desde los .md de deliverables/D3_analysis con:
+      uv run --with markdown python deliverables/D3_analysis/build_pdf.py
+  El Excel original está en data_sets/ y el gráfico en deliverables/D3_analysis/figures/.
+  Si cambian los originales, hay que volver a copiar los archivos a esta carpeta.

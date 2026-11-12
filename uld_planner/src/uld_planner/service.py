@@ -9,6 +9,7 @@ from .config import Aircraft, load_aircraft, load_ulds
 from .loading.aircraft import ULDItem, assign_positions
 from .metrics import build_instructions, plan_metrics, uld_metrics
 from .models import BoxType, PackingRules, Placement, Plan, ULDSlot, ULDType
+from .packing import columns
 
 
 def aircraft_slots(ac: Aircraft, catalog: Dict[str, ULDType], choice: Optional[Dict[str, str]] = None) -> List[ULDSlot]:
@@ -31,10 +32,13 @@ def build_contours(
     payload_kg: Optional[float],
     volume_cm3: Optional[float],
     group_limits: Optional[list],
+    order: str = "size",
+    seed: int = 0,
 ) -> Plan:
-    """Stage one: build the contours. No heuristic is implemented: the previous ones were
-    removed on 9 November 2026 to start again from a simpler design."""
-    raise NotImplementedError("stage one has no heuristic yet: the contours cannot be built")
+    """Stage one: build the contours with version 0 of the heuristic, greedy columns
+    (``packing/columns.py``). ``order`` "arrival" feeds the boxes in a random arrival
+    order instead of sorted by size."""
+    return columns.build(types, demand, rules, slots, open_types, max_ulds, payload_kg, volume_cm3, group_limits, order, seed)
 
 
 def run_plan(

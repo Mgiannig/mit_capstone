@@ -1,5 +1,5 @@
-1: dados que son resutlados preliminares, intro cuiudadosa de lo que vmaos a presentar
-que conecte bien con la metodología, se están sigueind los pasos que me prometieron en la metodología?
+1: dados que son resutlados preliminares, intro cuidadosa de lo que vamos a presentar
+que conecte bien con la metodología, se están siguiendo los pasos que me prometieron en la metodología?
 Ok , muesteren ese análisis, presentar cómo luce este modelo matemático. 
 Cómo es el resultado que el heurístico nos da?
 una intereppretacion que ayude a quien lo vaya a leer cómo se construyó y qué implica para la empresa

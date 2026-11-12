@@ -1,2 +1,2 @@
-"""Stage one: packing boxes into contours. Only the independent validator remains;
-the heuristic is being redesigned."""
+"""Stage one: packing boxes into contours. ``columns`` is version 0 of the heuristic
+(greedy columns); ``validate`` is the independent validator."""

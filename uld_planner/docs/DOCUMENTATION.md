@@ -6,7 +6,7 @@ Decision support prototype for the build up of air cargo contours (ULDs) of flow
 
 **Conventions.** Lengths in centimeters, weights in kilograms, volumes in cubic meters unless stated. "Contour" is the sponsor's word for a built ULD. "Full box equivalent" (FBE) is the commercial unit of the sponsor's records, not a measure of space. Every number in the configuration files carries a `status` (reference or assumption) and a `source`; outputs repeat the warnings so that no assumption is presented as data.
 
-**Stage one heuristic removed.** On 9 November 2026 the heuristics that built the contours were removed, with their experiments and results, to start again from a simpler design (Section 5.4). Everything else described here is in place.
+**Stage one heuristic.** On 9 November 2026 the heuristics that built the contours were removed, with their experiments and results, to start again from a simpler design. Version 0, greedy columns, was written the same day and the blueberry core mode on 10 November (Section 5.4); the first results on the team's test scenarios are in Section 9.3.
 
 ---
 
@@ -38,10 +38,10 @@ The application implements Steps 2 to 5 of the methodology submitted in Delivery
 |---|---|---|
 | 2. Analyzing the historical records | Baseline per waybill and per flight (boxes, FBE, gross, volumetric and chargeable weight, derived volume, density, paid air), box catalog, imputation of missing dimensions, calibration against billed volume | `data/`, command `baseline` |
 | 3. Formulating the problem | Two loading modes (output maximization and input minimization), the essential constraints of Paquay (2017), the flower before blueberry priority and the center of gravity tolerance | `models.py`, `packing/validate.py` |
-| 4. Building the decision support model | Stage one heuristic: removed and being redesigned (Section 5.4). Weight and balance assignment to positions (stage two), HTTP API that can be called again as cargo arrives, build instructions per contour, HTML report with pictures | `service.py`, `loading/`, `api.py`, `viz.py` |
-| 5. Validation, calibration and sensitivity | Exact mixed integer model and knapsack bound for small instances, independent validation of every contour. The benchmark, backtest and sensitivity experiments were removed with the heuristic and will be rebuilt for the new one | `exact/`, `packing/validate.py` |
+| 4. Building the decision support model | Stage one heuristic, version 0: greedy columns (Section 5.4). Weight and balance assignment to positions (stage two), HTTP API that can be called again as cargo arrives, build instructions per contour, HTML report with pictures | `packing/columns.py`, `service.py`, `loading/`, `api.py`, `viz.py` |
+| 5. Validation, calibration and sensitivity | Exact mixed integer model and knapsack bound for small instances, independent validation of every contour, the team's test scenarios (flowers only, segregated blueberries and blueberry core). The benchmark against the exact model, the backtest and the sensitivity experiments were removed with the earlier heuristics and are still to be rebuilt | `exact/`, `packing/validate.py`, `scenarios.py` |
 
-The three research questions (RQ1 use of capacity, RQ2 packaging strategies, RQ3 benefits of a decision support tool) will be answered with the new stage one heuristic. The data baseline for RQ1 and the API and stage two for RQ3 are in place.
+The three research questions (RQ1 use of capacity, RQ2 packaging strategies, RQ3 benefits of a decision support tool) are answered with the stage one heuristic as it grows from version 0. The data baseline for RQ1 and the API and stage two for RQ3 are in place.
 
 ## 2. Quick start
 
@@ -70,10 +70,14 @@ Typical session:
 ```
 
 ```bash
+.venv/Scripts/python -m uld_planner scenarios
+```
+
+```bash
 .venv/Scripts/python -m uld_planner serve
 ```
 
-The last command starts the API at `http://127.0.0.1:8000`; interactive documentation is at `/docs`. A request file can also be run without a server: `python -m uld_planner request examples/request_example.json`. Until a stage one heuristic exists, `plan` and the plan request stop with a message (Section 5.4).
+On macOS and Linux the interpreter is `.venv/bin/python`. The last command starts the API at `http://127.0.0.1:8000`; interactive documentation is at `/docs`. A request file can also be run without a server: `python -m uld_planner request examples/request_example.json`. The test scenarios are read from `../data_sets/sets_prueba_heuristico_v1.xlsx` (or the file in `ULD_PLANNER_SCENARIOS`).
 
 Outputs go to `outputs/` (tables as CSV and Markdown, plans as JSON and HTML).
 
@@ -90,13 +94,16 @@ uld_planner/
       catalog.py            box catalog, dimension parsing, imputation and calibration, weight per box
       baseline.py           baseline per waybill and flight, ballast table
       instances.py          historical flight instances and synthetic test instances
+      scenarios.py          test scenarios read from the team's workbook
     packing/                stage one
+      columns.py            version 0 of the heuristic: greedy columns
       validate.py           independent check of every built contour
     loading/aircraft.py     stage two: greedy and exact assignment to positions
     exact/mip_packing.py    exact MIP for one contour and the knapsack bound
     economics.py            chargeable weight and consolidation saving
     metrics.py              indicators per contour and per flight, build instructions
     service.py              glue shared by the API and the command line; build_contours is the stage one entry point
+    scenarios.py            runs the test scenarios and reports their indicators
     viz.py                  3D view, top view (build sheet), HTML report
     api.py                  FastAPI application
     cli.py                  command line
@@ -113,7 +120,7 @@ workbooks ──► loader ──► catalog (dimensions, imputation, calibratio
                                                                                          │
 config (ULDs, aircraft, rules) ─────────────────────────────────────────────────────────┤
                                                                                          ▼
-                                     stage one: build_contours (heuristic to be redesigned)
+                                     stage one: build_contours (greedy columns, version 0)
                                                                                          │
                                                                                          ▼
                                      stage two: assignment of built contours to positions (MIP or greedy)
@@ -171,10 +178,11 @@ Given a set of box types with quantities and a set of contours, decide which box
 A contour is its bounding box `[0, L] x [0, W] x [0, H]` intersected with linear half spaces `a_x x + a_y y + a_z z <= b`. Three shapes are used on the 767 freighter (values and sources in `docs/ASSUMPTIONS.md`, Section 3):
 
 * **Side by side main deck pallet.** 243.8 cm (96 in) high; only the outboard side tapers, following the break points published by Avianca Cargo: full width up to 108.4 cm, then 200.9 cm at 157.5 cm, 162.3 cm at 207.7 cm and 116.3 cm at the top. Each segment of the drawn side becomes one half space (`profile` in `config/ulds.json`). Left side positions are mirror images.
+* **Side by side main deck pallet, sponsor file (`PAG_MD767_ELITE`).** The contour of the sponsor's file as the team's test set transcribes it: usable base 303 by 210 cm, 254 cm high, in four bands measured from the inboard edge (210 cm wide up to 119 cm, 187 cm up to 157 cm, 150 cm up to 210 cm, 107 cm up to the top), 13.56 m³. A stepped side is not convex, so it is kept as `bands` (top height and usable width per band) instead of half spaces: a box is inside if its outer side stays within the width of the highest band it reaches. The test scenarios use this contour; the aircraft file keeps the public one until the sponsor confirms how the bands are anchored.
 * **Nose and tail pallet.** Loaded across the aircraft, 200.7 cm high, narrowing on both ends of its 125 in side above 109.2 cm (`chamfers` along x).
 * **Lower deck.** A rectangular 162.6 cm pallet build, and LD2 and LD8 containers with an angled lower side (`base_bevel`).
 
-Because every admissible region is convex (the drawn widths shrink faster with height), a box is inside it if its worst corner satisfies every half space, which is one vectorized test. Position height limits (193 cm at A1, 200 cm at A13) produce a contour with the same cuts and a lower top.
+Because every region drawn with half spaces is convex (the drawn widths shrink faster with height), a box is inside it if its worst corner satisfies every half space, which is one vectorized test. Position height limits (193 cm at A1, 200 cm at A13) produce a contour with the same cuts and a lower top.
 
 ### 5.3 Constraints
 
@@ -186,24 +194,47 @@ Because every admissible region is convex (the drawn widths shrink faster with h
 | Support from below | Hard; at least `min_support` (default 80%) of the base rests on the floor or on top faces at exactly its height | Paquay (2017), vertical stability |
 | Contour weight limit | Hard; the ULD rating minus tare, or the position limit minus tare if lower | Paquay (2017); position limits in `docs/ASSUMPTIONS.md` |
 | Row, zone and cumulative limits | Hard; the cargo of all contours of each group stays within the group limit | Wolfová (2026); Amerijet (2024) |
-| Center of gravity of the contour | Hard; within `cg_tolerance` (default 10% of length and width) of the base center | Paquay (2017); stage two assumes the contour weight acts at the position center |
+| Center of gravity of the contour | Hard; within `cg_tolerance` (default 10% of length and width) of the base center. Version 0 only centers the finished load; the validator reports the contours left outside the tolerance | Paquay (2017); stage two assumes the contour weight acts at the position center |
 | Aircraft payload | Hard across contours, counting ULD tare | Sponsor: 53 t on a 767 (20 October 2026) |
 | Aircraft volumetric capacity | Hard by default, can be switched off | Sponsor: 57 t volumetric on a 767 (20 October 2026) |
 | Flowers before blueberries | Hard in the `residual` policy (blueberries cannot displace a flower box) | Delivery 2, Section 3.3; sponsor brief |
+| One product per contour | Optional (`segregate`): a contour holds flowers or blueberries, never both | Segregated build mode of the team's test scenarios |
+| Blueberry core | Optional (`berry_core`, `core_margin`): up to that many blueberry units side by side along the length in the middle of a contour, at least the margin from the usable edges, nothing on top, flowers on the floor around | Core build mode of the team's test scenarios |
 | Heavier boxes below | Preference; not modeled yet | Sponsor recommendation (20 October 2026) |
 | Thermal position, fragility, crush | Not modeled by default; `max_load_on_top` per box and `max_stack_height` are available when data exist | Delivery 2 keeps them as preferences until flower data exist |
 
-### 5.4 Heuristic
+### 5.4 Heuristic: version 0, greedy columns
 
-The heuristics that built the contours (an extreme point constructive heuristic with columns of identical boxes, multi start, center of gravity repair and ruin and recreate, and the simple greedy steps of the heuristic ladder) were removed on 9 November 2026, together with their experiments and results, to start again from a simpler design.
+The earlier heuristics (an extreme point constructive heuristic with columns of identical boxes, multi start, center of gravity repair and ruin and recreate, and the simple greedy steps of the heuristic ladder) were removed on 9 November 2026, together with their experiments and results, to start again from a simpler design. Version 0 (`packing/columns.py`, called by `build_contours` in `service.py`) is that starting point: the simplest constructive rule that respects the constraints of Section 5.3, against which every later version is measured. It follows the advisors' guidance of 15 October 2026: start with simple greedy decisions and add complexity step by step.
 
-Stage one is now an empty entry point, `build_contours` in `service.py`. Until a heuristic is written there, the command `plan` and the API call `POST /v1/plan` stop with a message (HTTP 501). Everything around it is kept: the box and contour models, the constraints of Section 5.3, the rules in `PackingRules` (mode, support, stack height, center of gravity tolerance and the blueberry policy, `residual`, `reserved` or `weighted`), the independent validator, stage two and the exact model.
+```
+sort the box types: product priority first, then the largest volume
+for each contour, in the order given:
+    repeat
+        take the first box type in the order that fits on the floor,
+            in the first row with room for it, else in a new row
+        stack that box until the contour, a weight limit or the stock stops it
+        top the column up with the first type in the order that fits on it
+    until no box fits on the floor
+    slide the finished load, as one block, toward the center of the base
+```
 
-A new heuristic returns a `Plan` and keeps the request contract of the API: contours sent in `existing_ulds` are kept as they are when closed and continue to be filled when open.
+* **Rows and columns.** The floor of a contour is split into rows across its length. The first box of a row sets its depth, with its longer side along the length of the contour; columns fill the row along the width, from the inboard edge outward.
+* **Support by construction.** A box goes on the floor or inside the footprint of the box below it, so every box is fully supported and the support rule never fails.
+* **Limits.** Before every box the heuristic checks the contour (bounding box, half spaces, bands), the weight limit of the contour, the aircraft payload (gross, with the tare of the contours in use), the volumetric capacity, the row, zone and cumulative limits, `max_stack_height` and `max_load_on_top`.
+* **Products.** Boxes are released in lots, each loaded before the next one is looked at. With `residual`, flowers come first and blueberries take what is left. With `reserved`, blueberries come first up to `berry_reserved_kg` (the mandatory blueberry pallets of the test scenarios), then flowers, then the remaining blueberries. `segregate` keeps one product per contour. The policy `weighted` and `berry_share_max` are not implemented in version 0; a warning says so.
+* **Modes.** The contours are filled in the order given, which serves both modes: in `max_load` the positions are fixed and the boxes left over are reported; in `min_ulds` the positions left empty are the saving, and without an aircraft more contours are opened until everything flies.
+* **Replanning.** Closed contours are kept as they are. Open contours keep their boxes where they are and continue in new rows beyond them; version 0 does not stack on boxes it did not place.
+* **Blueberry core.** With `berry_core` the blueberry units (built pallets) are placed before any flower: the first units in the order, up to `berry_core` per contour, side by side along the length and centered on the base, moved toward the inboard edge if the contour asks for it and never closer than `core_margin` to the usable edges; one unit fewer is tried when the block does not fit. The floor left is four rectangles, a lane on each side of the core along the whole length and a pocket at each end, and the column rule fills them in that order. Nothing is placed over the core, and blueberry units that find no core stay behind. A contour with a core is not moved in the last step, so the core keeps its margins.
+* **Center of gravity.** The only step is the last one: the finished load is moved as a block toward the center of the base, as far as the contour allows. The validator reports the contours that remain outside the tolerance.
+
+**Worked by hand.** On the sponsor contour (Section 5.2) with the full box of the test set (100 by 50 by 21 cm), the floor takes three rows of 100 cm and each row four columns 50 cm wide. Their outer sides are at 50, 100, 150 and 200 cm from the inboard edge, under the bands of 107, 107, 150 and 210 cm, so they hold 12, 12, 10 and 5 boxes: 39 boxes per row, 117 per contour, 12.3 of 13.56 m³. A test checks this count.
+
+**Arrival order.** With `order="arrival"` the same engine is fed one box at a time in a random order (a seed makes it reproducible) and nothing is sorted: each box goes to the first contour and the first column where it fits, else to a new column on the floor. It is meant to stand for building the contours as the cargo arrives; Section 9.3 shows that, as written, it loads less than the real flights did.
 
 ### 5.5 Independent validation
 
-`packing/validate.py` rechecks every contour without using the engine's bookkeeping: bounding box, half spaces, pairwise overlap, support share, weight limit and center of gravity. Every plan returned by the API and the command line carries the list of violations per contour and a global `valid` flag. All plans produced in the tests and the experiments are valid.
+`packing/validate.py` rechecks every contour without using the engine's bookkeeping: bounding box, half spaces and bands, pairwise overlap, support share, weight limit and center of gravity. Every plan returned by the API and the command line carries the list of violations per contour and a global `valid` flag. Version 0 satisfies every check by construction except the center of gravity, which it does not steer; in the tests and the scenarios that is the only violation reported (Section 9.3).
 
 ## 6. Stage two: contours to aircraft positions
 
@@ -241,7 +272,7 @@ subject to  x_i + lx_i <= L + M (1 - s_i), same for y and z       (inside the bo
             optional center support: z_i = 0 or the base center of i lies on the top face of a loaded box
 ```
 
-Support (unless `center` is chosen) and the center of gravity are not modeled, so the MIP is a relaxation of the stage one problem and **its optimum is an upper bound**. A gap measured against it overstates the true gap. When the solver stops at the time limit, its best bound is still a valid upper bound. A second bound for any instance size is the linear relaxation of the volume and weight knapsack. The solver is HiGHS by default; Gurobi (named in Delivery 2) is used with `--solver gurobi` when `gurobipy` and a license are installed.
+Support (unless `center` is chosen), the center of gravity and the bands of a stepped contour are not modeled, so the MIP is a relaxation of the stage one problem and **its optimum is an upper bound**. A gap measured against it overstates the true gap. When the solver stops at the time limit, its best bound is still a valid upper bound. A second bound for any instance size is the linear relaxation of the volume and weight knapsack. The solver is HiGHS by default; Gurobi (named in Delivery 2) is used with `--solver gurobi` when `gurobipy` and a license are installed.
 
 ## 8. Economics: chargeable weight and blueberry consolidation
 
@@ -257,7 +288,7 @@ Each kilogram of blueberries consolidated saves `1 - k` kilograms of chargeable 
 
 ## 9. Validation and analysis results
 
-The results below were produced on 29 October 2026 with the configuration files as shipped, so they inherit every assumption of Section 10 and `docs/ASSUMPTIONS.md`. Files are in `outputs/`, which is kept out of version control because its tables are derived from the sponsor's records; the command `baseline` regenerates them from the workbooks. The results of the stage one heuristic (benchmark, backtest, sensitivity analysis, build pattern catalog and the online simulation) were removed with it on 9 November 2026.
+The results below were produced on 29 October 2026 with the configuration files as shipped, so they inherit every assumption of Section 10 and `docs/ASSUMPTIONS.md`. Files are in `outputs/`, which is kept out of version control because its tables are derived from the sponsor's records; the command `baseline` regenerates them from the workbooks. The results of the earlier stage one heuristics (benchmark, backtest, sensitivity analysis, build pattern catalog and the online simulation) were removed with them on 9 November 2026; Section 9.3 holds the first results of version 0.
 
 ### 9.1 Baseline and calibration
 
@@ -268,6 +299,36 @@ A regression of each waybill's billed volume on its boxes per alias (non negativ
 ### 9.2 Blueberry consolidation
 
 Over the 25 shipping days the flowers paid for 391,160 kg of air. Consolidated on the same waybill, each kilogram of blueberries saves 0.17 kg of chargeable weight at 200 kg/m³, 0.33 kg at 250 kg/m³ and 0.44 kg at 300 kg/m³; below 166.7 kg/m³ there is no saving (Section 8). The regression of 9.1 puts every main flower box between 117 and 159 kg/m³, all below that threshold, so no flower box fills the paid air by itself.
+
+### 9.3 Stage one, version 0: first results on the team's test scenarios
+
+Produced on 9 and 10 November 2026 with the command `scenarios`. Inputs, all from the team's workbook `sets_prueba_heuristico_v1.xlsx` of 7 November 2026: the 22 side by side main deck positions with the sponsor contour (13.56 m³ each, 298.4 m³ in all); a pool of flower boxes in the physical mix of the records, with modular dimensions that are an assumption; blueberries as built pallets of 120 by 103 by 151.6 cm and 452 kg; a payload of 52,480 kg, of which the rest of the aircraft, taken full of flowers at its chargeable weight target of 18,903 kg, uses about 15,586 kg gross. The chargeable weight target of the main deck is 45,804 kg. Per the workbook, the real flights reached a median of 81% of the target and 93% at best (24 groupings of flights not coded 5Y).
+
+| Scenario | Flower boxes loaded | Flower FBE | Blueberry pallets | Blueberry contours | Volume used | Chargeable weight, main deck (kg) | Share of target | Gross weight, aircraft (kg) | Contours outside the center of gravity tolerance |
+|---|---|---|---|---|---|---|---|---|---|
+| E00_FLOR, flowers only | 4,022 | 2,570.6 | 0 | 0 | 90.4% | 44,973 | 98.2% | 52,478 | 1 |
+| E10_SEG, 10% blueberries, segregated | 3,240 | 1,805.2 | 15 | 7 | 72.5% | 38,065 | 83.1% | 47,976 | 1 |
+| E20_SEG, 20% | 1,817 | 951.0 | 29 | 14 | 51.5% | 29,584 | 64.6% | 42,180 | 2 |
+| E30_SEG, 30% | 0 | 0 | 43 | 22 | 27.0% | 19,409 | 42.4% | 34,995 | 0 |
+| S20_SEG_18OZ, 20% in 18 oz cartons | 1,966 | 1,201.7 | 24 | 12 | 57.3% | 33,977 | 74.2% | 45,785 | 1 |
+| E10_NUC, 10% blueberries, core | 3,229 | 2,118.9 | 15 | 8 | 83.6% | 43,560 | 95.1% | 52,479 | 1 |
+| E20_NUC, 20% | 2,476 | 1,668.6 | 29 | 15 | 76.7% | 42,147 | 92.0% | 52,479 | 1 |
+| E30_NUC, 30% | 1,746 | 1,218.2 | 43 | 22 | 69.8% | 40,728 | 88.9% | 52,479 | 0 |
+| S20_NUC_18OZ, 20% in 18 oz cartons | 2,385 | 1,668.1 | 24 | 12 | 73.8% | 42,145 | 92.0% | 52,478 | 1 |
+
+"Blueberry contours" counts the contours that hold blueberry pallets: alone in the segregated mode, as a core with flowers around in the core mode (two pallets per core, the workbook's maximum).
+
+Reading:
+
+* **Flowers only: weight stops the build before space does.** Version 0 reaches 98.2% of the target and stops at the payload. Rerun with no payload limit it loads 101.1% of the target (46,290 kg, 93.1% of the volume) and the aircraft would weigh 53,558 kg; with the sponsor's 53,000 kg it reaches 99.6%. Under the assumed boxes the 767 is close to balanced between weight and volume, which agrees with the estimate in the workbook.
+* **Segregated blueberries give up chargeable weight.** A contour takes two pallets (904 kg, 27.6% of its volume) in place of about 1,722 kg of flowers that bill about 2,100 kg. At 10% blueberries seven contours hold the fifteen pallets (the partial pallet is low enough to stand beside a full one) and the main deck falls to 83.1% of the target; at 30% the pallets take all 22 contours and no flowers fly on the main deck. The payload no longer binds in any of these cases.
+* **A core with flowers around recovers most of that loss.** With the same pallets as a core, the main deck reaches 95.1% of the target at 10% blueberries, against 83.1% segregated, and 92.0% and 88.9% at 20% and 30%. A contour with two pallets still takes 51 full boxes and 20 half boxes around them. In the three cases the build stops at the payload, and at 30% the payload runs out before any flower reaches the last two contours, which fly with their pallets alone.
+* **Under the payload, blueberries cost chargeable weight.** A kilogram of blueberries bills one kilogram; a kilogram of flowers, at 137.4 kg/m³, bills about 1.21. Once the payload binds, every kilogram of blueberries replaces a kilogram of flowers and the aircraft bills less: 95.1% of the target at 10% blueberries against 98.2% with flowers only, and 452 fewer flower FBE. Without the payload limit the core scenarios would load 97.7%, 96.1% and 94.5% of the target and the aircraft would weigh 53,452 to 54,569 kg. Under the assumed boxes and payload, blueberries do not fill spare weight on the 767; they compete for it, as the workbook anticipated.
+* **One pallet per core is worse.** Spreading the pallets one per contour loads 89.6% of the target at 10% blueberries and cannot take the 29 or 43 pallets of the other two scenarios in 22 contours.
+* **Center of gravity.** After the load is centered, at most two contours per scenario stay outside the 10% tolerance: the one that holds the partial pallet in the segregated mode and the last contour that takes flowers when the payload or the stock stops it midway.
+* **Arrival order.** Ten random arrival orders of the flowers only scenario load 71% to 73% of the target (mean 71.8%; 1,858 to 1,905 FBE against 2,571 sorted), with at most two contours outside the center of gravity tolerance. That is below the 81% median of the real flights, so the rule is weaker than what the handlers do and cannot stand for the current build without calibration; the difference between the sorted and the arrival order runs overstates the value of sorting.
+
+**Limits of these results.** They rest on assumed box dimensions that stack without gaps, on a pool that always offers a box that fits, on one density for every flower box and on the team's reading of how the bands are anchored. They show how the rule behaves and which constraint binds; they are not a projection of what the sponsor would gain.
 
 ## 10. Assumptions register
 
@@ -285,6 +346,7 @@ The full register is `docs/ASSUMPTIONS.md`: every input the sponsor's data does 
 | Weight per box | Waybill gross spread by volume | Assumption | No line level weight | `data/catalog.py` |
 | Rim and height datum | 2.5 cm rim; heights from the top of the base | Assumption | No source | `config/ulds.json` |
 | Blueberry carton | 40 x 30 x 10 cm, 2.3 kg | Reference (net weight) and assumption | FreshPlaza (2024) | `config/products.json` |
+| Test scenarios | Sponsor contour in bands (13.56 m³), modular flower boxes, built blueberry pallets, payload 52,480 kg | Sponsor values and assumptions, as flagged in the workbook | `sets_prueba_heuristico_v1.xlsx` (team, 7 November 2026) | the workbook; `config/ulds.json` (`PAG_MD767_ELITE`) |
 | Support, contour center of gravity | 80% of the base; 10% of length and width | Assumption | Team choice | `PackingRules` |
 
 ## 11. HTTP API reference
@@ -297,7 +359,7 @@ Start with `python -m uld_planner serve` (or `uvicorn uld_planner.api:app`). Ope
 | `GET /v1/catalog/ulds` | ULD catalog with usable volume, limits, status and source |
 | `GET /v1/catalog/aircraft`, `GET /v1/catalog/aircraft/{code}` | Aircraft layouts, with group limits and balance limits |
 | `GET /v1/catalog/blueberry-boxes` | Blueberry carton assumptions |
-| `POST /v1/plan` | Build plan (stage one and, with an aircraft, stage two); answers 501 until a stage one heuristic exists |
+| `POST /v1/plan` | Build plan (stage one and, with an aircraft, stage two) |
 | `POST /v1/assign` | Stage two only, for contours built elsewhere |
 | `POST /v1/economics/consolidation` | Chargeable weight with and without consolidating blueberries |
 
@@ -308,7 +370,7 @@ Start with `python -m uld_planner serve` (or `uvicorn uld_planner.api:app`). Ope
 | `boxes` | list | `id`, `length`, `width`, `height` (cm), `weight` (kg per box), `quantity` (boxes still to load), `product` (`flower` or `blueberry`), optional `priority`, `fbe`, `value`, `orientation` (`upright`, `fixed`, `all`), `max_load_on_top` |
 | `aircraft` | string or null | Aircraft code (for example `b767-300f`); its positions are the contours |
 | `uld_codes`, `uld_counts` | list, map | Contours without an aircraft: types to open (`min_ulds`) or a fixed count per type |
-| `rules` | object | `mode`, `min_support`, `max_stack_height`, `cg_tolerance_x/y`, `enforce_cg`, `berry_policy`, `berry_reserved_kg`, `berry_share_max` |
+| `rules` | object | `mode`, `min_support`, `max_stack_height`, `cg_tolerance_x/y`, `enforce_cg`, `berry_policy`, `berry_reserved_kg`, `berry_share_max`, `segregate`, `berry_core`, `core_margin` |
 | `existing_ulds` | list | Contours already built: `uld_id`, `uld_type`, `position`, `closed`, `placements` (box coordinates as returned with `include_placements`) |
 | `stage2`, `stage2_method` | bool, string | Run stage two (`mip` or `greedy`) |
 | `include_placements`, `include_instructions` | bool | Return every box coordinate and the build steps |
@@ -329,7 +391,8 @@ Example: `examples/request_example.json`. A replanning call sends the same box l
 |---|---|
 | `baseline [--divisor]` | `waybill_baseline.csv`, `flight_baseline.csv`, `box_catalog.csv`, `proxy_shapes.csv`, `calibration_by_waybill.csv`, `ballast_by_berry_density.csv`, `baseline_totals.json` |
 | `flights` | Flight instances with volume, density and dimension coverage |
-| `plan --flight KEY [--aircraft] [--mode] [--berries N] [--policy] [--png] [--placements]` | `outputs/plans/<flight>.json` and `.html`, optional PNG per contour; stops with a message until a stage one heuristic exists |
+| `plan --flight KEY [--aircraft] [--mode] [--berries N] [--policy] [--png] [--placements]` | `outputs/plans/<flight>.json` and `.html`, optional PNG per contour |
+| `scenarios [IDS] [--order size\|arrival] [--seed N] [--seeds K] [--payload KG] [--core N] [--png]` | Runs the test scenarios of the team's workbook (default: every one the heuristic covers: flowers only, segregated, and core without flowers on top): `outputs/scenarios/<id>_<order>.json` and `.html`, `summary_<order>.md` and `.json`, optional PNG per contour |
 | `request FILE [--output]` | Runs an API request file offline |
 | `serve [--host] [--port]` | HTTP API |
 
@@ -349,7 +412,7 @@ Deploy from the `uld_planner` folder with the Vercel CLI (`vercel deploy`), or c
 
 Points to keep in mind:
 
-* **Runtime.** The function allows 300 seconds; the runtime of a plan depends on the new stage one heuristic.
+* **Runtime.** The function allows 300 seconds; version 0 builds the contours of a historical flight of 5,380 boxes in about 0.2 seconds.
 * **No persistent state.** The API keeps nothing between calls; replanning works by sending back the contours already built (`existing_ulds`).
 * **Data.** The sponsor workbooks are not part of the deployment and the API never reads them; it plans whatever box list the request carries.
 * **Access.** The API has no authentication. Before exposing it beyond the team, protect the deployment (for example with Vercel's deployment protection) so that nobody else can run plans on it.
@@ -358,11 +421,12 @@ Verified on 28 October 2026 in a clean environment with the core dependencies on
 
 ## 13. Tests
 
-`python -m pytest` runs 19 tests in about 10 seconds. They cover: contour volume, chamfer and bevel checks and the support rule, through the independent validator; orientations; stage two one to one and compatible assignment, the MIP not worse than the greedy rule, and row, zone and cumulative limits with both methods; the exact MIP within the knapsack bound; the consolidation formula; flight normalization and dimension parsing; the baseline figures of the data report; that packing lines are never deduplicated; calibration of a flight to its billed volume; and the API: catalog, input validation, consolidation, and the 501 answer of the plan call while stage one has no heuristic. Tests that need the sponsor workbooks are skipped when the files are absent.
+`python -m pytest` runs 30 tests in about 10 seconds. They cover: contour volume, chamfer, bevel and band checks and the support rule, through the independent validator; orientations; version 0 of the heuristic (the box count of a contour worked by hand, topping up, weight and payload limits, segregated contours with pallets on the floor, the blueberry core with its margins and the flowers around it, a reproducible arrival order, contours received already built, opening contours until everything flies, and three scenarios of the workbook); stage two one to one and compatible assignment, the MIP not worse than the greedy rule, and row, zone and cumulative limits with both methods; the exact MIP within the knapsack bound; the consolidation formula; flight normalization and dimension parsing; the baseline figures of the data report; that packing lines are never deduplicated; calibration of a flight to its billed volume; and the API: catalog, input validation, consolidation, and a plan call with and without an aircraft. Tests that need the sponsor workbooks or the scenario workbook are skipped when the files are absent.
 
 ## 14. Limitations and next steps
 
-* **Stage one heuristic.** Removed on 9 November 2026; to be redesigned from a simpler starting point.
+* **Stage one heuristic.** Version 0 is deliberately simple (Section 5.4): one stack on top of each column, rows that keep the depth of their first box, no steering of the center of gravity beyond centering the load, no flowers on top of blueberry pallets, a core that is always centered instead of placed where the boxes around it fit best, no improvement phase. Next steps, in order: the gap against the exact model on small instances, extreme points (the constructive rule named in Delivery 2), real box dimensions, and the build mode with low blueberry pallets under the flowers.
+* **Comparison with the current build.** The arrival order rule loads less than the real flights did (Section 9.3), so it does not yet stand for the handlers' practice; the real fill of the records remains the reference.
 * **Aircraft data.** The aircraft file now rests on public sources, but not on the weight and balance manual of the carrier that flies Elite's cargo, and the aircraft type differs by carrier (Section 10). The empty aircraft and fuel are not in the balance model.
 * **Box master.** Two thirds of the boxes are imputed. A box master with dimensions, tare and permitted orientations for the 90 aliases (request 2) replaces the proxies without code changes: dimensions go into the box list. The 13 most shipped aliases without dimensions were sent to the sponsor for measurement; their volumes estimated from billing are ready as an interim input.
 * **Blueberries.** Cartons, density, quantities and compatibility with flowers are assumptions (request 4). The policies and the consolidation formula are ready to be fed real values.

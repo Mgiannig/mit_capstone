@@ -84,6 +84,11 @@ class ULDType:
     The admissible region is the bounding box [0, length] x [0, width] x [0, height]
     intersected with the half spaces. Side chamfers of main deck and lower deck
     contours are expressed as half spaces in (y, z).
+
+    ``bands`` describes a stepped contour instead: pairs (top height, usable width from
+    y = 0) in increasing height, with widths that never grow. The region is not convex,
+    so it cannot be written as half spaces; a box is inside if it fits the width of
+    every band it reaches.
     """
 
     code: str
@@ -97,10 +102,22 @@ class ULDType:
     deck: str = "main"
     source: str = ""
     status: str = "assumption"
+    bands: List[Tuple[float, float]] = field(default_factory=list)
 
     @property
     def payload_kg(self) -> float:
         return self.max_gross_kg - self.tare_kg
+
+    def band_width(self, z_top: float) -> float:
+        """Usable width (from y = 0) for a box whose top is at ``z_top``: the width of
+        the highest band it reaches. The full width when the contour has no bands."""
+        w = self.width
+        z_from = 0.0
+        for z_to, bw in self.bands:
+            if z_top > z_from + 1e-9:
+                w = min(w, bw)
+            z_from = z_to
+        return w
 
     @property
     def x_invariant(self) -> bool:
@@ -114,8 +131,16 @@ class ULDType:
         """Volume of the admissible region (cm3), by numerical integration on a grid."""
         import numpy as np
 
-        if not self.halfspaces:
+        if not self.halfspaces and not self.bands:
             return self.length * self.width * self.height
+        if not self.halfspaces:
+            area, z_from = 0.0, 0.0
+            for z_to, bw in self.bands:
+                area += min(bw, self.width) * max(0.0, min(z_to, self.height) - z_from)
+                z_from = z_to
+            return self.length * (area + self.width * max(0.0, self.height - z_from))
+        if self.bands:
+            raise NotImplementedError("a contour with both bands and half spaces has no volume formula")
         if self.x_invariant:
             ys = np.arange(step / 2, self.width, step)
             zs = np.arange(step / 2, self.height, step)
@@ -192,6 +217,13 @@ class PackingRules:
     berry_policy: str = "residual"
     berry_reserved_kg: float = 0.0
     berry_share_max: Optional[float] = None
+    # A contour holds one product only (flowers or blueberries, never both).
+    segregate: bool = False
+    # Blueberry core: up to this many blueberry units (built pallets) stand side by side
+    # along the length in the middle of each contour, at least core_margin cm from the
+    # usable edges of the base, and flowers fill the floor around them (0: no core).
+    berry_core: int = 0
+    core_margin: float = 0.0
     # Loading mode: "max_load" (fixed set of contours, choose what to load; charter) or
     # "min_ulds" (load everything with as few contours as possible; commercial booking).
     mode: str = "max_load"
