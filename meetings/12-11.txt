@@ -1,0 +1,34 @@
+explicar cuidadosamente cuantas veces se podría repetir este tipo de arreglo. N veces dependiendo la postura que explique
+
+la palabra segregado no tiene mucho sentido.
+
+Incluir la cantidad total de pallets
+
+
+
+comapraciones entre pallets.  tengo un pallet optimizado que me lo arregló la herusitica vs un pallet hoy en día en la practica. 
+ver cual fue la demanda en un avión y compararlo. al menos números grusos. un avión carga tantas flores, con nuestro algoritmo pas esto, nos da una diferencia del 7% más o menos.
+
+
+si no hay algún ahorro ahora no pasa nada porque nos falta un entregable más con otro step de optimizatcion
+
+dejar la comparación abierta para la comparación final
+
+
+
+reflexiones del asesor: 
+-hay avance, pero los reviewers van a decir que necesitamos una estrategia muy clara de cómo lo vamos a describir. Cómo nos inspiramos para crear esto. 
+-Coherencia de cómo va a quedar esta sección dentro del documento. Cómo se va a insertar dentro del documento.
+-Tiene que haber una estructura muy clara y estrategia en lo que queremos reflejar. Documentar bien cuales son las metodological settings. Queremos entregar preliminar? o qué. Los resultados son suceptibles de mejora. Preliminar. Indicar que no es el algoritmo final. Documentar por qué hicimos las instancias de correr los pallets de esta manera. 
+
+Por que los análisis de los % de meta de peso facturable. 
+
+
+Se va a evaluar en base a la revisión de la literatura y como todo esto hace match con lo que estamos haciendo ahora.
+
+sección numero 4 puede ser el caso de estudio. O sea la presentación de la empresa, sin decir que es elite group.Es la aplicación que estamos haciendo para validar el algoritmo y metodología. Se da en una empresa que (…) docuemntar rápidamente la manera en la que se da la ruta, extendiendo un poco más. Los datos que ocupamos de la compañía, sin decir detalles, como se conecta LATAM con Bogotá, Miami, mencionar los datalles de cómo se dan estos procesos. 
+
+Sección 5: resultados. Cada tabla y figura la tenemos que explicar a detalle. Si lo sacamos de la revisión, de donde nos inspiramos, decisión conjunto con asesores. 
+
+Es importante ir haciendo una conexión entre lo que vamos generando en resultados de los armados de los pallets peso facturable, comparativa. Discutir con argumentos de donde viene cada cosa. 
+
