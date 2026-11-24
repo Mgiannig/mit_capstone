@@ -1,0 +1,39 @@
+
+
+ comentarios de forma: no es claro cómo seguirlo y entenderfr exactamente lo que está haciendo. 
+Actualmente solo tien una primera asignación.  Se puede mejorar bastante. Hay rutinas que podemos agregarle para mejorarlo. Destruimos una solución parcialmente. Quizas desturir un pallet y volverrlo a armar, dcosntruri y reconstruir. Por ahora está bien. Hay que mejorar el pseudocidogo. Darle una segunda revisada, linea a linea. Apoyarme en los pseudocidogos de otros papers. 
+
+El objetivo de la heurística debe por lo mínimo asegurar que puede hacer lo mismo que hacen los del sponsor pero mejorar. 
+
+
+
+Hagamos una herusitica los mismos pasos que tenemos. Hagamos un sorting con 50 que tenemos. En cada bache que lleguemos ordenamos.. No optimizar todos los baches al mismo tiempo.
+cuantas cjas llegan por bache? preguntar a claudia. 
+
+En el pseudocodigo aclara que lo que tenemos antes es el estado inicial. Optimizas el bache que llega teniendo en cuenta que tenemos. La suam de cada bache debe dar las cajas totales. 
+No podemos dejar que lleguen cajas cosntntemn
+
+
+análisis de sensibilidad: uno que tenemos todo, cuando tenemos todo vs cuando tenemos todo, vs cuando tenemos baches, vs 
+1: dejamos que el modelo tenga todo
+2: Mazeado: llega uno x uno x uno (El mas realista)
+3: shiping consolidation: demorar el armado de ese pallet: el tradeoff es importante fijar una condición. Ej no permitir al modelo esperar más de x horas. Dado que 
+
+
+Queremos saber si podemos combinar arandonos con flores. :Primero estamos seguros de que el algoritmo llena el avión con flores. Esto hay que reforzarlo más ante la vista de los reviewers. Hacer análisis de sensibildiad donde vemos como combinar los arándonos con las flores y como va quedando.
+Con eso cumplis:
+1: llenamos el avión
+2: damos una herramienta que da posibilidad de que se puede mandar aviones con arándanos. Hacer algunos diagramas. No nos olvidemos que el objetivo del capstone es ver como mandar arandonos con flores, sin dejar de cumplir la demanda.
+
+
+Realmente ahora mismo no hay un proceso de mejora donde destruimos pallets. Hay alguna manera de reasignar lo que ya construir? puedo romper un pallet ya armado para reasignar sus cajitas en otros pallets ya armados? obviamente dentro del Bach.
+
+variable neightborhood fetch ALNS: adaptative neightborhood fetch. VNS. También podemos destruir y armar otra vez el bache una vez
+en el que recibimos tratemos de destruir
+
+buscar papers de VNS y ALNS. Buscar paper de Mauricio Gamez.
+
+Cómo sabemos que no hay algo mejor? si es que no probamos otra cosas. 
+
+Nuestro algoritmo construye pero no mejora. No nos interesa mucho el tiempo de ejecución. Pero si estaría bueno mostrar graficos de como queda con el constructivo vs el constructivo vs mejora
+comparar numero de ulds, numero de cajas transportadas
