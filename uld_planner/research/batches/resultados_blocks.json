@@ -1,0 +1,11009 @@
+{
+ "C1|one|k2|0": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 208,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.86,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.02,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 168,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 182,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.86,
+   "seconds": 6.94,
+   "seconds_worst_truck": 1.38,
+   "evaluations": 587,
+   "moves": 5,
+   "accepted": {
+    "one:SPLIT": 5
+   },
+   "rule_shares": {
+    "SPLIT": 0.238,
+    "V0": 0.762
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 209,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k2|1": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 132,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 164,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 113,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 6.83,
+   "seconds_worst_truck": 2.72,
+   "evaluations": 453,
+   "moves": 6,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 5
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.238,
+    "V0": 0.714
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 201,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k2|2": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 214,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11
+    ],
+    [
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16
+    ],
+    [
+     7,
+     11,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4.14,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.02,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 168,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 176,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11
+    ],
+    [
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16
+    ],
+    [
+     11,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 8.71,
+   "seconds_worst_truck": 2.71,
+   "evaluations": 643,
+   "moves": 6,
+   "accepted": {
+    "one:SPLIT": 6
+   },
+   "rule_shares": {
+    "SPLIT": 0.238,
+    "V0": 0.762
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 201,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k2|3": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 189,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11
+    ],
+    [
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     16,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4.14,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.02,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 167,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 177,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11
+    ],
+    [
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     16,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4.14,
+   "seconds": 8.12,
+   "seconds_worst_truck": 2.3,
+   "evaluations": 562,
+   "moves": 5,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 4
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.19,
+    "V0": 0.762
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 205,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k2|4": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 186,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12
+    ],
+    [
+     8,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.02,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 148,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 142,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12
+    ],
+    [
+     8,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 7.64,
+   "seconds_worst_truck": 2.2,
+   "evaluations": 573,
+   "moves": 7,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 6
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.238,
+    "V0": 0.714
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 203,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k2|5": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 208,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     15,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.02,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 164,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 163,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     15,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 9.44,
+   "seconds_worst_truck": 2.52,
+   "evaluations": 594,
+   "moves": 9,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 8
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.381,
+    "V0": 0.571
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 202,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k2|6": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 207,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.86,
+   "seconds": 0.1,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 167,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 186,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.86,
+   "seconds": 8.13,
+   "seconds_worst_truck": 2.95,
+   "evaluations": 539,
+   "moves": 6,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 5
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.19,
+    "V0": 0.762
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 211,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k2|7": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 191,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4.14,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 153,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 143,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4.14,
+   "seconds": 8.8,
+   "seconds_worst_truck": 3.41,
+   "evaluations": 558,
+   "moves": 7,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 6
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.238,
+    "V0": 0.714
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 204,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k2|8": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 184,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11
+    ],
+    [
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 173,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 140,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11
+    ],
+    [
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 9.24,
+   "seconds_worst_truck": 4.96,
+   "evaluations": 433,
+   "moves": 6,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 5
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.238,
+    "V0": 0.714
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 208,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k2|9": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 221,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15
+    ],
+    [
+     13,
+     15,
+     16,
+     17
+    ],
+    [
+     7,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4.14,
+   "seconds": 0.14,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 161,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 183,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15
+    ],
+    [
+     13,
+     15,
+     16,
+     17
+    ],
+    [
+     7,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4.14,
+   "seconds": 10.23,
+   "seconds_worst_truck": 2.3,
+   "evaluations": 695,
+   "moves": 7,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 6
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.238,
+    "V0": 0.714
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 208,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|0": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 193,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 180,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 182,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 8.82,
+   "seconds_worst_truck": 3.95,
+   "evaluations": 385,
+   "moves": 3,
+   "accepted": {
+    "one:SPLIT": 3
+   },
+   "rule_shares": {
+    "SPLIT": 0.143,
+    "V0": 0.857
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 209,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|1": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 122,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 187,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 120,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 8.26,
+   "seconds_worst_truck": 6.12,
+   "evaluations": 291,
+   "moves": 3,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 2
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.095,
+    "V0": 0.857
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 207,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|2": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 194,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6.25,
+   "seconds": 0.1,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 186,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 176,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6.25,
+   "seconds": 8.43,
+   "seconds_worst_truck": 3.52,
+   "evaluations": 384,
+   "moves": 4,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 3
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.095,
+    "V0": 0.857
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 201,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|3": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 189,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 182,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 170,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 8.37,
+   "seconds_worst_truck": 3.11,
+   "evaluations": 385,
+   "moves": 5,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 4
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.19,
+    "V0": 0.762
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 199,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|4": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 170,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.02,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 172,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 142,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     8,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6.25,
+   "seconds": 8.35,
+   "seconds_worst_truck": 3.71,
+   "evaluations": 419,
+   "moves": 5,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 4
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.19,
+    "V0": 0.762
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 199,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|5": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 181,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 186,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 170,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 8.84,
+   "seconds_worst_truck": 3.57,
+   "evaluations": 329,
+   "moves": 4,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 3
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.143,
+    "V0": 0.81
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 207,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|6": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 198,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 176,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 176,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 7.16,
+   "seconds_worst_truck": 3.69,
+   "evaluations": 306,
+   "moves": 3,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 2
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.095,
+    "V0": 0.857
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 207,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|7": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 157,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 183,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 142,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 8.95,
+   "seconds_worst_truck": 4.65,
+   "evaluations": 377,
+   "moves": 5,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 4
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.19,
+    "V0": 0.762
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 209,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|8": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 157,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 184,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 174,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 7.4,
+   "seconds_worst_truck": 4.59,
+   "evaluations": 298,
+   "moves": 3,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 2
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.095,
+    "V0": 0.857
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 197,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C1|one|k4|9": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 203,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     10,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6.25,
+   "seconds": 0.13,
+   "seconds_worst_truck": 0.05,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 175,
+   "real_loaded_with_extra": 4255
+  },
+  "v2": {
+   "boxes": 4255,
+   "loaded": 4255,
+   "contours": 21,
+   "last_contour_boxes": 176,
+   "volume_share": 0.8546,
+   "chw_kg": 42499.5,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     10,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 6.25,
+   "seconds": 9.04,
+   "seconds_worst_truck": 3.32,
+   "evaluations": 400,
+   "moves": 4,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 3
+   },
+   "rule_shares": {
+    "AREA": 0.048,
+    "SPLIT": 0.143,
+    "V0": 0.81
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 764,
+   "extra_loaded": 201,
+   "real_loaded_with_extra": 4255
+  }
+ },
+ "C2|one|k2|0": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 27,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     8,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     13,
+     18,
+     19
+    ],
+    [
+     13,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.78,
+   "seconds": 0.14,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 331,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 229,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     8,
+     11,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     13,
+     18,
+     19
+    ],
+    [
+     13,
+     19
+    ],
+    [
+     19
+    ]
+   ],
+   "contours_per_truck": 3.56,
+   "seconds": 14.22,
+   "seconds_worst_truck": 5.04,
+   "evaluations": 730,
+   "moves": 9,
+   "accepted": {
+    "one:AREA": 4,
+    "one:SPLIT": 5
+   },
+   "rule_shares": {
+    "AREA": 0.15,
+    "SPLIT": 0.2,
+    "V0": 0.65
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 370,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k2|1": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 58,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     3,
+     9,
+     10
+    ],
+    [
+     3,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     3,
+     8,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.89,
+   "seconds": 0.12,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 328,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 9,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     3,
+     9,
+     10
+    ],
+    [
+     3,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     3,
+     6,
+     7,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.89,
+   "seconds": 14.22,
+   "seconds_worst_truck": 5.96,
+   "evaluations": 612,
+   "moves": 9,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 7,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.095,
+    "SPLIT": 0.238,
+    "V0": 0.667
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 361,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k2|2": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 30,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     1,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     11
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     14,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.56,
+   "seconds": 0.13,
+   "seconds_worst_truck": 0.02,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 304,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 1,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     1,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     11
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     14,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.56,
+   "seconds": 15.48,
+   "seconds_worst_truck": 4.57,
+   "evaluations": 853,
+   "moves": 13,
+   "accepted": {
+    "one:AREA": 4,
+    "one:SPLIT": 9
+   },
+   "rule_shares": {
+    "AREA": 0.095,
+    "SPLIT": 0.333,
+    "V0": 0.571
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 356,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k2|3": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 104,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     5,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.44,
+   "seconds": 0.11,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 305,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 419,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9
+    ],
+    [
+     5,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 3.22,
+   "seconds": 10.61,
+   "seconds_worst_truck": 4.02,
+   "evaluations": 632,
+   "moves": 14,
+   "accepted": {
+    "one:AREA": 5,
+    "one:SPLIT": 9
+   },
+   "rule_shares": {
+    "AREA": 0.2,
+    "SPLIT": 0.3,
+    "V0": 0.5
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 361,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k2|4": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 52,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 5,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     0,
+     3,
+     11,
+     12,
+     15,
+     16
+    ],
+    [
+     12,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.1,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 304,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 426,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     0,
+     11,
+     12,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19
+    ]
+   ],
+   "contours_per_truck": 3.56,
+   "seconds": 11.15,
+   "seconds_worst_truck": 3.95,
+   "evaluations": 585,
+   "moves": 11,
+   "accepted": {
+    "one:AREA": 4,
+    "one:SPLIT": 7
+   },
+   "rule_shares": {
+    "AREA": 0.15,
+    "SPLIT": 0.25,
+    "V0": 0.6
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 349,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k2|5": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 83,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     7,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.44,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 309,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 4,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     7,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.44,
+   "seconds": 13.54,
+   "seconds_worst_truck": 5.91,
+   "evaluations": 712,
+   "moves": 12,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 7,
+    "tail:AREA": 2,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.476,
+    "SPLIT": 0.143,
+    "V0": 0.381
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 363,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k2|6": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 36,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     9,
+     11,
+     12,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     16,
+     18,
+     19,
+     20
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.12,
+   "seconds_worst_truck": 0.02,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 316,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 356,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 5,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     4,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     4,
+     9,
+     11,
+     12,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     16,
+     18,
+     19
+    ],
+    [
+     19
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 11.74,
+   "seconds_worst_truck": 3.54,
+   "evaluations": 713,
+   "moves": 11,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 8
+   },
+   "rule_shares": {
+    "AREA": 0.05,
+    "SPLIT": 0.35,
+    "V0": 0.6
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 354,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k2|7": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 47,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     10
+    ],
+    [
+     1,
+     2,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     15,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.67,
+   "seconds": 0.14,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 322,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 396,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     10
+    ],
+    [
+     1,
+     2,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     14,
+     16,
+     19
+    ]
+   ],
+   "contours_per_truck": 3.44,
+   "seconds": 11.51,
+   "seconds_worst_truck": 5.68,
+   "evaluations": 631,
+   "moves": 9,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 6,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.25,
+    "SPLIT": 0.15,
+    "V0": 0.6
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 363,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k2|8": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 118,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 2,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     3,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     3,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.56,
+   "seconds": 0.14,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 295,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 39,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     3,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     3,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.56,
+   "seconds": 9.98,
+   "seconds_worst_truck": 3.37,
+   "evaluations": 522,
+   "moves": 12,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 7,
+    "tail:AREA": 1,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.19,
+    "SPLIT": 0.286,
+    "V0": 0.524
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 342,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k2|9": {
+  "blocks": 9,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 35,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     5,
+     6,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     13,
+     17
+    ],
+    [
+     13,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.89,
+   "seconds": 0.14,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 312,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 1,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 9,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     5,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     13,
+     16,
+     17
+    ],
+    [
+     13,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 3.78,
+   "seconds": 11.93,
+   "seconds_worst_truck": 2.88,
+   "evaluations": 825,
+   "moves": 8,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 6
+   },
+   "rule_shares": {
+    "AREA": 0.095,
+    "SPLIT": 0.286,
+    "V0": 0.619
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 366,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|0": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 9,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     8,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     15,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.6,
+   "seconds": 0.1,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 339,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 248,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     8,
+     10,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19
+    ],
+    [
+     19
+    ]
+   ],
+   "contours_per_truck": 5.2,
+   "seconds": 11.0,
+   "seconds_worst_truck": 4.24,
+   "evaluations": 546,
+   "moves": 7,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 4,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.25,
+    "SPLIT": 0.15,
+    "V0": 0.6
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 373,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|1": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 58,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     6,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.4,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 328,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 9,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     6,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.4,
+   "seconds": 9.16,
+   "seconds_worst_truck": 4.36,
+   "evaluations": 404,
+   "moves": 8,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 6
+   },
+   "rule_shares": {
+    "AREA": 0.095,
+    "SPLIT": 0.19,
+    "V0": 0.714
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 361,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|2": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 30,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     3,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.2,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 329,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 332,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     3,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19
+    ]
+   ],
+   "contours_per_truck": 5,
+   "seconds": 9.22,
+   "seconds_worst_truck": 4.24,
+   "evaluations": 467,
+   "moves": 7,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 4,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.4,
+    "SPLIT": 0.15,
+    "V0": 0.45
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 384,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|3": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 32,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     5,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.4,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 332,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 418,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     5,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 5,
+   "seconds": 8.83,
+   "seconds_worst_truck": 4.21,
+   "evaluations": 392,
+   "moves": 9,
+   "accepted": {
+    "one:AREA": 4,
+    "one:SPLIT": 5
+   },
+   "rule_shares": {
+    "AREA": 0.2,
+    "SPLIT": 0.1,
+    "V0": 0.7
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 363,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|4": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 3,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 5,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     0,
+     4,
+     10,
+     11,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.8,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 317,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 439,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     0,
+     10,
+     11,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19
+    ]
+   ],
+   "contours_per_truck": 5.4,
+   "seconds": 7.69,
+   "seconds_worst_truck": 3.53,
+   "evaluations": 384,
+   "moves": 7,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 4
+   },
+   "rule_shares": {
+    "AREA": 0.1,
+    "SPLIT": 0.1,
+    "V0": 0.8
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 363,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|5": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 54,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     7,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.2,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 330,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 411,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     7,
+     19
+    ]
+   ],
+   "contours_per_truck": 5,
+   "seconds": 11.36,
+   "seconds_worst_truck": 6.61,
+   "evaluations": 428,
+   "moves": 10,
+   "accepted": {
+    "one:AREA": 7,
+    "one:SPLIT": 3
+   },
+   "rule_shares": {
+    "AREA": 0.3,
+    "SPLIT": 0.05,
+    "V0": 0.65
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 377,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|6": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 23,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     5,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.2,
+   "seconds": 0.1,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 327,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 418,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19
+    ]
+   ],
+   "contours_per_truck": 5,
+   "seconds": 9.53,
+   "seconds_worst_truck": 4.07,
+   "evaluations": 450,
+   "moves": 7,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 4
+   },
+   "rule_shares": {
+    "AREA": 0.1,
+    "SPLIT": 0.15,
+    "V0": 0.75
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 354,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|7": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 34,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     1,
+     2,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.4,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 333,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 385,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     1,
+     2,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19
+    ]
+   ],
+   "contours_per_truck": 5.2,
+   "seconds": 8.58,
+   "seconds_worst_truck": 5.12,
+   "evaluations": 380,
+   "moves": 8,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 5
+   },
+   "rule_shares": {
+    "AREA": 0.15,
+    "SPLIT": 0.15,
+    "V0": 0.7
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 374,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|8": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 74,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.2,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 313,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 3,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.2,
+   "seconds": 11.43,
+   "seconds_worst_truck": 6.47,
+   "evaluations": 409,
+   "moves": 9,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 4,
+    "tail:AREA": 1,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.19,
+    "SPLIT": 0.381,
+    "V0": 0.429
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 364,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C2|one|k4|9": {
+  "blocks": 5,
+  "v0": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 21,
+   "last_contour_boxes": 33,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     13,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "contours_per_truck": 5.8,
+   "seconds": 0.1,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 324,
+   "real_loaded_with_extra": 5363
+  },
+  "v2": {
+   "boxes": 5363,
+   "loaded": 5363,
+   "contours": 20,
+   "last_contour_boxes": 369,
+   "volume_share": 0.8478,
+   "chw_kg": 42161.0,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 5,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     3,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     13,
+     16,
+     17,
+     18,
+     19
+    ],
+    [
+     19
+    ]
+   ],
+   "contours_per_truck": 5.4,
+   "seconds": 12.9,
+   "seconds_worst_truck": 5.31,
+   "evaluations": 567,
+   "moves": 8,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 4,
+    "tail:AREA": 1,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.1,
+    "SPLIT": 0.2,
+    "V0": 0.7
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1016,
+   "extra_loaded": 365,
+   "real_loaded_with_extra": 5363
+  }
+ },
+ "C3|one|k2|0": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 2,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     10,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 451,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 107,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 2,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     2,
+     3,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 6.65,
+   "seconds_worst_truck": 3.0,
+   "evaluations": 418,
+   "moves": 11,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 10
+   },
+   "rule_shares": {
+    "SPLIT": 0.421,
+    "V0": 0.579
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 521,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k2|1": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 303,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     4,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 3.71,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 440,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 249,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     4,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 3.71,
+   "seconds": 8.21,
+   "seconds_worst_truck": 4.23,
+   "evaluations": 474,
+   "moves": 13,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 12
+   },
+   "rule_shares": {
+    "AREA": 0.053,
+    "SPLIT": 0.579,
+    "V0": 0.368
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 519,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k2|2": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 14,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 421,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 102,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 2,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     0,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     12,
+     13,
+     14
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 7.76,
+   "seconds_worst_truck": 2.2,
+   "evaluations": 561,
+   "moves": 13,
+   "accepted": {
+    "one:SPLIT": 13
+   },
+   "rule_shares": {
+    "SPLIT": 0.526,
+    "V0": 0.474
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 528,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k2|3": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 60,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 3.86,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 397,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 281,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     14,
+     15,
+     16
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 8.95,
+   "seconds_worst_truck": 3.1,
+   "evaluations": 554,
+   "moves": 14,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 12
+   },
+   "rule_shares": {
+    "SPLIT": 0.579,
+    "V0": 0.421
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 495,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k2|4": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 20,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     3,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ],
+    [
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 429,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 250,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     3,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 3.86,
+   "seconds": 8.72,
+   "seconds_worst_truck": 2.79,
+   "evaluations": 602,
+   "moves": 15,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 13,
+    "one:V0": 1
+   },
+   "rule_shares": {
+    "SPLIT": 0.632,
+    "V0": 0.368
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 506,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k2|5": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 49,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 4.14,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 402,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 278,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 8.74,
+   "seconds_worst_truck": 4.26,
+   "evaluations": 490,
+   "moves": 14,
+   "accepted": {
+    "one:SPLIT": 14
+   },
+   "rule_shares": {
+    "SPLIT": 0.632,
+    "V0": 0.368
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 496,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k2|6": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 22,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 3.71,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 424,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 107,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 3.57,
+   "seconds": 5.99,
+   "seconds_worst_truck": 4.25,
+   "evaluations": 368,
+   "moves": 12,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 11
+   },
+   "rule_shares": {
+    "AREA": 0.053,
+    "SPLIT": 0.526,
+    "V0": 0.421
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 524,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k2|7": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 20,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     2,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 4,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 413,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 213,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     2,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 3.86,
+   "seconds": 8.46,
+   "seconds_worst_truck": 3.33,
+   "evaluations": 582,
+   "moves": 13,
+   "accepted": {
+    "one:SPLIT": 13
+   },
+   "rule_shares": {
+    "SPLIT": 0.579,
+    "V0": 0.421
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 501,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k2|8": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 308,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     9,
+     14
+    ],
+    [
+     14,
+     15,
+     16
+    ],
+    [
+     9,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 4.29,
+   "seconds": 0.1,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 429,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 262,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     0,
+     8,
+     13,
+     14
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     9,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 4.29,
+   "seconds": 8.71,
+   "seconds_worst_truck": 2.02,
+   "evaluations": 584,
+   "moves": 13,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 12
+   },
+   "rule_shares": {
+    "SPLIT": 0.474,
+    "V0": 0.526
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 511,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k2|9": {
+  "blocks": 7,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 14,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 3.86,
+   "seconds": 0.06,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 422,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 100,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 2,
+   "other_violations": [],
+   "trucks": 7,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 3.57,
+   "seconds": 6.56,
+   "seconds_worst_truck": 4.62,
+   "evaluations": 362,
+   "moves": 12,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 10
+   },
+   "rule_shares": {
+    "AREA": 0.105,
+    "SPLIT": 0.526,
+    "V0": 0.368
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 537,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|0": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 2,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.1,
+   "seconds_worst_truck": 0.05,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 455,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 92,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     1,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 10.15,
+   "seconds_worst_truck": 6.87,
+   "evaluations": 377,
+   "moves": 16,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 11,
+    "tail:AREA": 1,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.158,
+    "SPLIT": 0.632,
+    "V0": 0.211
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 541,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|1": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 318,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     4,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 442,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 234,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     3,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 5.5,
+   "seconds": 7.37,
+   "seconds_worst_truck": 4.85,
+   "evaluations": 285,
+   "moves": 11,
+   "accepted": {
+    "one:SPLIT": 11
+   },
+   "rule_shares": {
+    "SPLIT": 0.526,
+    "V0": 0.474
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 524,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|2": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 12,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 440,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 100,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 2,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     0,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 6.59,
+   "seconds_worst_truck": 2.74,
+   "evaluations": 360,
+   "moves": 12,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 10
+   },
+   "rule_shares": {
+    "AREA": 0.105,
+    "SPLIT": 0.368,
+    "V0": 0.526
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 537,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|3": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 308,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     3,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 456,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 258,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     3,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 8.3,
+   "seconds_worst_truck": 3.78,
+   "evaluations": 376,
+   "moves": 13,
+   "accepted": {
+    "one:SPLIT": 13
+   },
+   "rule_shares": {
+    "SPLIT": 0.632,
+    "V0": 0.368
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 519,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|4": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 334,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     12,
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 445,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 253,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     12,
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 8.14,
+   "seconds_worst_truck": 3.26,
+   "evaluations": 409,
+   "moves": 11,
+   "accepted": {
+    "one:SPLIT": 11
+   },
+   "rule_shares": {
+    "SPLIT": 0.526,
+    "V0": 0.474
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 523,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|5": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 311,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 458,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 254,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     0,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 7.33,
+   "seconds_worst_truck": 4.21,
+   "evaluations": 327,
+   "moves": 16,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 13
+   },
+   "rule_shares": {
+    "AREA": 0.105,
+    "SPLIT": 0.526,
+    "V0": 0.368
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 531,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|6": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 2,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.05,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 446,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 100,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 2,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 5.5,
+   "seconds": 11.52,
+   "seconds_worst_truck": 10.35,
+   "evaluations": 382,
+   "moves": 17,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 12,
+    "tail:AREA": 2,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.368,
+    "SPLIT": 0.474,
+    "V0": 0.158
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 536,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|7": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 3,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13,
+     14
+    ],
+    [
+     12,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 430,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 185,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13,
+     14
+    ],
+    [
+     12,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 7.86,
+   "seconds_worst_truck": 3.66,
+   "evaluations": 396,
+   "moves": 13,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 12
+   },
+   "rule_shares": {
+    "SPLIT": 0.579,
+    "V0": 0.421
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 527,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|8": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 307,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     8,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     8,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 437,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 240,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     0,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     0,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    [
+     18
+    ]
+   ],
+   "contours_per_truck": 6,
+   "seconds": 7.2,
+   "seconds_worst_truck": 2.63,
+   "evaluations": 382,
+   "moves": 13,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 12
+   },
+   "rule_shares": {
+    "SPLIT": 0.579,
+    "V0": 0.421
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 519,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C3|one|k4|9": {
+  "blocks": 4,
+  "v0": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 20,
+   "last_contour_boxes": 14,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18,
+     19
+    ]
+   ],
+   "contours_per_truck": 5.75,
+   "seconds": 0.06,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 427,
+   "real_loaded_with_extra": 4285
+  },
+  "v2": {
+   "boxes": 4285,
+   "loaded": 4285,
+   "contours": 19,
+   "last_contour_boxes": 92,
+   "volume_share": 0.786,
+   "chw_kg": 39092.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 4,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 5.5,
+   "seconds": 7.09,
+   "seconds_worst_truck": 5.93,
+   "evaluations": 262,
+   "moves": 10,
+   "accepted": {
+    "one:SPLIT": 10
+   },
+   "rule_shares": {
+    "SPLIT": 0.526,
+    "V0": 0.474
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1227,
+   "extra_loaded": 542,
+   "real_loaded_with_extra": 4285
+  }
+ },
+ "C4|one|k2|0": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 81,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     1,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.33,
+   "seconds": 0.11,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 629,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 38,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     1,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.17,
+   "seconds": 8.23,
+   "seconds_worst_truck": 2.77,
+   "evaluations": 514,
+   "moves": 13,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 10
+   },
+   "rule_shares": {
+    "AREA": 0.105,
+    "SPLIT": 0.368,
+    "V0": 0.526
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 692,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k2|1": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 37,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     1,
+     3,
+     14,
+     15
+    ],
+    [
+     3,
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.5,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 679,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 268,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     1,
+     3,
+     14,
+     15
+    ],
+    [
+     3,
+     4,
+     15,
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 4.5,
+   "seconds": 12.06,
+   "seconds_worst_truck": 8.27,
+   "evaluations": 471,
+   "moves": 17,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 13,
+    "tail:AREA": 1,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.167,
+    "SPLIT": 0.611,
+    "V0": 0.222
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 719,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k2|2": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 72,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 5,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     11,
+     12,
+     13
+    ],
+    [
+     7,
+     8,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.83,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 653,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 257,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 5,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     11,
+     12,
+     13
+    ],
+    [
+     0,
+     1,
+     7,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     17
+    ]
+   ],
+   "contours_per_truck": 4.5,
+   "seconds": 8.93,
+   "seconds_worst_truck": 3.0,
+   "evaluations": 594,
+   "moves": 14,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 11
+   },
+   "rule_shares": {
+    "AREA": 0.056,
+    "SPLIT": 0.444,
+    "V0": 0.5
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 716,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k2|3": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 54,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     8,
+     12,
+     13
+    ],
+    [
+     8,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.33,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 652,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 286,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 7,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     0,
+     12,
+     13
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     13,
+     14
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17
+    ]
+   ],
+   "contours_per_truck": 5.17,
+   "seconds": 10.7,
+   "seconds_worst_truck": 5.36,
+   "evaluations": 532,
+   "moves": 12,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 10,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.333,
+    "SPLIT": 0.167,
+    "V0": 0.5
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 714,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k2|4": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 75,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     1,
+     9,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.5,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.03,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 624,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 285,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 7,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17
+    ]
+   ],
+   "contours_per_truck": 4.83,
+   "seconds": 9.79,
+   "seconds_worst_truck": 4.64,
+   "evaluations": 547,
+   "moves": 13,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 11,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.333,
+    "SPLIT": 0.222,
+    "V0": 0.444
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 717,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k2|5": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 30,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     3,
+     10,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17
+    ],
+    [
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.67,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 662,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 264,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    [
+     3,
+     10,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17
+    ],
+    [
+     15,
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 4.5,
+   "seconds": 10.57,
+   "seconds_worst_truck": 6.07,
+   "evaluations": 488,
+   "moves": 13,
+   "accepted": {
+    "one:AREA": 3,
+    "one:SPLIT": 9,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.056,
+    "SPLIT": 0.667,
+    "V0": 0.278
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 711,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k2|6": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 64,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     1,
+     8,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.5,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 645,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 3,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     1,
+     2,
+     3,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.67,
+   "seconds": 11.62,
+   "seconds_worst_truck": 5.79,
+   "evaluations": 636,
+   "moves": 16,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 13,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.421,
+    "SPLIT": 0.211,
+    "V0": 0.368
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 714,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k2|7": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 30,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.17,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 646,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 15,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.17,
+   "seconds": 8.65,
+   "seconds_worst_truck": 7.51,
+   "evaluations": 359,
+   "moves": 14,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 11,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.632,
+    "SPLIT": 0.158,
+    "V0": 0.211
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 707,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k2|8": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 74,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     2,
+     3,
+     4,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     6,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.67,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.05,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 654,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 31,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    [
+     2,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.33,
+   "seconds": 9.48,
+   "seconds_worst_truck": 7.77,
+   "evaluations": 395,
+   "moves": 11,
+   "accepted": {
+    "one:SPLIT": 9,
+    "tail:AREA": 1,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.158,
+    "SPLIT": 0.579,
+    "V0": 0.263
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 696,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k2|9": {
+  "blocks": 6,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 68,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     6,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.33,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 643,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 39,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 6,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    [
+     9,
+     10,
+     11
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     0,
+     6,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 4.5,
+   "seconds": 8.92,
+   "seconds_worst_truck": 2.2,
+   "evaluations": 551,
+   "moves": 11,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 9
+   },
+   "rule_shares": {
+    "AREA": 0.053,
+    "SPLIT": 0.368,
+    "V0": 0.579
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 692,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|0": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 52,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7,
+   "seconds": 0.09,
+   "seconds_worst_truck": 0.05,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 663,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 257,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 6.67,
+   "seconds": 10.4,
+   "seconds_worst_truck": 5.54,
+   "evaluations": 368,
+   "moves": 15,
+   "accepted": {
+    "one:AREA": 6,
+    "one:SPLIT": 8,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.722,
+    "V0": 0.278
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 716,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|1": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 32,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     1,
+     10,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7.67,
+   "seconds": 0.11,
+   "seconds_worst_truck": 0.07,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 673,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 296,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 6,
+   "touched": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    [
+     1,
+     3,
+     4,
+     5,
+     7,
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 8.33,
+   "seconds": 13.82,
+   "seconds_worst_truck": 10.8,
+   "evaluations": 360,
+   "moves": 13,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 11,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.333,
+    "SPLIT": 0.278,
+    "V0": 0.389
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 716,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|2": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 59,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     8,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7.33,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 660,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 412,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 7,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 8.67,
+   "seconds": 10.63,
+   "seconds_worst_truck": 5.47,
+   "evaluations": 372,
+   "moves": 12,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 9,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.389,
+    "SPLIT": 0.111,
+    "V0": 0.5
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 714,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|3": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 49,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     8,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7.33,
+   "seconds": 0.07,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 665,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 289,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 7,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     12,
+     13,
+     14
+    ],
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 9,
+   "seconds": 10.37,
+   "seconds_worst_truck": 5.9,
+   "evaluations": 358,
+   "moves": 11,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 9,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.333,
+    "SPLIT": 0.167,
+    "V0": 0.5
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 729,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|4": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 56,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     8,
+     9,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7.67,
+   "seconds": 0.1,
+   "seconds_worst_truck": 0.05,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 661,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 358,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 4,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    [
+     0,
+     1,
+     8,
+     12,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 7.67,
+   "seconds": 9.64,
+   "seconds_worst_truck": 4.87,
+   "evaluations": 374,
+   "moves": 14,
+   "accepted": {
+    "one:AREA": 4,
+    "one:SPLIT": 10
+   },
+   "rule_shares": {
+    "AREA": 0.111,
+    "SPLIT": 0.333,
+    "V0": 0.556
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 713,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|5": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 30,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.05,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 666,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 250,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 6.67,
+   "seconds": 14.19,
+   "seconds_worst_truck": 10.97,
+   "evaluations": 394,
+   "moves": 18,
+   "accepted": {
+    "one:AREA": 5,
+    "one:SPLIT": 11,
+    "tail:AREA": 1,
+    "tail:SPLIT": 1
+   },
+   "rule_shares": {
+    "AREA": 0.222,
+    "SPLIT": 0.667,
+    "V0": 0.111
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 727,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|6": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 61,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 3,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     7,
+     8,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7.67,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 659,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 278,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 6,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 8.33,
+   "seconds": 12.36,
+   "seconds_worst_truck": 7.32,
+   "evaluations": 412,
+   "moves": 14,
+   "accepted": {
+    "one:AREA": 2,
+    "one:SPLIT": 11,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.333,
+    "SPLIT": 0.167,
+    "V0": 0.5
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 716,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|7": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 74,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7,
+   "seconds": 0.06,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 654,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 486,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 6.67,
+   "seconds": 11.98,
+   "seconds_worst_truck": 11.06,
+   "evaluations": 304,
+   "moves": 18,
+   "accepted": {
+    "one:AREA": 5,
+    "one:SPLIT": 12,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.833,
+    "SPLIT": 0.056,
+    "V0": 0.111
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 711,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|8": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 87,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 1,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 1,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7,
+   "seconds": 0.06,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 648,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 18,
+   "last_contour_boxes": 473,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   "contours_per_truck": 7,
+   "seconds": 8.86,
+   "seconds_worst_truck": 7.92,
+   "evaluations": 248,
+   "moves": 14,
+   "accepted": {
+    "one:AREA": 4,
+    "one:SPLIT": 10
+   },
+   "rule_shares": {
+    "AREA": 0.222,
+    "SPLIT": 0.333,
+    "V0": 0.444
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 723,
+   "real_loaded_with_extra": 4692
+  }
+ },
+ "C4|one|k4|9": {
+  "blocks": 3,
+  "v0": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 42,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 2,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     7,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 7.33,
+   "seconds": 0.08,
+   "seconds_worst_truck": 0.04,
+   "evaluations": 0,
+   "moves": 0,
+   "accepted": {},
+   "rule_shares": {
+    "V0": 1.0
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 676,
+   "real_loaded_with_extra": 4692
+  },
+  "v2": {
+   "boxes": 4692,
+   "loaded": 4692,
+   "contours": 19,
+   "last_contour_boxes": 5,
+   "volume_share": 0.7533,
+   "chw_kg": 37463.3,
+   "cg_outside": 0,
+   "other_violations": [],
+   "trucks": 3,
+   "open_between_trucks": 6,
+   "touched": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    [
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "contours_per_truck": 8.67,
+   "seconds": 10.64,
+   "seconds_worst_truck": 5.27,
+   "evaluations": 360,
+   "moves": 10,
+   "accepted": {
+    "one:AREA": 1,
+    "one:SPLIT": 8,
+    "tail:AREA": 1
+   },
+   "rule_shares": {
+    "AREA": 0.368,
+    "SPLIT": 0.105,
+    "V0": 0.526
+   },
+   "never_worse_per_truck": true,
+   "extra_offered": 1618,
+   "extra_loaded": 713,
+   "real_loaded_with_extra": 4692
+  }
+ }
+}

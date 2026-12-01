@@ -1,0 +1,1062 @@
+{
+  "real_sizes": {
+    "C1": {
+      "sizes": 21,
+      "v0": {
+        "real_demand": 4255,
+        "real_loaded": 4048,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 22,
+        "volume_share": 0.8205,
+        "chw_kg": 40807.9,
+        "fbe": 2234.9,
+        "gross_kg": 32074.5,
+        "last_contour_boxes": 207,
+        "cg_outside": 2,
+        "other_violations": []
+      },
+      "v2": {
+        "real_demand": 4255,
+        "real_loaded": 4249,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 22,
+        "volume_share": 0.8406,
+        "chw_kg": 41804.7,
+        "fbe": 2285.1,
+        "gross_kg": 32795.6,
+        "last_contour_boxes": 332,
+        "cg_outside": 2,
+        "other_violations": [],
+        "accepted": {
+          "one:AREA": 7,
+          "one:V0": 3
+        },
+        "rule_shares": {
+          "AREA": 0.182,
+          "V0": 0.818
+        },
+        "evaluations": 332,
+        "sweeps": 6,
+        "runtime_s": 37.9,
+        "never_worse": true
+      }
+    },
+    "C2": {
+      "sizes": 40,
+      "v0": {
+        "real_demand": 5363,
+        "real_loaded": 5363,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 22,
+        "volume_share": 0.8302,
+        "chw_kg": 41285.9,
+        "fbe": 2198.4,
+        "gross_kg": 31550.8,
+        "last_contour_boxes": 289,
+        "cg_outside": 3,
+        "other_violations": []
+      },
+      "v2": {
+        "real_demand": 5363,
+        "real_loaded": 5363,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 22,
+        "volume_share": 0.8302,
+        "chw_kg": 41285.9,
+        "fbe": 2198.4,
+        "gross_kg": 31550.8,
+        "last_contour_boxes": 270,
+        "cg_outside": 1,
+        "other_violations": [],
+        "accepted": {
+          "one:AREA": 1,
+          "one:V0": 4,
+          "tail:AREA": 1,
+          "tail:V0": 1
+        },
+        "rule_shares": {
+          "AREA": 0.227,
+          "V0": 0.773
+        },
+        "evaluations": 376,
+        "sweeps": 5,
+        "runtime_s": 69.9,
+        "never_worse": true
+      }
+    },
+    "C3": {
+      "sizes": 24,
+      "v0": {
+        "real_demand": 4284,
+        "real_loaded": 4284,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 21,
+        "volume_share": 0.772,
+        "chw_kg": 38395.6,
+        "fbe": 2326.3,
+        "gross_kg": 33386.9,
+        "last_contour_boxes": 78,
+        "cg_outside": 4,
+        "other_violations": []
+      },
+      "v2": {
+        "real_demand": 4284,
+        "real_loaded": 4284,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 20,
+        "volume_share": 0.772,
+        "chw_kg": 38395.6,
+        "fbe": 2326.3,
+        "gross_kg": 33386.9,
+        "last_contour_boxes": 269,
+        "cg_outside": 1,
+        "other_violations": [],
+        "accepted": {
+          "one:AREA": 6,
+          "one:V0": 1
+        },
+        "rule_shares": {
+          "AREA": 0.25,
+          "V0": 0.75
+        },
+        "evaluations": 262,
+        "sweeps": 5,
+        "runtime_s": 27.6,
+        "never_worse": true
+      }
+    },
+    "C4": {
+      "sizes": 29,
+      "v0": {
+        "real_demand": 4693,
+        "real_loaded": 4693,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 21,
+        "volume_share": 0.7717,
+        "chw_kg": 38378.8,
+        "fbe": 2184.2,
+        "gross_kg": 31347.3,
+        "last_contour_boxes": 91,
+        "cg_outside": 5,
+        "other_violations": []
+      },
+      "v2": {
+        "real_demand": 4693,
+        "real_loaded": 4693,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 20,
+        "volume_share": 0.7717,
+        "chw_kg": 38378.8,
+        "fbe": 2184.2,
+        "gross_kg": 31347.3,
+        "last_contour_boxes": 291,
+        "cg_outside": 1,
+        "other_violations": [],
+        "accepted": {
+          "one:AREA": 6,
+          "one:V0": 1
+        },
+        "rule_shares": {
+          "AREA": 0.25,
+          "V0": 0.75
+        },
+        "evaluations": 178,
+        "sweeps": 3,
+        "runtime_s": 24.7,
+        "never_worse": true
+      }
+    }
+  },
+  "batches_modular": {
+    "C1": {
+      "v0_full_information": {
+        "real_demand": 4255,
+        "real_loaded": 4255,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 21,
+        "volume_share": 0.8546,
+        "chw_kg": 42499.5,
+        "fbe": 2286.4,
+        "gross_kg": 34888.9,
+        "last_contour_boxes": 323,
+        "cg_outside": 1,
+        "other_violations": []
+      },
+      "seeds": {
+        "0": {
+          "batch_sizes": [
+            1944,
+            189,
+            389,
+            288,
+            449,
+            194,
+            459,
+            343
+          ],
+          "v0_by_batches": {
+            "real_demand": 4255,
+            "real_loaded": 4255,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 21,
+            "volume_share": 0.8546,
+            "chw_kg": 42499.5,
+            "fbe": 2286.4,
+            "gross_kg": 34888.9,
+            "last_contour_boxes": 164,
+            "cg_outside": 1,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.2
+          },
+          "v2_by_batches": {
+            "real_demand": 4255,
+            "real_loaded": 4255,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 21,
+            "volume_share": 0.8546,
+            "chw_kg": 42499.5,
+            "fbe": 2286.4,
+            "gross_kg": 34888.9,
+            "last_contour_boxes": 142,
+            "cg_outside": 0,
+            "other_violations": [],
+            "moves": 10,
+            "evaluations": 740,
+            "runtime_s": 9.3
+          }
+        },
+        "1": {
+          "batch_sizes": [
+            557,
+            407,
+            54,
+            41,
+            152,
+            1150,
+            293,
+            1601
+          ],
+          "v0_by_batches": {
+            "real_demand": 4255,
+            "real_loaded": 4255,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 21,
+            "volume_share": 0.8546,
+            "chw_kg": 42499.5,
+            "fbe": 2286.4,
+            "gross_kg": 34888.9,
+            "last_contour_boxes": 175,
+            "cg_outside": 1,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.1
+          },
+          "v2_by_batches": {
+            "real_demand": 4255,
+            "real_loaded": 4255,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 21,
+            "volume_share": 0.8546,
+            "chw_kg": 42499.5,
+            "fbe": 2286.4,
+            "gross_kg": 34888.9,
+            "last_contour_boxes": 162,
+            "cg_outside": 1,
+            "other_violations": [],
+            "moves": 4,
+            "evaluations": 479,
+            "runtime_s": 7.0
+          }
+        }
+      }
+    },
+    "C2": {
+      "v0_full_information": {
+        "real_demand": 5363,
+        "real_loaded": 5363,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 20,
+        "volume_share": 0.8478,
+        "chw_kg": 42161.0,
+        "fbe": 2198.1,
+        "gross_kg": 33163.8,
+        "last_contour_boxes": 469,
+        "cg_outside": 0,
+        "other_violations": []
+      },
+      "seeds": {
+        "0": {
+          "batch_sizes": [
+            933,
+            283,
+            362,
+            1063,
+            160,
+            282,
+            1364,
+            916
+          ],
+          "v0_by_batches": {
+            "real_demand": 5363,
+            "real_loaded": 5363,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 21,
+            "volume_share": 0.8478,
+            "chw_kg": 42161.0,
+            "fbe": 2198.1,
+            "gross_kg": 33163.8,
+            "last_contour_boxes": 29,
+            "cg_outside": 0,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.1
+          },
+          "v2_by_batches": {
+            "real_demand": 5363,
+            "real_loaded": 5363,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 20,
+            "volume_share": 0.8478,
+            "chw_kg": 42161.0,
+            "fbe": 2198.1,
+            "gross_kg": 33163.8,
+            "last_contour_boxes": 425,
+            "cg_outside": 0,
+            "other_violations": [],
+            "moves": 14,
+            "evaluations": 600,
+            "runtime_s": 10.0
+          }
+        },
+        "1": {
+          "batch_sizes": [
+            176,
+            120,
+            424,
+            2174,
+            100,
+            914,
+            242,
+            1213
+          ],
+          "v0_by_batches": {
+            "real_demand": 5363,
+            "real_loaded": 5363,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 21,
+            "volume_share": 0.8478,
+            "chw_kg": 42161.0,
+            "fbe": 2198.1,
+            "gross_kg": 33163.8,
+            "last_contour_boxes": 25,
+            "cg_outside": 0,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.1
+          },
+          "v2_by_batches": {
+            "real_demand": 5363,
+            "real_loaded": 5363,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 21,
+            "volume_share": 0.8478,
+            "chw_kg": 42161.0,
+            "fbe": 2198.1,
+            "gross_kg": 33163.8,
+            "last_contour_boxes": 4,
+            "cg_outside": 0,
+            "other_violations": [],
+            "moves": 9,
+            "evaluations": 476,
+            "runtime_s": 8.3
+          }
+        }
+      }
+    },
+    "C3": {
+      "v0_full_information": {
+        "real_demand": 4285,
+        "real_loaded": 4285,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 19,
+        "volume_share": 0.786,
+        "chw_kg": 39092.3,
+        "fbe": 2326.5,
+        "gross_kg": 31685.9,
+        "last_contour_boxes": 416,
+        "cg_outside": 1,
+        "other_violations": []
+      },
+      "seeds": {
+        "0": {
+          "batch_sizes": [
+            751,
+            806,
+            80,
+            433,
+            438,
+            1227,
+            260,
+            290
+          ],
+          "v0_by_batches": {
+            "real_demand": 4285,
+            "real_loaded": 4285,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 20,
+            "volume_share": 0.786,
+            "chw_kg": 39092.3,
+            "fbe": 2326.5,
+            "gross_kg": 31685.9,
+            "last_contour_boxes": 20,
+            "cg_outside": 0,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.1
+          },
+          "v2_by_batches": {
+            "real_demand": 4285,
+            "real_loaded": 4285,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 19,
+            "volume_share": 0.786,
+            "chw_kg": 39092.3,
+            "fbe": 2326.5,
+            "gross_kg": 31685.9,
+            "last_contour_boxes": 186,
+            "cg_outside": 1,
+            "other_violations": [],
+            "moves": 15,
+            "evaluations": 612,
+            "runtime_s": 7.6
+          }
+        },
+        "1": {
+          "batch_sizes": [
+            66,
+            530,
+            193,
+            185,
+            2188,
+            684,
+            274,
+            165
+          ],
+          "v0_by_batches": {
+            "real_demand": 4285,
+            "real_loaded": 4285,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 20,
+            "volume_share": 0.786,
+            "chw_kg": 39092.3,
+            "fbe": 2326.5,
+            "gross_kg": 31685.9,
+            "last_contour_boxes": 5,
+            "cg_outside": 0,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.1
+          },
+          "v2_by_batches": {
+            "real_demand": 4285,
+            "real_loaded": 4285,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 19,
+            "volume_share": 0.786,
+            "chw_kg": 39092.3,
+            "fbe": 2326.5,
+            "gross_kg": 31685.9,
+            "last_contour_boxes": 203,
+            "cg_outside": 1,
+            "other_violations": [],
+            "moves": 19,
+            "evaluations": 557,
+            "runtime_s": 9.4
+          }
+        }
+      }
+    },
+    "C4": {
+      "v0_full_information": {
+        "real_demand": 4692,
+        "real_loaded": 4692,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 19,
+        "volume_share": 0.7533,
+        "chw_kg": 37463.3,
+        "fbe": 2183.3,
+        "gross_kg": 30668.9,
+        "last_contour_boxes": 4,
+        "cg_outside": 0,
+        "other_violations": []
+      },
+      "seeds": {
+        "0": {
+          "batch_sizes": [
+            1859,
+            475,
+            436,
+            127,
+            321,
+            241,
+            630,
+            603
+          ],
+          "v0_by_batches": {
+            "real_demand": 4692,
+            "real_loaded": 4692,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 19,
+            "volume_share": 0.7533,
+            "chw_kg": 37463.3,
+            "fbe": 2183.3,
+            "gross_kg": 30668.9,
+            "last_contour_boxes": 114,
+            "cg_outside": 1,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.1
+          },
+          "v2_by_batches": {
+            "real_demand": 4692,
+            "real_loaded": 4692,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 18,
+            "volume_share": 0.7533,
+            "chw_kg": 37463.3,
+            "fbe": 2183.3,
+            "gross_kg": 30668.9,
+            "last_contour_boxes": 439,
+            "cg_outside": 0,
+            "other_violations": [],
+            "moves": 12,
+            "evaluations": 642,
+            "runtime_s": 7.6
+          }
+        },
+        "1": {
+          "batch_sizes": [
+            438,
+            227,
+            1995,
+            128,
+            1187,
+            422,
+            194,
+            101
+          ],
+          "v0_by_batches": {
+            "real_demand": 4692,
+            "real_loaded": 4692,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 19,
+            "volume_share": 0.7533,
+            "chw_kg": 37463.3,
+            "fbe": 2183.3,
+            "gross_kg": 30668.9,
+            "last_contour_boxes": 54,
+            "cg_outside": 1,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.1
+          },
+          "v2_by_batches": {
+            "real_demand": 4692,
+            "real_loaded": 4692,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 19,
+            "volume_share": 0.7533,
+            "chw_kg": 37463.3,
+            "fbe": 2183.3,
+            "gross_kg": 30668.9,
+            "last_contour_boxes": 3,
+            "cg_outside": 0,
+            "other_violations": [],
+            "moves": 11,
+            "evaluations": 618,
+            "runtime_s": 8.1
+          }
+        }
+      }
+    }
+  },
+  "batches_real_sizes": {
+    "C1": {
+      "v0_full_information": {
+        "real_demand": 4255,
+        "real_loaded": 4048,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 22,
+        "volume_share": 0.8205,
+        "chw_kg": 40807.9,
+        "fbe": 2234.9,
+        "gross_kg": 32074.5,
+        "last_contour_boxes": 207,
+        "cg_outside": 2,
+        "other_violations": []
+      },
+      "seeds": {
+        "0": {
+          "batch_sizes": [
+            565,
+            935,
+            469,
+            124,
+            141,
+            300,
+            905,
+            816
+          ],
+          "v0_by_batches": {
+            "real_demand": 4255,
+            "real_loaded": 3629,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7328,
+            "chw_kg": 36442.0,
+            "fbe": 1974.1,
+            "gross_kg": 28332.2,
+            "last_contour_boxes": 95,
+            "cg_outside": 7,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.2
+          },
+          "v2_by_batches": {
+            "real_demand": 4255,
+            "real_loaded": 3807,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7642,
+            "chw_kg": 38008.2,
+            "fbe": 2063.1,
+            "gross_kg": 29609.5,
+            "last_contour_boxes": 188,
+            "cg_outside": 3,
+            "other_violations": [],
+            "moves": 4,
+            "evaluations": 519,
+            "runtime_s": 13.2
+          }
+        },
+        "1": {
+          "batch_sizes": [
+            115,
+            675,
+            659,
+            1040,
+            181,
+            357,
+            1021,
+            207
+          ],
+          "v0_by_batches": {
+            "real_demand": 4255,
+            "real_loaded": 3714,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7533,
+            "chw_kg": 37465.2,
+            "fbe": 2032.4,
+            "gross_kg": 29168.2,
+            "last_contour_boxes": 228,
+            "cg_outside": 6,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.2
+          },
+          "v2_by_batches": {
+            "real_demand": 4255,
+            "real_loaded": 3796,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7613,
+            "chw_kg": 37860.1,
+            "fbe": 2061.9,
+            "gross_kg": 29591.6,
+            "last_contour_boxes": 228,
+            "cg_outside": 3,
+            "other_violations": [],
+            "moves": 9,
+            "evaluations": 661,
+            "runtime_s": 22.1
+          }
+        }
+      }
+    },
+    "C2": {
+      "v0_full_information": {
+        "real_demand": 5363,
+        "real_loaded": 5363,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 22,
+        "volume_share": 0.8302,
+        "chw_kg": 41285.9,
+        "fbe": 2198.4,
+        "gross_kg": 31550.8,
+        "last_contour_boxes": 289,
+        "cg_outside": 3,
+        "other_violations": []
+      },
+      "seeds": {
+        "0": {
+          "batch_sizes": [
+            1710,
+            464,
+            577,
+            710,
+            256,
+            710,
+            450,
+            486
+          ],
+          "v0_by_batches": {
+            "real_demand": 5363,
+            "real_loaded": 4769,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7139,
+            "chw_kg": 35504.4,
+            "fbe": 1882.6,
+            "gross_kg": 27019.3,
+            "last_contour_boxes": 137,
+            "cg_outside": 8,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.3
+          },
+          "v2_by_batches": {
+            "real_demand": 5363,
+            "real_loaded": 4980,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7485,
+            "chw_kg": 37223.6,
+            "fbe": 1972.4,
+            "gross_kg": 28307.3,
+            "last_contour_boxes": 172,
+            "cg_outside": 4,
+            "other_violations": [],
+            "moves": 14,
+            "evaluations": 1026,
+            "runtime_s": 49.2
+          }
+        },
+        "1": {
+          "batch_sizes": [
+            286,
+            165,
+            143,
+            1912,
+            1046,
+            771,
+            256,
+            784
+          ],
+          "v0_by_batches": {
+            "real_demand": 5363,
+            "real_loaded": 4811,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7199,
+            "chw_kg": 35802.0,
+            "fbe": 1868.1,
+            "gross_kg": 26811.1,
+            "last_contour_boxes": 132,
+            "cg_outside": 5,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.3
+          },
+          "v2_by_batches": {
+            "real_demand": 5363,
+            "real_loaded": 4991,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7694,
+            "chw_kg": 38264.8,
+            "fbe": 2030.1,
+            "gross_kg": 29136.1,
+            "last_contour_boxes": 124,
+            "cg_outside": 3,
+            "other_violations": [],
+            "moves": 12,
+            "evaluations": 703,
+            "runtime_s": 35.6
+          }
+        }
+      }
+    },
+    "C3": {
+      "v0_full_information": {
+        "real_demand": 4284,
+        "real_loaded": 4284,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 21,
+        "volume_share": 0.772,
+        "chw_kg": 38395.6,
+        "fbe": 2326.3,
+        "gross_kg": 33386.9,
+        "last_contour_boxes": 78,
+        "cg_outside": 4,
+        "other_violations": []
+      },
+      "seeds": {
+        "0": {
+          "batch_sizes": [
+            255,
+            233,
+            605,
+            754,
+            350,
+            654,
+            524,
+            909
+          ],
+          "v0_by_batches": {
+            "real_demand": 4284,
+            "real_loaded": 4183,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7602,
+            "chw_kg": 37808.2,
+            "fbe": 2301.1,
+            "gross_kg": 33024.5,
+            "last_contour_boxes": 363,
+            "cg_outside": 8,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.2
+          },
+          "v2_by_batches": {
+            "real_demand": 4284,
+            "real_loaded": 4284,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.772,
+            "chw_kg": 38395.6,
+            "fbe": 2326.3,
+            "gross_kg": 33386.9,
+            "last_contour_boxes": 241,
+            "cg_outside": 6,
+            "other_violations": [],
+            "moves": 14,
+            "evaluations": 757,
+            "runtime_s": 22.6
+          }
+        },
+        "1": {
+          "batch_sizes": [
+            827,
+            513,
+            901,
+            255,
+            187,
+            671,
+            512,
+            418
+          ],
+          "v0_by_batches": {
+            "real_demand": 4284,
+            "real_loaded": 4207,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7611,
+            "chw_kg": 37850.4,
+            "fbe": 2288.6,
+            "gross_kg": 32845.1,
+            "last_contour_boxes": 147,
+            "cg_outside": 8,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.2
+          },
+          "v2_by_batches": {
+            "real_demand": 4284,
+            "real_loaded": 4284,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.772,
+            "chw_kg": 38395.6,
+            "fbe": 2326.3,
+            "gross_kg": 33386.9,
+            "last_contour_boxes": 79,
+            "cg_outside": 4,
+            "other_violations": [],
+            "moves": 12,
+            "evaluations": 708,
+            "runtime_s": 17.3
+          }
+        }
+      }
+    },
+    "C4": {
+      "v0_full_information": {
+        "real_demand": 4693,
+        "real_loaded": 4693,
+        "extra_demand": 0,
+        "extra_loaded": 0,
+        "contours_used": 21,
+        "volume_share": 0.7717,
+        "chw_kg": 38378.8,
+        "fbe": 2184.2,
+        "gross_kg": 31347.3,
+        "last_contour_boxes": 91,
+        "cg_outside": 5,
+        "other_violations": []
+      },
+      "seeds": {
+        "0": {
+          "batch_sizes": [
+            616,
+            640,
+            581,
+            1174,
+            468,
+            275,
+            429,
+            510
+          ],
+          "v0_by_batches": {
+            "real_demand": 4693,
+            "real_loaded": 4482,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7476,
+            "chw_kg": 37182.4,
+            "fbe": 2122.1,
+            "gross_kg": 30456.3,
+            "last_contour_boxes": 187,
+            "cg_outside": 7,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.2
+          },
+          "v2_by_batches": {
+            "real_demand": 4693,
+            "real_loaded": 4642,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7673,
+            "chw_kg": 38158.8,
+            "fbe": 2170.2,
+            "gross_kg": 31146.3,
+            "last_contour_boxes": 255,
+            "cg_outside": 5,
+            "other_violations": [],
+            "moves": 17,
+            "evaluations": 761,
+            "runtime_s": 28.8
+          }
+        },
+        "1": {
+          "batch_sizes": [
+            641,
+            785,
+            283,
+            612,
+            895,
+            675,
+            371,
+            431
+          ],
+          "v0_by_batches": {
+            "real_demand": 4693,
+            "real_loaded": 4577,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7531,
+            "chw_kg": 37453.3,
+            "fbe": 2131.7,
+            "gross_kg": 30593.8,
+            "last_contour_boxes": 135,
+            "cg_outside": 6,
+            "other_violations": [],
+            "moves": 0,
+            "evaluations": 0,
+            "runtime_s": 0.2
+          },
+          "v2_by_batches": {
+            "real_demand": 4693,
+            "real_loaded": 4577,
+            "extra_demand": 0,
+            "extra_loaded": 0,
+            "contours_used": 22,
+            "volume_share": 0.7527,
+            "chw_kg": 37432.2,
+            "fbe": 2130.5,
+            "gross_kg": 30575.9,
+            "last_contour_boxes": 142,
+            "cg_outside": 10,
+            "other_violations": [],
+            "moves": 14,
+            "evaluations": 863,
+            "runtime_s": 31.8
+          }
+        }
+      }
+    }
+  }
+}

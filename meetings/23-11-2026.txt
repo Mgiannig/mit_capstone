@@ -37,3 +37,55 @@ Cómo sabemos que no hay algo mejor? si es que no probamos otra cosas.
 
 Nuestro algoritmo construye pero no mejora. No nos interesa mucho el tiempo de ejecución. Pero si estaría bueno mostrar graficos de como queda con el constructivo vs el constructivo vs mejora
 comparar numero de ulds, numero de cajas transportadas
+
+
+
+1) no borrar, pasar a apendix
+
+Si nos da el tiempo para construir la segunda fase de la mejora, 
+
+
+
+# GCLOG Capstone — Sync con advisors
+
+*23 de noviembre de 2026*
+
+## Objetivo y punto de partida
+
+-   El objetivo principal es evaluar si se pueden transportar *flores y arándanos en el mismo avión sin dejar de cumplir la demanda*. Edgar pidió mostrar con más claridad que el algoritmo ya llena el avión con flores y reforzar la comparación de ese resultado con la operación real. El proyecto no necesita demostrar un empaque globalmente óptimo: el punto de partida es hacerlo igual o mejor que la práctica actual y, además, permitir explorar combinaciones con arándanos.
+-   Edgar planteó como regla de negocio poner arándanos en el espacio sobrante. También pidió mostrar cuánto espacio o peso queda disponible, cuántos arándanos podrían transportarse y qué se sacrificaría al combinar ambas cargas. Sugirió diagramas del interior del avión con cajas de flores y arándanos.
+
+## Tres escenarios propuestos por Mauricio
+
+1.  *Información completa:* toda la carga está disponible desde el inicio y puede optimizarse conjuntamente.
+2.  *Llegadas por lotes sin anticipación:* se optimiza cada lote sin saber cuál llegará después.
+3.  *Llegadas por lotes con anticipación:* se conoce la composición futura y el algoritmo puede esperar o reservar espacio; Mauricio dio el ejemplo de una caja grande que llegará en el quinto lote.
+
+Christopher sugirió experimentar con esperas escalonadas: hasta *dos horas* para las últimas unidades de carga, frente a no más de *30 minutos* para las primeras. Mariano estimó entre *dos y seis horas* para armar el avión. Los tiempos de espera fueron propuestas para evaluar, no reglas acordadas.
+
+## Algoritmo y mejora — comentarios de Mauricio
+
+-   *Estado actual:* el algoritmo construye una primera solución asignando cajas; si no encuentra espacio, pasa al siguiente ULD. Mauricio señaló que *todavía no tiene una fase que mejore esa solución inicial* y que su funcionamiento no se entiende bien a partir del código y el pseudocódigo presentados.
+-   *Mejora propuesta:* conservar la mejor solución encontrada, desarmar *dentro del algoritmo* la asignación de un pallet o ULD y reconstruirla con otro orden o regla de colocación. Repetir la misma regla produciría el mismo armado; una regla distinta podría dejar más espacio para cajas posteriores. Si la nueva solución es peor, se conserva la anterior. Mauricio sugirió crear solo *una o dos reglas adicionales*, dado el tiempo disponible. No se trata de desarmar físicamente un pallet ya construido.
+-   *Alcance:* Mauricio recomendó a Mariano revisar brevemente artículos sobre estos métodos, incluido un artículo suyo con un operador de desarme y reconstrucción, *sin profundizar tanto que retrase el trabajo. Christopher mencionó *Variable Neighborhood Search y Adaptive Large Neighborhood Search como fuentes de ideas, y favoreció por tiempo una mejora acotada al ULD que se está armando, antes que una reasignación amplia entre ULD.
+-   *No escoger una única regla universal:* ante la pregunta de Pedro sobre si distintas reglas funcionarían mejor en distintos ULD, Mauricio explicó que la heurística puede usar varios operadores. Propuso reportar el rendimiento de cada uno —por ejemplo, qué proporción de las mejores soluciones produjo—, aunque la solución final resulte de combinarlos.
+-   *Salida para quien arma la carga:* Mauricio describió una representación del pallet con el tipo y la posición de las cajas en cada capa, comparable a unas instrucciones de armado. La persona que lo construye necesitaría esa configuración final, no conocer todos los cálculos internos.
+
+## Pseudocódigo y documentación
+
+-   Mauricio pidió *definir toda la notación antes de usarla; mencionó *Qt como ejemplo de un parámetro cuyo significado no quedaba claro. También recomendó revisar el pseudocódigo línea por línea contra el código real para que se entiendan los ciclos, condiciones y salidas, y tomar como referencia la presentación de algoritmos en artículos publicados. Mariano aceptó que debían mejorarlo.
+-   Christopher compartió una tesis del Politécnico de Turín sobre bin packing tridimensional como referencia para el estilo del pseudocódigo, la justificación del enfoque y la presentación de resultados. Identificó el enfoque actual como First Fit Decreasing: construye una solución, pero no la mejora después.
+-   Christopher consideró que el entregable anterior dedicó *poca descripción e interpretación* a los análisis ya realizados. Pidió enriquecer la explicación de cada tabla y gráfica, y llevar un registro de los hallazgos útiles para formular después estrategias para la empresa.
+
+## Comparaciones y resultados por preparar
+
+-   Christopher propuso comparar *la operación actual, el algoritmo **solo constructivo* y el algoritmo *constructivo más mejora, si se implementa. Los tres escenarios de disponibilidad de carga, cruzados con las dos versiones del algoritmo, ofrecen **seis combinaciones posibles*; no se acordó que todas fueran obligatorias.
+-   Como posibles métricas se mencionaron *cajas transportadas, volumen o porcentaje de utilización y número de ULD utilizados. La discusión también incluyó vuelos desocupados y el volumen o peso disponible para arándanos. Edgar planteó empacar más cajas como posible criterio para comparar reglas, pero **no quedó fijada una función objetivo definitiva*.
+-   Christopher sugirió concentrarse en unos *cuatro o cinco arquetipos* entre los 22 tipos de ULD, y documentar preguntas como si conviene colocar primero las cajas grandes o pequeñas y cuánto valor aporta esperar a que llegue más carga. Pedro observó que, según medidas aportadas por Claudia, en algunos ULD un tipo de caja representa *60–70 % del volumen*.
+
+## Entregable, API y próximos pasos
+
+-   *No borrar el trabajo existente.* Christopher recomendó mejorar primero la documentación y los resultados del algoritmo constructivo; si se completa la fase de mejora, el detalle anterior podría pasar a un apéndice. Mauricio aclaró que, en ese caso, las tablas principales deberían mostrar el *resultado final tras ambas fases* y podría añadirse un segundo pseudocódigo. Si no alcanza el tiempo, deben presentar la solución que ya tienen.
+-   *La API no es el entregable central.* Tras la pregunta de Adrián, Mariano explicó que ya tiene una API informal alojada en Vercel para introducir datos y obtener resultados, pero que una entrega formal requeriría alojamiento, seguridad y permisos. Mauricio recomendó enfocar el capstone en *la heurística, su funcionamiento y la solución que produce*, dejando un producto de software más completo como posibilidad futura.
+-   *Prioridad inmediata sugerida:* programar la mejora y dejar preparados los análisis para que otros integrantes puedan seguir ejecutándolos si Mariano debe ausentarse por motivos de salud. En paralelo, aclarar el pseudocódigo y fortalecer la interpretación de resultados.
+-   *Fechas y seguimiento:* se mencionó el *13 o el 18 de diciembre* para la próxima entrega, sin confirmar cuál. Hablaron de reunirse el miércoles *si hay avances nuevos* que revisar; Mauricio no podría asistir y Christopher y Edgar podrían dar retroalimentación.

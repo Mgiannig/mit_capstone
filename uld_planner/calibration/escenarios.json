@@ -1,0 +1,187 @@
+{
+  "parameters": {
+    "chw_aircraft_kg": 64707.0,
+    "chw_22_positions_kg": 45804.0,
+    "chw_target_per_position_kg": 2082.0,
+    "positions": 22,
+    "volume_22_positions_m3": 298.397,
+    "divisor_cm3_per_kg": 6000.0,
+    "payload_kg": 52480.0,
+    "extra_pool_slack": 0.05
+  },
+  "share_22_positions": 0.7078677731930085,
+  "scenarios": [
+    {
+      "id": "C1",
+      "date": "2026-01-30",
+      "flight": "QT-4012",
+      "reason": "Fullest flight not coded 5Y (Valentine's Day)",
+      "chw_kg": 60042.0,
+      "gross_kg": 49290.0,
+      "volumetric_kg": 60042.0,
+      "boxes": {
+        "F": 870,
+        "H": 4360,
+        "Q": 644,
+        "T": 9,
+        "O": 129
+      },
+      "k_vol": 1.06218901567026,
+      "k_weight": 1.0632445268133668,
+      "boxes_22": {
+        "F": 616,
+        "H": 3086,
+        "Q": 456,
+        "T": 6,
+        "O": 91
+      },
+      "chw_22_kg": 42499.4704211486,
+      "gross_22_kg": 34888.874071022714,
+      "gross_rest_kg": 14401.125928977286,
+      "chw_rest_kg": 17542.529578851398,
+      "payload_22_kg": 38078.874071022714,
+      "share_of_aircraft_target": 0.9279057907181604,
+      "equivalent_positions": 20.412810000551683,
+      "chw_per_position_if_22_kg": 1931.7941100522091,
+      "volume_22_m3": 254.9968225268916,
+      "free_volume_22_m3": 43.400177473108386,
+      "extra_pool": 761,
+      "extra": {
+        "F": 111,
+        "H": 552,
+        "Q": 82,
+        "T": 2,
+        "O": 17
+      }
+    },
+    {
+      "id": "C2",
+      "date": "2026-04-26",
+      "flight": "M2-0252",
+      "reason": "Second fullest (Mother's Day), different mix",
+      "chw_kg": 59550.0,
+      "gross_kg": 46842.0,
+      "volumetric_kg": 59550.0,
+      "boxes": {
+        "F": 809,
+        "H": 2396,
+        "Q": 3893,
+        "T": 311,
+        "O": 166
+      },
+      "k_vol": 1.0964119894630298,
+      "k_weight": 1.0512730408717794,
+      "boxes_22": {
+        "F": 573,
+        "H": 1696,
+        "Q": 2756,
+        "T": 220,
+        "O": 118
+      },
+      "chw_22_kg": 42161.0154883153,
+      "gross_22_kg": 33163.82428290049,
+      "gross_rest_kg": 13678.175717099512,
+      "chw_rest_kg": 17388.9845116847,
+      "payload_22_kg": 38801.82428290049,
+      "share_of_aircraft_target": 0.9203022856877927,
+      "equivalent_positions": 20.25024759285077,
+      "chw_per_position_if_22_kg": 1916.4097949234229,
+      "volume_22_m3": 252.9660929298918,
+      "free_volume_22_m3": 45.43090707010819,
+      "extra_pool": 1012,
+      "extra": {
+        "F": 109,
+        "H": 321,
+        "Q": 521,
+        "T": 42,
+        "O": 23
+      }
+    },
+    {
+      "id": "C3",
+      "date": "2026-04-30",
+      "flight": "L72818",
+      "reason": "LATAM, the carrier publicly reported to operate the 767 freighter",
+      "chw_kg": 55226.0,
+      "gross_kg": 44763.0,
+      "volumetric_kg": 55226.0,
+      "boxes": {
+        "F": 1557,
+        "H": 2346,
+        "Q": 1900,
+        "T": 242,
+        "O": 8
+      },
+      "k_vol": 0.9604095818359359,
+      "k_weight": 0.948982529295649,
+      "boxes_22": {
+        "F": 1102,
+        "H": 1661,
+        "Q": 1345,
+        "T": 171,
+        "O": 6
+      },
+      "chw_22_kg": 39092.29552689403,
+      "gross_22_kg": 31685.939133106185,
+      "gross_rest_kg": 13077.060866893815,
+      "chw_rest_kg": 16133.704473105972,
+      "payload_22_kg": 39402.939133106185,
+      "share_of_aircraft_target": 0.8534779853802525,
+      "equivalent_positions": 18.776318696875133,
+      "chw_per_position_if_22_kg": 1776.9225239497284,
+      "volume_22_m3": 234.55377316136418,
+      "free_volume_22_m3": 63.843226838635815,
+      "extra_pool": 1225,
+      "extra": {
+        "F": 316,
+        "H": 475,
+        "Q": 385,
+        "T": 49,
+        "O": 2
+      }
+    },
+    {
+      "id": "C4",
+      "date": "2026-04-21",
+      "flight": "21 7792",
+      "reason": "Closest to the median",
+      "chw_kg": 52933.0,
+      "gross_kg": 43333.0,
+      "volumetric_kg": 52933.0,
+      "boxes": {
+        "F": 1204,
+        "H": 2005,
+        "Q": 2995,
+        "T": 367,
+        "O": 58
+      },
+      "k_vol": 0.9809096666384066,
+      "k_weight": 0.9787739462413433,
+      "boxes_22": {
+        "F": 852,
+        "H": 1419,
+        "Q": 2120,
+        "T": 260,
+        "O": 41
+      },
+      "chw_22_kg": 37463.33113623318,
+      "gross_22_kg": 30668.94292151983,
+      "gross_rest_kg": 12664.057078480171,
+      "chw_rest_kg": 15469.66886376682,
+      "payload_22_kg": 39815.94292151983,
+      "share_of_aircraft_target": 0.8180413247407545,
+      "equivalent_positions": 17.993915051024583,
+      "chw_per_position_if_22_kg": 1702.878688010599,
+      "volume_22_m3": 224.77998681739908,
+      "free_volume_22_m3": 73.61701318260091,
+      "extra_pool": 1614,
+      "extra": {
+        "F": 294,
+        "H": 489,
+        "Q": 730,
+        "T": 90,
+        "O": 15
+      }
+    }
+  ]
+}

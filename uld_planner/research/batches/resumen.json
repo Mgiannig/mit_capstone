@@ -1,0 +1,5184 @@
+{
+ "trucks|C1|one": {
+  "n": 13,
+  "max": 1332,
+  "median": 246,
+  "min": 66,
+  "boxes": 4255
+ },
+ "trucks|C1|two": {
+  "n": 26,
+  "max": 666,
+  "median": 123.0,
+  "min": 33,
+  "boxes": 4255
+ },
+ "trucks|C1|cap500": {
+  "n": 15,
+  "max": 469,
+  "median": 290,
+  "min": 66,
+  "boxes": 4255
+ },
+ "trucks|C1|cap250": {
+  "n": 23,
+  "max": 246,
+  "median": 222,
+  "min": 66,
+  "boxes": 4255
+ },
+ "trucks|C2|one": {
+  "n": 17,
+  "max": 1455,
+  "median": 81,
+  "min": 7,
+  "boxes": 5363
+ },
+ "trucks|C2|two": {
+  "n": 34,
+  "max": 728,
+  "median": 40.5,
+  "min": 3,
+  "boxes": 5363
+ },
+ "trucks|C2|cap500": {
+  "n": 22,
+  "max": 485,
+  "median": 262.0,
+  "min": 7,
+  "boxes": 5363
+ },
+ "trucks|C2|cap250": {
+  "n": 32,
+  "max": 244,
+  "median": 195.5,
+  "min": 7,
+  "boxes": 5363
+ },
+ "trucks|C3|one": {
+  "n": 13,
+  "max": 2162,
+  "median": 133,
+  "min": 38,
+  "boxes": 4285
+ },
+ "trucks|C3|two": {
+  "n": 26,
+  "max": 1081,
+  "median": 66.5,
+  "min": 19,
+  "boxes": 4285
+ },
+ "trucks|C3|cap500": {
+  "n": 18,
+  "max": 433,
+  "median": 213.5,
+  "min": 38,
+  "boxes": 4285
+ },
+ "trucks|C3|cap250": {
+  "n": 25,
+  "max": 241,
+  "median": 189,
+  "min": 38,
+  "boxes": 4285
+ },
+ "trucks|C4|one": {
+  "n": 11,
+  "max": 2657,
+  "median": 180,
+  "min": 1,
+  "boxes": 4692
+ },
+ "trucks|C4|two": {
+  "n": 21,
+  "max": 1329,
+  "median": 90,
+  "min": 1,
+  "boxes": 4692
+ },
+ "trucks|C4|cap500": {
+  "n": 17,
+  "max": 445,
+  "median": 264,
+  "min": 1,
+  "boxes": 4692
+ },
+ "trucks|C4|cap250": {
+  "n": 24,
+  "max": 242,
+  "median": 231.5,
+  "min": 1,
+  "boxes": 4692
+ },
+ "C1|full|v0": {
+  "loaded": 4255,
+  "boxes": 4255,
+  "contours": 21,
+  "extra_loaded": 195,
+  "cg_outside": 1,
+  "seconds": 0.06,
+  "volume_share": 0.8546,
+  "last_contour_boxes": 323,
+  "within_limit": 1
+ },
+ "C1|full|v2": {
+  "loaded": 4255,
+  "boxes": 4255,
+  "contours": 21,
+  "extra_loaded": 208,
+  "cg_outside": 1,
+  "seconds": 8.81,
+  "volume_share": 0.8546,
+  "last_contour_boxes": 309,
+  "within_limit": 1
+ },
+ "C1|one|v0": {
+  "loaded": {
+   "n": 30,
+   "mean": 4255,
+   "sd": 0.0,
+   "min": 4255,
+   "max": 4255
+  },
+  "contours": {
+   "n": 30,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 153.23333333333332,
+   "sd": 9.543668539686523,
+   "min": 135,
+   "max": 176
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 1,
+   "sd": 0.0,
+   "min": 1,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 2.2666666666666666,
+   "sd": 0.5208304597621878,
+   "min": 1,
+   "max": 3
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 0.11466666666666667,
+   "sd": 0.023153659624840922,
+   "min": 0.09,
+   "max": 0.16
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 0.02666666666666667,
+   "sd": 0.008840866447369844,
+   "min": 0.02,
+   "max": 0.05
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 30
+ },
+ "C1|one|v2": {
+  "loaded": {
+   "n": 30,
+   "mean": 4255,
+   "sd": 0.0,
+   "min": 4255,
+   "max": 4255
+  },
+  "contours": {
+   "n": 30,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 193.36666666666667,
+   "sd": 8.547971460642227,
+   "min": 174,
+   "max": 207
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.6333333333333333,
+   "sd": 0.490132517853561,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 2.2333333333333334,
+   "sd": 0.5040069329937309,
+   "min": 1,
+   "max": 3
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 9.653333333333332,
+   "sd": 1.8456385369826351,
+   "min": 7.23,
+   "max": 14.11
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 3.187,
+   "sd": 1.5396330731703576,
+   "min": 1.57,
+   "max": 8.86
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 30
+ },
+ "C1|one|v2m": {
+  "loaded": {
+   "n": 30,
+   "mean": 4255,
+   "sd": 0.0,
+   "min": 4255,
+   "max": 4255
+  },
+  "contours": {
+   "n": 30,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 197.83333333333334,
+   "sd": 6.23717074085476,
+   "min": 181,
+   "max": 209
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.43333333333333335,
+   "sd": 0.5040069329937309,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 2.2666666666666666,
+   "sd": 0.5208304597621878,
+   "min": 1,
+   "max": 3
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 28.119333333333334,
+   "sd": 3.03316260729603,
+   "min": 23.76,
+   "max": 35.07
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 4.458666666666667,
+   "sd": 0.9819569951020691,
+   "min": 3.28,
+   "max": 6.97
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 30
+ },
+ "C1|two|v0": {
+  "loaded": {
+   "n": 30,
+   "mean": 4255,
+   "sd": 0.0,
+   "min": 4255,
+   "max": 4255
+  },
+  "contours": {
+   "n": 30,
+   "mean": 21.966666666666665,
+   "sd": 0.18257418583505536,
+   "min": 21,
+   "max": 22
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 120.66666666666667,
+   "sd": 8.355602429150336,
+   "min": 105,
+   "max": 135
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.36666666666666664,
+   "sd": 0.5560534167675355,
+   "min": 0,
+   "max": 2
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 2.6666666666666665,
+   "sd": 0.546672273590534,
+   "min": 2,
+   "max": 4
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 0.17533333333333334,
+   "sd": 0.05424931802103255,
+   "min": 0.12,
+   "max": 0.39
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 0.022,
+   "sd": 0.010954451150103323,
+   "min": 0.01,
+   "max": 0.07
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 1,
+   "22": 29
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 1
+ },
+ "C1|two|v2": {
+  "loaded": {
+   "n": 30,
+   "mean": 4255,
+   "sd": 0.0,
+   "min": 4255,
+   "max": 4255
+  },
+  "contours": {
+   "n": 30,
+   "mean": 21.033333333333335,
+   "sd": 0.18257418583505536,
+   "min": 21,
+   "max": 22
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 149.5,
+   "sd": 13.513084336148504,
+   "min": 126,
+   "max": 175
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.8333333333333334,
+   "sd": 0.3790490217894517,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 2.6666666666666665,
+   "sd": 0.47946330148538413,
+   "min": 2,
+   "max": 3
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 13.580666666666666,
+   "sd": 3.1386939226738697,
+   "min": 11.22,
+   "max": 23.93
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 2.527,
+   "sd": 1.1130887438673243,
+   "min": 1.21,
+   "max": 6.71
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 29,
+   "22": 1
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 29
+ },
+ "C1|cap500|v0": {
+  "loaded": {
+   "n": 10,
+   "mean": 4255,
+   "sd": 0.0,
+   "min": 4255,
+   "max": 4255
+  },
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 148.2,
+   "sd": 7.2387844283415435,
+   "min": 140,
+   "max": 160
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 1,
+   "sd": 0.0,
+   "min": 1,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 2.9,
+   "sd": 0.5676462121975467,
+   "min": 2,
+   "max": 4
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 0.161,
+   "sd": 0.02469817807045694,
+   "min": 0.12,
+   "max": 0.2
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 0.032,
+   "sd": 0.009189365834726815,
+   "min": 0.02,
+   "max": 0.05
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 10
+ },
+ "C1|cap500|v2": {
+  "loaded": {
+   "n": 10,
+   "mean": 4255,
+   "sd": 0.0,
+   "min": 4255,
+   "max": 4255
+  },
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 193.9,
+   "sd": 5.486346689738081,
+   "min": 188,
+   "max": 202
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.8,
+   "sd": 0.4216370213557839,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 2.5,
+   "sd": 0.7071067811865476,
+   "min": 1,
+   "max": 3
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 15.098,
+   "sd": 0.9092096690105214,
+   "min": 13.8,
+   "max": 16.63
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 3.686,
+   "sd": 0.4615962641866928,
+   "min": 2.85,
+   "max": 4.41
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 10
+ },
+ "C1|cap250|v0": {
+  "loaded": {
+   "n": 10,
+   "mean": 4255,
+   "sd": 0.0,
+   "min": 4255,
+   "max": 4255
+  },
+  "contours": {
+   "n": 10,
+   "mean": 21.9,
+   "sd": 0.31622776601683794,
+   "min": 21,
+   "max": 22
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 126,
+   "sd": 6.896053621859067,
+   "min": 113,
+   "max": 136
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.1,
+   "sd": 0.31622776601683794,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 3.2,
+   "sd": 0.7888106377466154,
+   "min": 2,
+   "max": 4
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 0.219,
+   "sd": 0.04508017549014447,
+   "min": 0.14,
+   "max": 0.3
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 0.027,
+   "sd": 0.009486832980505138,
+   "min": 0.01,
+   "max": 0.04
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 1,
+   "22": 9
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 1
+ },
+ "C1|cap250|v2": {
+  "loaded": {
+   "n": 10,
+   "mean": 4255,
+   "sd": 0.0,
+   "min": 4255,
+   "max": 4255
+  },
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 163.3,
+   "sd": 14.244297104455523,
+   "min": 136,
+   "max": 185
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.9,
+   "sd": 0.31622776601683794,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 2.6,
+   "sd": 0.5163977794943223,
+   "min": 2,
+   "max": 3
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 18.648,
+   "sd": 2.3560692312031546,
+   "min": 12.95,
+   "max": 21.12
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 3.079,
+   "sd": 0.7252654686388977,
+   "min": 2.08,
+   "max": 4.67
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 10
+ },
+ "C2|full|v0": {
+  "loaded": 5363,
+  "boxes": 5363,
+  "contours": 20,
+  "extra_loaded": 341,
+  "cg_outside": 0,
+  "seconds": 0.07,
+  "volume_share": 0.8478,
+  "last_contour_boxes": 469,
+  "within_limit": 1
+ },
+ "C2|full|v2": {
+  "loaded": 5363,
+  "boxes": 5363,
+  "contours": 20,
+  "extra_loaded": 359,
+  "cg_outside": 0,
+  "seconds": 7.02,
+  "volume_share": 0.8478,
+  "last_contour_boxes": 469,
+  "within_limit": 1
+ },
+ "C2|one|v0": {
+  "loaded": {
+   "n": 30,
+   "mean": 5363,
+   "sd": 0.0,
+   "min": 5363,
+   "max": 5363
+  },
+  "contours": {
+   "n": 30,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 304.76666666666665,
+   "sd": 10.60475928723655,
+   "min": 283,
+   "max": 335
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.9666666666666667,
+   "sd": 0.319841914974746,
+   "min": 0,
+   "max": 2
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 4.033333333333333,
+   "sd": 1.1885468767200222,
+   "min": 2,
+   "max": 6
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 0.14133333333333334,
+   "sd": 0.023004247483863725,
+   "min": 0.11,
+   "max": 0.21
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 0.026,
+   "sd": 0.006214554662658653,
+   "min": 0.02,
+   "max": 0.04
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 30
+ },
+ "C2|one|v2": {
+  "loaded": {
+   "n": 30,
+   "mean": 5363,
+   "sd": 0.0,
+   "min": 5363,
+   "max": 5363
+  },
+  "contours": {
+   "n": 30,
+   "mean": 20.933333333333334,
+   "sd": 0.2537081317024624,
+   "min": 20,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 345.6,
+   "sd": 13.5050437576689,
+   "min": 321,
+   "max": 366
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.13333333333333333,
+   "sd": 0.3457459036417604,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.8666666666666667,
+   "sd": 1.0416609195243756,
+   "min": 2,
+   "max": 5
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 11.503333333333334,
+   "sd": 1.3339682396398407,
+   "min": 9.05,
+   "max": 14.12
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 2.9859999999999998,
+   "sd": 0.879241836411662,
+   "min": 1.9,
+   "max": 5.08
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "20": 2,
+   "21": 28
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 30
+ },
+ "C2|one|v2m": {
+  "loaded": {
+   "n": 30,
+   "mean": 5363,
+   "sd": 0.0,
+   "min": 5363,
+   "max": 5363
+  },
+  "contours": {
+   "n": 30,
+   "mean": 20.433333333333334,
+   "sd": 0.5040069329937309,
+   "min": 20,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 356.06666666666666,
+   "sd": 8.808042302089738,
+   "min": 340,
+   "max": 369
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.06666666666666667,
+   "sd": 0.2537081317024624,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 4.266666666666667,
+   "sd": 1.1724814044061258,
+   "min": 2,
+   "max": 6
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 38.98733333333333,
+   "sd": 4.548278896411281,
+   "min": 29.21,
+   "max": 47.55
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 4.987,
+   "sd": 0.9115282733428778,
+   "min": 3.7,
+   "max": 6.92
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "20": 17,
+   "21": 13
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 30
+ },
+ "C2|two|v0": {
+  "loaded": {
+   "n": 30,
+   "mean": 5363,
+   "sd": 0.0,
+   "min": 5363,
+   "max": 5363
+  },
+  "contours": {
+   "n": 30,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 264.3666666666667,
+   "sd": 16.4976138992224,
+   "min": 233,
+   "max": 292
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.9666666666666667,
+   "sd": 0.41384099339733366,
+   "min": 0,
+   "max": 2
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 4.3,
+   "sd": 1.0875470659652644,
+   "min": 2,
+   "max": 7
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 0.20333333333333334,
+   "sd": 0.04626261865758867,
+   "min": 0.15,
+   "max": 0.36
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 0.02,
+   "sd": 0.005872202195147035,
+   "min": 0.01,
+   "max": 0.03
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 30
+ },
+ "C2|two|v2": {
+  "loaded": {
+   "n": 30,
+   "mean": 5363,
+   "sd": 0.0,
+   "min": 5363,
+   "max": 5363
+  },
+  "contours": {
+   "n": 30,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 322.6,
+   "sd": 13.489715111636103,
+   "min": 286,
+   "max": 340
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.7,
+   "sd": 0.466091599699399,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 4.133333333333334,
+   "sd": 1.1665845619713493,
+   "min": 3,
+   "max": 7
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 15.657666666666668,
+   "sd": 1.7392857894754572,
+   "min": 12.43,
+   "max": 19.2
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 2.4716666666666667,
+   "sd": 0.49846719072561335,
+   "min": 1.75,
+   "max": 4.31
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 30
+ },
+ "C2|cap500|v0": {
+  "loaded": {
+   "n": 10,
+   "mean": 5363,
+   "sd": 0.0,
+   "min": 5363,
+   "max": 5363
+  },
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 281.7,
+   "sd": 14.095310488874581,
+   "min": 256,
+   "max": 306
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.9,
+   "sd": 0.31622776601683794,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 3.8,
+   "sd": 1.0327955589886446,
+   "min": 3,
+   "max": 6
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 0.164,
+   "sd": 0.040331955899344456,
+   "min": 0.13,
+   "max": 0.24
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 0.018000000000000002,
+   "sd": 0.0042163702135578395,
+   "min": 0.01,
+   "max": 0.02
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 10
+ },
+ "C2|cap500|v2": {
+  "loaded": {
+   "n": 10,
+   "mean": 5363,
+   "sd": 0.0,
+   "min": 5363,
+   "max": 5363
+  },
+  "contours": {
+   "n": 10,
+   "mean": 20.9,
+   "sd": 0.31622776601683794,
+   "min": 20,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 346.2,
+   "sd": 8.625543461139129,
+   "min": 328,
+   "max": 358
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.1,
+   "sd": 0.31622776601683794,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 3.9,
+   "sd": 1.286683937707919,
+   "min": 3,
+   "max": 7
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 13.19,
+   "sd": 1.204510043314062,
+   "min": 12.06,
+   "max": 15.54
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 2.4699999999999998,
+   "sd": 0.5065570056765576,
+   "min": 1.58,
+   "max": 3.4
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "20": 1,
+   "21": 9
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 10
+ },
+ "C2|cap250|v0": {
+  "loaded": {
+   "n": 10,
+   "mean": 5363,
+   "sd": 0.0,
+   "min": 5363,
+   "max": 5363
+  },
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 231.5,
+   "sd": 13.108521401490457,
+   "min": 209,
+   "max": 257
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 1,
+   "sd": 0.0,
+   "min": 1,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 5.9,
+   "sd": 1.5238839267549948,
+   "min": 4,
+   "max": 8
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 0.194,
+   "sd": 0.03893013685508381,
+   "min": 0.17,
+   "max": 0.3
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 0.011,
+   "sd": 0.0031622776601683794,
+   "min": 0.01,
+   "max": 0.02
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 10
+ },
+ "C2|cap250|v2": {
+  "loaded": {
+   "n": 10,
+   "mean": 5363,
+   "sd": 0.0,
+   "min": 5363,
+   "max": 5363
+  },
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 304.3,
+   "sd": 24.95351233349281,
+   "min": 249,
+   "max": 337
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.8,
+   "sd": 0.4216370213557839,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 5.5,
+   "sd": 1.7795130420052185,
+   "min": 3,
+   "max": 8
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 15.644,
+   "sd": 1.1569999519830971,
+   "min": 14.08,
+   "max": 17.41
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 1.9080000000000001,
+   "sd": 0.18701158609383897,
+   "min": 1.67,
+   "max": 2.27
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "21": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 10
+ },
+ "C3|full|v0": {
+  "loaded": 4285,
+  "boxes": 4285,
+  "contours": 19,
+  "extra_loaded": 472,
+  "cg_outside": 1,
+  "seconds": 0.07,
+  "volume_share": 0.786,
+  "last_contour_boxes": 416,
+  "within_limit": 1
+ },
+ "C3|full|v2": {
+  "loaded": 4285,
+  "boxes": 4285,
+  "contours": 19,
+  "extra_loaded": 531,
+  "cg_outside": 1,
+  "seconds": 14.01,
+  "volume_share": 0.786,
+  "last_contour_boxes": 357,
+  "within_limit": 1
+ },
+ "C3|one|v0": {
+  "loaded": {
+   "n": 30,
+   "mean": 4285,
+   "sd": 0.0,
+   "min": 4285,
+   "max": 4285
+  },
+  "contours": {
+   "n": 30,
+   "mean": 20,
+   "sd": 0.0,
+   "min": 20,
+   "max": 20
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 414.46666666666664,
+   "sd": 9.737001355771644,
+   "min": 395,
+   "max": 438
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.36666666666666664,
+   "sd": 0.490132517853561,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.1,
+   "sd": 0.7588557629520364,
+   "min": 2,
+   "max": 4
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 0.10266666666666667,
+   "sd": 0.029470421563432662,
+   "min": 0.06,
+   "max": 0.2
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 0.035,
+   "sd": 0.00861033861323019,
+   "min": 0.02,
+   "max": 0.05
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "20": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 0
+ },
+ "C3|one|v2": {
+  "loaded": {
+   "n": 30,
+   "mean": 4285,
+   "sd": 0.0,
+   "min": 4285,
+   "max": 4285
+  },
+  "contours": {
+   "n": 30,
+   "mean": 19.033333333333335,
+   "sd": 0.18257418583505536,
+   "min": 19,
+   "max": 20
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 497.23333333333335,
+   "sd": 14.469190414959913,
+   "min": 466,
+   "max": 525
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.9333333333333333,
+   "sd": 0.3651483716701107,
+   "min": 0,
+   "max": 2
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.2,
+   "sd": 0.9613209303008453,
+   "min": 2,
+   "max": 6
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 8.962666666666667,
+   "sd": 1.906048328318319,
+   "min": 6.8,
+   "max": 17.17
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 3.5433333333333334,
+   "sd": 1.131783253690093,
+   "min": 1.62,
+   "max": 5.54
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 29,
+   "20": 1
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 29
+ },
+ "C3|one|v2m": {
+  "loaded": {
+   "n": 30,
+   "mean": 4285,
+   "sd": 0.0,
+   "min": 4285,
+   "max": 4285
+  },
+  "contours": {
+   "n": 30,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 523.7333333333333,
+   "sd": 14.996398034961212,
+   "min": 466,
+   "max": 547
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.9666666666666667,
+   "sd": 0.18257418583505536,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.3,
+   "sd": 0.8769067893689609,
+   "min": 2,
+   "max": 6
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 27.056333333333335,
+   "sd": 3.3846392191307717,
+   "min": 19.98,
+   "max": 32.6
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 5.343333333333334,
+   "sd": 0.9474478725842218,
+   "min": 3.86,
+   "max": 7.7
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 30
+ },
+ "C3|two|v0": {
+  "loaded": {
+   "n": 30,
+   "mean": 4285,
+   "sd": 0.0,
+   "min": 4285,
+   "max": 4285
+  },
+  "contours": {
+   "n": 30,
+   "mean": 20,
+   "sd": 0.0,
+   "min": 20,
+   "max": 20
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 370.3666666666667,
+   "sd": 7.792495653238898,
+   "min": 357,
+   "max": 385
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 1.2,
+   "sd": 0.5508613944197478,
+   "min": 0,
+   "max": 3
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.3,
+   "sd": 0.651258728182957,
+   "min": 2,
+   "max": 4
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 0.15666666666666668,
+   "sd": 0.05874159269753995,
+   "min": 0.1,
+   "max": 0.34
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 0.024333333333333335,
+   "sd": 0.01135123670410602,
+   "min": 0.01,
+   "max": 0.07
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "20": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 0
+ },
+ "C3|two|v2": {
+  "loaded": {
+   "n": 30,
+   "mean": 4285,
+   "sd": 0.0,
+   "min": 4285,
+   "max": 4285
+  },
+  "contours": {
+   "n": 30,
+   "mean": 19.6,
+   "sd": 0.49827287912243984,
+   "min": 19,
+   "max": 20
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 456.6,
+   "sd": 14.214126048067282,
+   "min": 414,
+   "max": 485
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.4666666666666667,
+   "sd": 0.6288102248298565,
+   "min": 0,
+   "max": 2
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.3,
+   "sd": 0.5959634332684376,
+   "min": 2,
+   "max": 4
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 12.117333333333333,
+   "sd": 3.6330816532044214,
+   "min": 8.17,
+   "max": 25.49
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 2.753,
+   "sd": 1.104461641362605,
+   "min": 1.53,
+   "max": 7.21
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 12,
+   "20": 18
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 12
+ },
+ "C3|cap500|v0": {
+  "loaded": {
+   "n": 10,
+   "mean": 4285,
+   "sd": 0.0,
+   "min": 4285,
+   "max": 4285
+  },
+  "contours": {
+   "n": 10,
+   "mean": 20,
+   "sd": 0.0,
+   "min": 20,
+   "max": 20
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 391.2,
+   "sd": 11.213087591441232,
+   "min": 371,
+   "max": 409
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.7,
+   "sd": 0.6749485577105528,
+   "min": 0,
+   "max": 2
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 3.2,
+   "sd": 0.9189365834726815,
+   "min": 2,
+   "max": 5
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 0.152,
+   "sd": 0.03583914681524163,
+   "min": 0.1,
+   "max": 0.2
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 0.02,
+   "sd": 0.006666666666666666,
+   "min": 0.01,
+   "max": 0.03
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "20": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 0
+ },
+ "C3|cap500|v2": {
+  "loaded": {
+   "n": 10,
+   "mean": 4285,
+   "sd": 0.0,
+   "min": 4285,
+   "max": 4285
+  },
+  "contours": {
+   "n": 10,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 493.9,
+   "sd": 13.884043599278513,
+   "min": 470,
+   "max": 511
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 1,
+   "sd": 0.0,
+   "min": 1,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 3.2,
+   "sd": 0.7888106377466154,
+   "min": 2,
+   "max": 4
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 11.917,
+   "sd": 1.9428218309115908,
+   "min": 8.42,
+   "max": 14.51
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 2.705,
+   "sd": 0.7923277941189072,
+   "min": 1.45,
+   "max": 4.01
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 10
+ },
+ "C3|cap250|v0": {
+  "loaded": {
+   "n": 10,
+   "mean": 4285,
+   "sd": 0.0,
+   "min": 4285,
+   "max": 4285
+  },
+  "contours": {
+   "n": 10,
+   "mean": 20,
+   "sd": 0.0,
+   "min": 20,
+   "max": 20
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 376.7,
+   "sd": 14.802777517149348,
+   "min": 358,
+   "max": 400
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.6,
+   "sd": 0.5163977794943223,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 3.4,
+   "sd": 0.5163977794943223,
+   "min": 3,
+   "max": 4
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 0.17500000000000002,
+   "sd": 0.03171049598406741,
+   "min": 0.13,
+   "max": 0.22
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 0.017,
+   "sd": 0.004830458915396479,
+   "min": 0.01,
+   "max": 0.02
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "20": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 0
+ },
+ "C3|cap250|v2": {
+  "loaded": {
+   "n": 10,
+   "mean": 4285,
+   "sd": 0.0,
+   "min": 4285,
+   "max": 4285
+  },
+  "contours": {
+   "n": 10,
+   "mean": 19.4,
+   "sd": 0.5163977794943223,
+   "min": 19,
+   "max": 20
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 463.4,
+   "sd": 16.26311436622423,
+   "min": 438,
+   "max": 489
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.4,
+   "sd": 0.5163977794943223,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 3.4,
+   "sd": 0.699205898780101,
+   "min": 2,
+   "max": 4
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 16.004,
+   "sd": 1.151638446349857,
+   "min": 14.19,
+   "max": 18.78
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 2.359,
+   "sd": 0.40031792920682996,
+   "min": 1.8,
+   "max": 2.95
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 6,
+   "20": 4
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 6
+ },
+ "C4|full|v0": {
+  "loaded": 4692,
+  "boxes": 4692,
+  "contours": 19,
+  "extra_loaded": 680,
+  "cg_outside": 0,
+  "seconds": 0.09,
+  "volume_share": 0.7533,
+  "last_contour_boxes": 4,
+  "within_limit": 0
+ },
+ "C4|full|v2": {
+  "loaded": 4692,
+  "boxes": 4692,
+  "contours": 18,
+  "extra_loaded": 722,
+  "cg_outside": 0,
+  "seconds": 15.54,
+  "volume_share": 0.7533,
+  "last_contour_boxes": 475,
+  "within_limit": 1
+ },
+ "C4|one|v0": {
+  "loaded": {
+   "n": 30,
+   "mean": 4692,
+   "sd": 0.0,
+   "min": 4692,
+   "max": 4692
+  },
+  "contours": {
+   "n": 30,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 628.2333333333333,
+   "sd": 12.039255714574699,
+   "min": 610,
+   "max": 652
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.8,
+   "sd": 0.4068381021724862,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.1,
+   "sd": 0.8847364696279085,
+   "min": 2,
+   "max": 6
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 0.09733333333333333,
+   "sd": 0.017207322686083052,
+   "min": 0.07,
+   "max": 0.15
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 0.04,
+   "sd": 0.00909717652294684,
+   "min": 0.03,
+   "max": 0.06
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 0
+ },
+ "C4|one|v2": {
+  "loaded": {
+   "n": 30,
+   "mean": 4692,
+   "sd": 0.0,
+   "min": 4692,
+   "max": 4692
+  },
+  "contours": {
+   "n": 30,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 693.7333333333333,
+   "sd": 11.617268161673376,
+   "min": 666,
+   "max": 715
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.06666666666666667,
+   "sd": 0.2537081317024624,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.2,
+   "sd": 0.9247553264475439,
+   "min": 2,
+   "max": 6
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 9.607666666666667,
+   "sd": 1.68613960916918,
+   "min": 7.0,
+   "max": 13.9
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 4.741333333333333,
+   "sd": 1.7544480089452505,
+   "min": 2.09,
+   "max": 9.0
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 0
+ },
+ "C4|one|v2m": {
+  "loaded": {
+   "n": 30,
+   "mean": 4692,
+   "sd": 0.0,
+   "min": 4692,
+   "max": 4692
+  },
+  "contours": {
+   "n": 30,
+   "mean": 18.433333333333334,
+   "sd": 0.5040069329937309,
+   "min": 18,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 715.7,
+   "sd": 8.27188841384085,
+   "min": 692,
+   "max": 729
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.03333333333333333,
+   "sd": 0.18257418583505536,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.7333333333333334,
+   "sd": 1.2298957997167563,
+   "min": 2,
+   "max": 7
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 21.756333333333334,
+   "sd": 4.522947226001582,
+   "min": 15.42,
+   "max": 36.11
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 6.521,
+   "sd": 1.985086378733803,
+   "min": 4.16,
+   "max": 12.31
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "18": 17,
+   "19": 13
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 17
+ },
+ "C4|two|v0": {
+  "loaded": {
+   "n": 30,
+   "mean": 4692,
+   "sd": 0.0,
+   "min": 4692,
+   "max": 4692
+  },
+  "contours": {
+   "n": 30,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 583.9,
+   "sd": 15.338367489448782,
+   "min": 550,
+   "max": 613
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 1.0333333333333334,
+   "sd": 0.18257418583505536,
+   "min": 1,
+   "max": 2
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 3.6,
+   "sd": 1.1626367179523596,
+   "min": 2,
+   "max": 7
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 0.133,
+   "sd": 0.02534588315887707,
+   "min": 0.09,
+   "max": 0.19
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 0.024666666666666667,
+   "sd": 0.007760791522613609,
+   "min": 0.02,
+   "max": 0.05
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 0
+ },
+ "C4|two|v2": {
+  "loaded": {
+   "n": 30,
+   "mean": 4692,
+   "sd": 0.0,
+   "min": 4692,
+   "max": 4692
+  },
+  "contours": {
+   "n": 30,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 30,
+   "mean": 654.9333333333333,
+   "sd": 13.367313023613399,
+   "min": 631,
+   "max": 682
+  },
+  "cg_outside": {
+   "n": 30,
+   "mean": 0.9,
+   "sd": 0.40257789993644877,
+   "min": 0,
+   "max": 2
+  },
+  "open_between_trucks": {
+   "n": 30,
+   "mean": 4.1,
+   "sd": 1.4467561813504934,
+   "min": 2,
+   "max": 7
+  },
+  "seconds": {
+   "n": 30,
+   "mean": 10.737,
+   "sd": 1.6111703820515073,
+   "min": 7.74,
+   "max": 13.66
+  },
+  "seconds_worst_truck": {
+   "n": 30,
+   "mean": 2.944,
+   "sd": 0.7453515717547265,
+   "min": 1.58,
+   "max": 4.9
+  },
+  "orders": 30,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 30
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 30,
+  "within_limit": 0
+ },
+ "C4|cap500|v0": {
+  "loaded": {
+   "n": 10,
+   "mean": 4692,
+   "sd": 0.0,
+   "min": 4692,
+   "max": 4692
+  },
+  "contours": {
+   "n": 10,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 595.9,
+   "sd": 23.572347264444318,
+   "min": 557,
+   "max": 628
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 1,
+   "sd": 0.0,
+   "min": 1,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 5,
+   "sd": 1.8856180831641267,
+   "min": 2,
+   "max": 8
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 0.128,
+   "sd": 0.028982753492378877,
+   "min": 0.1,
+   "max": 0.19
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 0.013000000000000001,
+   "sd": 0.004830458915396479,
+   "min": 0.01,
+   "max": 0.02
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 0
+ },
+ "C4|cap500|v2": {
+  "loaded": {
+   "n": 10,
+   "mean": 4692,
+   "sd": 0.0,
+   "min": 4692,
+   "max": 4692
+  },
+  "contours": {
+   "n": 10,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 690.7,
+   "sd": 13.77638881887735,
+   "min": 669,
+   "max": 714
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.2,
+   "sd": 0.4216370213557839,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 4.3,
+   "sd": 1.1595018087284057,
+   "min": 3,
+   "max": 6
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 10.541,
+   "sd": 1.9165446337962846,
+   "min": 8.77,
+   "max": 15.21
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 2.1069999999999998,
+   "sd": 0.5498494743513396,
+   "min": 1.42,
+   "max": 3.34
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 0
+ },
+ "C4|cap250|v0": {
+  "loaded": {
+   "n": 10,
+   "mean": 4692,
+   "sd": 0.0,
+   "min": 4692,
+   "max": 4692
+  },
+  "contours": {
+   "n": 10,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 572,
+   "sd": 14.087031072743626,
+   "min": 552,
+   "max": 593
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 1,
+   "sd": 0.0,
+   "min": 1,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 4.6,
+   "sd": 1.837873166945363,
+   "min": 2,
+   "max": 8
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 0.138,
+   "sd": 0.015491933384829671,
+   "min": 0.12,
+   "max": 0.17
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 0.012,
+   "sd": 0.0042163702135578395,
+   "min": 0.01,
+   "max": 0.02
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 0
+ },
+ "C4|cap250|v2": {
+  "loaded": {
+   "n": 10,
+   "mean": 4692,
+   "sd": 0.0,
+   "min": 4692,
+   "max": 4692
+  },
+  "contours": {
+   "n": 10,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 641,
+   "sd": 15.033296378372908,
+   "min": 612,
+   "max": 665
+  },
+  "cg_outside": {
+   "n": 10,
+   "mean": 0.5,
+   "sd": 0.5270462766947299,
+   "min": 0,
+   "max": 1
+  },
+  "open_between_trucks": {
+   "n": 10,
+   "mean": 4.7,
+   "sd": 1.4944341180973262,
+   "min": 2,
+   "max": 6
+  },
+  "seconds": {
+   "n": 10,
+   "mean": 11.728,
+   "sd": 1.092111105458903,
+   "min": 10.16,
+   "max": 13.39
+  },
+  "seconds_worst_truck": {
+   "n": 10,
+   "mean": 1.703,
+   "sd": 0.325202501015393,
+   "min": 1.28,
+   "max": 2.25
+  },
+  "orders": 10,
+  "other_violations": [],
+  "contours_counts": {
+   "19": 10
+  },
+  "never_worse_per_truck": true,
+  "all_loaded": 10,
+  "within_limit": 0
+ },
+ "C1|two-subset|v0": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 22,
+   "sd": 0.0,
+   "min": 22,
+   "max": 22
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 120.4,
+   "sd": 9.968840342676664,
+   "min": 105,
+   "max": 133
+  }
+ },
+ "C1|two-subset|v2": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 145.1,
+   "sd": 11.770490407984047,
+   "min": 129,
+   "max": 166
+  }
+ },
+ "C1|two-subset|v2m": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 188.1,
+   "sd": 9.859569519563777,
+   "min": 167,
+   "max": 201
+  }
+ },
+ "C2|two-subset|v0": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 260.1,
+   "sd": 17.226916922846836,
+   "min": 237,
+   "max": 292
+  }
+ },
+ "C2|two-subset|v2": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 21,
+   "sd": 0.0,
+   "min": 21,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 320.4,
+   "sd": 19.534584715319646,
+   "min": 286,
+   "max": 338
+  }
+ },
+ "C2|two-subset|v2m": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 20.7,
+   "sd": 0.48304589153964794,
+   "min": 20,
+   "max": 21
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 352.3,
+   "sd": 8.969702088450628,
+   "min": 338,
+   "max": 363
+  }
+ },
+ "C3|two-subset|v0": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 20,
+   "sd": 0.0,
+   "min": 20,
+   "max": 20
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 368,
+   "sd": 6.79869268479038,
+   "min": 359,
+   "max": 379
+  }
+ },
+ "C3|two-subset|v2": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 19.6,
+   "sd": 0.5163977794943223,
+   "min": 19,
+   "max": 20
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 452.7,
+   "sd": 20.70453519830324,
+   "min": 414,
+   "max": 485
+  }
+ },
+ "C3|two-subset|v2m": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 525.8,
+   "sd": 7.685484153042453,
+   "min": 511,
+   "max": 536
+  }
+ },
+ "C4|two-subset|v0": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 588.8,
+   "sd": 13.00256384974389,
+   "min": 570,
+   "max": 605
+  }
+ },
+ "C4|two-subset|v2": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 19,
+   "sd": 0.0,
+   "min": 19,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 653.7,
+   "sd": 12.20245876862528,
+   "min": 640,
+   "max": 671
+  }
+ },
+ "C4|two-subset|v2m": {
+  "orders": 10,
+  "contours": {
+   "n": 10,
+   "mean": 18.5,
+   "sd": 0.5270462766947299,
+   "min": 18,
+   "max": 19
+  },
+  "extra_loaded": {
+   "n": 10,
+   "mean": 711.3,
+   "sd": 8.313977521152088,
+   "min": 692,
+   "max": 724
+  }
+ },
+ "C1|one|paired|v2-v0": {
+  "orders": 30,
+  "fewer": 0,
+  "same": 30,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 40.13333333333333,
+   "sd": 12.291666179622045,
+   "min": 10,
+   "max": 70
+  },
+  "extra_ge": 30,
+  "cg_fewer": 11,
+  "cg_same": 19,
+  "cg_more": 0
+ },
+ "C1|one|paired|v2m-v0": {
+  "orders": 30,
+  "fewer": 0,
+  "same": 30,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 44.6,
+   "sd": 11.115692542062108,
+   "min": 22,
+   "max": 67
+  },
+  "extra_ge": 30,
+  "cg_fewer": 17,
+  "cg_same": 13,
+  "cg_more": 0
+ },
+ "C1|one|paired|v2m-v2": {
+  "orders": 30,
+  "fewer": 0,
+  "same": 30,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 4.466666666666667,
+   "sd": 9.489498127543083,
+   "min": -13,
+   "max": 25
+  },
+  "extra_ge": 19,
+  "cg_fewer": 11,
+  "cg_same": 14,
+  "cg_more": 5
+ },
+ "C1|two|paired|v2-v0": {
+  "orders": 30,
+  "fewer": 28,
+  "same": 2,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 28.833333333333332,
+   "sd": 15.086151067220177,
+   "min": 6,
+   "max": 65
+  },
+  "extra_ge": 30,
+  "cg_fewer": 2,
+  "cg_same": 12,
+  "cg_more": 16
+ },
+ "C1|cap500|paired|v2-v0": {
+  "orders": 10,
+  "fewer": 0,
+  "same": 10,
+  "more": 0,
+  "extra_diff": {
+   "n": 10,
+   "mean": 45.7,
+   "sd": 6.733828364641057,
+   "min": 35,
+   "max": 55
+  },
+  "extra_ge": 10,
+  "cg_fewer": 2,
+  "cg_same": 8,
+  "cg_more": 0
+ },
+ "C1|cap250|paired|v2-v0": {
+  "orders": 10,
+  "fewer": 9,
+  "same": 1,
+  "more": 0,
+  "extra_diff": {
+   "n": 10,
+   "mean": 37.3,
+   "sd": 18.97981383821594,
+   "min": 8,
+   "max": 72
+  },
+  "extra_ge": 10,
+  "cg_fewer": 0,
+  "cg_same": 2,
+  "cg_more": 8
+ },
+ "C2|one|paired|v2-v0": {
+  "orders": 30,
+  "fewer": 2,
+  "same": 28,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 40.833333333333336,
+   "sd": 13.043913452676675,
+   "min": 21,
+   "max": 75
+  },
+  "extra_ge": 30,
+  "cg_fewer": 25,
+  "cg_same": 5,
+  "cg_more": 0
+ },
+ "C2|one|paired|v2m-v0": {
+  "orders": 30,
+  "fewer": 17,
+  "same": 13,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 51.3,
+   "sd": 13.313591706896041,
+   "min": 7,
+   "max": 77
+  },
+  "extra_ge": 30,
+  "cg_fewer": 26,
+  "cg_same": 4,
+  "cg_more": 0
+ },
+ "C2|one|paired|v2m-v2": {
+  "orders": 30,
+  "fewer": 15,
+  "same": 15,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 10.466666666666667,
+   "sd": 15.076204894567747,
+   "min": -19,
+   "max": 41
+  },
+  "extra_ge": 26,
+  "cg_fewer": 3,
+  "cg_same": 26,
+  "cg_more": 1
+ },
+ "C2|two|paired|v2-v0": {
+  "orders": 30,
+  "fewer": 0,
+  "same": 30,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 58.233333333333334,
+   "sd": 17.046960156424156,
+   "min": 34,
+   "max": 98
+  },
+  "extra_ge": 30,
+  "cg_fewer": 6,
+  "cg_same": 24,
+  "cg_more": 0
+ },
+ "C2|cap500|paired|v2-v0": {
+  "orders": 10,
+  "fewer": 1,
+  "same": 9,
+  "more": 0,
+  "extra_diff": {
+   "n": 10,
+   "mean": 64.5,
+   "sd": 17.639916855435192,
+   "min": 29,
+   "max": 85
+  },
+  "extra_ge": 10,
+  "cg_fewer": 8,
+  "cg_same": 2,
+  "cg_more": 0
+ },
+ "C2|cap250|paired|v2-v0": {
+  "orders": 10,
+  "fewer": 0,
+  "same": 10,
+  "more": 0,
+  "extra_diff": {
+   "n": 10,
+   "mean": 72.8,
+   "sd": 27.86794255452351,
+   "min": 24,
+   "max": 118
+  },
+  "extra_ge": 10,
+  "cg_fewer": 2,
+  "cg_same": 8,
+  "cg_more": 0
+ },
+ "C3|one|paired|v2-v0": {
+  "orders": 30,
+  "fewer": 29,
+  "same": 1,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 82.76666666666667,
+   "sd": 12.274681914084537,
+   "min": 59,
+   "max": 109
+  },
+  "extra_ge": 30,
+  "cg_fewer": 1,
+  "cg_same": 11,
+  "cg_more": 18
+ },
+ "C3|one|paired|v2m-v0": {
+  "orders": 30,
+  "fewer": 30,
+  "same": 0,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 109.26666666666667,
+   "sd": 13.965310059482077,
+   "min": 57,
+   "max": 132
+  },
+  "extra_ge": 30,
+  "cg_fewer": 0,
+  "cg_same": 12,
+  "cg_more": 18
+ },
+ "C3|one|paired|v2m-v2": {
+  "orders": 30,
+  "fewer": 1,
+  "same": 29,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 26.5,
+   "sd": 15.42445438592394,
+   "min": -18,
+   "max": 63
+  },
+  "extra_ge": 28,
+  "cg_fewer": 2,
+  "cg_same": 25,
+  "cg_more": 3
+ },
+ "C3|two|paired|v2-v0": {
+  "orders": 30,
+  "fewer": 12,
+  "same": 18,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 86.23333333333333,
+   "sd": 14.097403364066569,
+   "min": 42,
+   "max": 106
+  },
+  "extra_ge": 30,
+  "cg_fewer": 18,
+  "cg_same": 11,
+  "cg_more": 1
+ },
+ "C3|cap500|paired|v2-v0": {
+  "orders": 10,
+  "fewer": 10,
+  "same": 0,
+  "more": 0,
+  "extra_diff": {
+   "n": 10,
+   "mean": 102.7,
+   "sd": 17.314412750332853,
+   "min": 67,
+   "max": 134
+  },
+  "extra_ge": 10,
+  "cg_fewer": 1,
+  "cg_same": 5,
+  "cg_more": 4
+ },
+ "C3|cap250|paired|v2-v0": {
+  "orders": 10,
+  "fewer": 6,
+  "same": 4,
+  "more": 0,
+  "extra_diff": {
+   "n": 10,
+   "mean": 86.7,
+   "sd": 24.738858322709863,
+   "min": 54,
+   "max": 118
+  },
+  "extra_ge": 10,
+  "cg_fewer": 3,
+  "cg_same": 6,
+  "cg_more": 1
+ },
+ "C4|one|paired|v2-v0": {
+  "orders": 30,
+  "fewer": 0,
+  "same": 30,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 65.5,
+   "sd": 13.309965154492069,
+   "min": 38,
+   "max": 85
+  },
+  "extra_ge": 30,
+  "cg_fewer": 22,
+  "cg_same": 8,
+  "cg_more": 0
+ },
+ "C4|one|paired|v2m-v0": {
+  "orders": 30,
+  "fewer": 17,
+  "same": 13,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 87.46666666666667,
+   "sd": 11.349413879240586,
+   "min": 66,
+   "max": 111
+  },
+  "extra_ge": 30,
+  "cg_fewer": 23,
+  "cg_same": 7,
+  "cg_more": 0
+ },
+ "C4|one|paired|v2m-v2": {
+  "orders": 30,
+  "fewer": 17,
+  "same": 13,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 21.966666666666665,
+   "sd": 13.707494384417984,
+   "min": 0,
+   "max": 52
+  },
+  "extra_ge": 30,
+  "cg_fewer": 1,
+  "cg_same": 29,
+  "cg_more": 0
+ },
+ "C4|two|paired|v2-v0": {
+  "orders": 30,
+  "fewer": 0,
+  "same": 30,
+  "more": 0,
+  "extra_diff": {
+   "n": 30,
+   "mean": 71.03333333333333,
+   "sd": 17.560699328886084,
+   "min": 32,
+   "max": 108
+  },
+  "extra_ge": 30,
+  "cg_fewer": 5,
+  "cg_same": 24,
+  "cg_more": 1
+ },
+ "C4|cap500|paired|v2-v0": {
+  "orders": 10,
+  "fewer": 0,
+  "same": 10,
+  "more": 0,
+  "extra_diff": {
+   "n": 10,
+   "mean": 94.8,
+   "sd": 30.575225991714998,
+   "min": 63,
+   "max": 154
+  },
+  "extra_ge": 10,
+  "cg_fewer": 8,
+  "cg_same": 2,
+  "cg_more": 0
+ },
+ "C4|cap250|paired|v2-v0": {
+  "orders": 10,
+  "fewer": 0,
+  "same": 10,
+  "more": 0,
+  "extra_diff": {
+   "n": 10,
+   "mean": 69,
+   "sd": 15.18771433319269,
+   "min": 42,
+   "max": 89
+  },
+  "extra_ge": 10,
+  "cg_fewer": 5,
+  "cg_same": 5,
+  "cg_more": 0
+ },
+ "C1|limit": 21.412810000551683,
+ "C2|limit": 21.25024759285077,
+ "C3|limit": 19.776318696875133,
+ "C4|limit": 18.993915051024583,
+ "C1|one|operators|v2": {
+  "evaluations": 832.5666666666667,
+  "moves": 8.266666666666667,
+  "accepted": {
+   "one:SPLIT": 7.033333333333333,
+   "one:AREA": 1.1666666666666667,
+   "one:V0": 0.03333333333333333,
+   "tail:SPLIT": 0.03333333333333333,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.6476,
+   "SPLIT": 0.3015333333333333,
+   "AREA": 0.05106666666666667
+  }
+ },
+ "C1|one|operators|v2m": {
+  "evaluations": 872.2333333333333,
+  "moves": 8.966666666666667,
+  "accepted": {
+   "one:SPLIT": 8.4,
+   "one:AREA": 0.43333333333333335,
+   "one:V0": 0.03333333333333333,
+   "tail:SPLIT": 0.1,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.7159333333333333,
+   "SPLIT": 0.2635,
+   "AREA": 0.020766666666666666
+  }
+ },
+ "C1|two|operators|v2": {
+  "evaluations": 1494.7,
+  "moves": 10.333333333333334,
+  "accepted": {
+   "one:SPLIT": 8.466666666666667,
+   "one:AREA": 1.8,
+   "one:V0": 0,
+   "tail:SPLIT": 0.06666666666666667,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.6021,
+   "SPLIT": 0.3201,
+   "AREA": 0.07766666666666666
+  }
+ },
+ "C1|cap500|operators|v2": {
+  "evaluations": 1015.8,
+  "moves": 12.1,
+  "accepted": {
+   "one:SPLIT": 9.4,
+   "one:AREA": 2.7,
+   "one:V0": 0,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.49060000000000004,
+   "SPLIT": 0.3857,
+   "AREA": 0.1238
+  }
+ },
+ "C1|cap250|operators|v2": {
+  "evaluations": 1469.9,
+  "moves": 16.2,
+  "accepted": {
+   "one:SPLIT": 10.8,
+   "one:AREA": 5.4,
+   "one:V0": 0,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.47150000000000003,
+   "SPLIT": 0.3,
+   "AREA": 0.22849999999999998
+  }
+ },
+ "C2|one|operators|v2": {
+  "evaluations": 1013.1,
+  "moves": 10.3,
+  "accepted": {
+   "one:SPLIT": 6.9,
+   "one:AREA": 3.2,
+   "one:V0": 0,
+   "tail:SPLIT": 0.06666666666666667,
+   "tail:AREA": 0.13333333333333333,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.6718666666666666,
+   "SPLIT": 0.2196,
+   "AREA": 0.10826666666666666
+  }
+ },
+ "C2|one|operators|v2m": {
+  "evaluations": 1091.1,
+  "moves": 13.233333333333333,
+  "accepted": {
+   "one:SPLIT": 9.866666666666667,
+   "one:AREA": 3,
+   "one:V0": 0.03333333333333333,
+   "tail:SPLIT": 0.06666666666666667,
+   "tail:AREA": 0.26666666666666666,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.6955,
+   "SPLIT": 0.20556666666666668,
+   "AREA": 0.09893333333333333
+  }
+ },
+ "C2|two|operators|v2": {
+  "evaluations": 1856.6333333333334,
+  "moves": 14.4,
+  "accepted": {
+   "one:SPLIT": 11.433333333333334,
+   "one:AREA": 2.8666666666666667,
+   "one:V0": 0,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0.1,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.592,
+   "SPLIT": 0.33176666666666665,
+   "AREA": 0.07626666666666666
+  }
+ },
+ "C2|cap500|operators|v2": {
+  "evaluations": 1344.4,
+  "moves": 15.2,
+  "accepted": {
+   "one:SPLIT": 11.5,
+   "one:AREA": 3.3,
+   "one:V0": 0.1,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0.3,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.5261,
+   "SPLIT": 0.3591,
+   "AREA": 0.1147
+  }
+ },
+ "C2|cap250|operators|v2": {
+  "evaluations": 1947.1,
+  "moves": 19.2,
+  "accepted": {
+   "one:SPLIT": 15,
+   "one:AREA": 4.2,
+   "one:V0": 0,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.5142,
+   "SPLIT": 0.4001,
+   "AREA": 0.0858
+  }
+ },
+ "C3|one|operators|v2": {
+  "evaluations": 737,
+  "moves": 12.766666666666667,
+  "accepted": {
+   "one:SPLIT": 12.066666666666666,
+   "one:AREA": 0.6666666666666666,
+   "one:V0": 0,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0.03333333333333333,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.40976666666666667,
+   "SPLIT": 0.5657666666666666,
+   "AREA": 0.024566666666666667
+  }
+ },
+ "C3|one|operators|v2m": {
+  "evaluations": 817.1,
+  "moves": 16.133333333333333,
+  "accepted": {
+   "one:SPLIT": 15.266666666666667,
+   "one:AREA": 0.3333333333333333,
+   "one:V0": 0.16666666666666666,
+   "tail:SPLIT": 0.3333333333333333,
+   "tail:AREA": 0.03333333333333333,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.4525666666666667,
+   "SPLIT": 0.5369333333333334,
+   "AREA": 0.010566666666666667
+  }
+ },
+ "C3|two|operators|v2": {
+  "evaluations": 1365.3,
+  "moves": 14.033333333333333,
+  "accepted": {
+   "one:SPLIT": 13.233333333333333,
+   "one:AREA": 0.7666666666666667,
+   "one:V0": 0.03333333333333333,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.4146666666666667,
+   "SPLIT": 0.5685666666666667,
+   "AREA": 0.016766666666666666
+  }
+ },
+ "C3|cap500|operators|v2": {
+  "evaluations": 1047.1,
+  "moves": 17,
+  "accepted": {
+   "one:SPLIT": 16.4,
+   "one:AREA": 0.6,
+   "one:V0": 0,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.216,
+   "SPLIT": 0.7735,
+   "AREA": 0.0106
+  }
+ },
+ "C3|cap250|operators|v2": {
+  "evaluations": 1483.8,
+  "moves": 16.1,
+  "accepted": {
+   "one:SPLIT": 14.9,
+   "one:AREA": 1.2,
+   "one:V0": 0,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.2736,
+   "SPLIT": 0.7011,
+   "AREA": 0.0253
+  }
+ },
+ "C4|one|operators|v2": {
+  "evaluations": 647.4333333333333,
+  "moves": 13.266666666666667,
+  "accepted": {
+   "one:SPLIT": 10.666666666666666,
+   "one:AREA": 2.3333333333333335,
+   "one:V0": 0,
+   "tail:SPLIT": 0.03333333333333333,
+   "tail:AREA": 0.23333333333333334,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.45093333333333335,
+   "SPLIT": 0.3596,
+   "AREA": 0.1895
+  }
+ },
+ "C4|one|operators|v2m": {
+  "evaluations": 689.4666666666667,
+  "moves": 16.933333333333334,
+  "accepted": {
+   "one:SPLIT": 12.033333333333333,
+   "one:AREA": 4.133333333333334,
+   "one:V0": 0.03333333333333333,
+   "tail:SPLIT": 0.23333333333333334,
+   "tail:AREA": 0.5,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.4220666666666667,
+   "SPLIT": 0.30043333333333333,
+   "AREA": 0.2775666666666667
+  }
+ },
+ "C4|two|operators|v2": {
+  "evaluations": 1144.2,
+  "moves": 15.333333333333334,
+  "accepted": {
+   "one:SPLIT": 12.2,
+   "one:AREA": 2.7666666666666666,
+   "one:V0": 0,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0.36666666666666664,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.4771666666666667,
+   "SPLIT": 0.36316666666666664,
+   "AREA": 0.1597
+  }
+ },
+ "C4|cap500|operators|v2": {
+  "evaluations": 1051.7,
+  "moves": 21.1,
+  "accepted": {
+   "one:SPLIT": 16.4,
+   "one:AREA": 4.6,
+   "one:V0": 0,
+   "tail:SPLIT": 0.1,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.3472,
+   "SPLIT": 0.5422,
+   "AREA": 0.1104
+  }
+ },
+ "C4|cap250|operators|v2": {
+  "evaluations": 1432.3,
+  "moves": 18.6,
+  "accepted": {
+   "one:SPLIT": 15.9,
+   "one:AREA": 2.7,
+   "one:V0": 0,
+   "tail:SPLIT": 0,
+   "tail:AREA": 0,
+   "tail:V0": 0
+  },
+  "shares": {
+   "V0": 0.35259999999999997,
+   "SPLIT": 0.5684,
+   "AREA": 0.079
+  }
+ },
+ "follow|C1|v0|one|none": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4.9,
+   "sd": 0.30512857662936466,
+   "min": 4,
+   "max": 5
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 0,
+   "sd": 0.0,
+   "min": 0,
+   "max": 0
+  },
+  "no_waiting": 30
+ },
+ "follow|C1|v0|one|8": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4.9,
+   "sd": 0.30512857662936466,
+   "min": 4,
+   "max": 5
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 0,
+   "sd": 0.0,
+   "min": 0,
+   "max": 0
+  },
+  "no_waiting": 30
+ },
+ "follow|C1|v0|one|6": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4.766666666666667,
+   "sd": 0.4301830671520763,
+   "min": 4,
+   "max": 5
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 0,
+   "sd": 0.0,
+   "min": 0,
+   "max": 0
+  },
+  "no_waiting": 30
+ },
+ "follow|C1|v0|one|4": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 128.03333333333333,
+   "sd": 55.79919869238844,
+   "min": 0,
+   "max": 221
+  },
+  "no_waiting": 1
+ },
+ "follow|C1|v0|one|3": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 327.46666666666664,
+   "sd": 98.44926343688087,
+   "min": 91,
+   "max": 478
+  },
+  "no_waiting": 0
+ },
+ "follow|C1|v0|two|none": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5,
+   "sd": 0.0,
+   "min": 5,
+   "max": 5
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 0,
+   "sd": 0.0,
+   "min": 0,
+   "max": 0
+  },
+  "no_waiting": 30
+ },
+ "follow|C1|v0|two|8": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5,
+   "sd": 0.0,
+   "min": 5,
+   "max": 5
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 0,
+   "sd": 0.0,
+   "min": 0,
+   "max": 0
+  },
+  "no_waiting": 30
+ },
+ "follow|C1|v0|two|6": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5,
+   "sd": 0.0,
+   "min": 5,
+   "max": 5
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 0,
+   "sd": 0.0,
+   "min": 0,
+   "max": 0
+  },
+  "no_waiting": 30
+ },
+ "follow|C1|v0|two|4": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 26.7,
+   "sd": 18.50097853889225,
+   "min": 0,
+   "max": 59
+  },
+  "no_waiting": 5
+ },
+ "follow|C1|v0|two|3": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 353.46666666666664,
+   "sd": 120.18483848763475,
+   "min": 110,
+   "max": 666
+  },
+  "no_waiting": 0
+ },
+ "follow|C1|v2|one|none": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.9,
+   "sd": 0.30512857662936466,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 13.2,
+   "sd": 6.381006298328685,
+   "min": 0,
+   "max": 18
+  },
+  "no_waiting": 3
+ },
+ "follow|C1|v2|one|8": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.766666666666667,
+   "sd": 0.4301830671520763,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 13.2,
+   "sd": 6.381006298328685,
+   "min": 0,
+   "max": 18
+  },
+  "no_waiting": 3
+ },
+ "follow|C1|v2|one|6": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.766666666666667,
+   "sd": 0.4301830671520763,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 14.8,
+   "sd": 8.458417558042811,
+   "min": 0,
+   "max": 39
+  },
+  "no_waiting": 3
+ },
+ "follow|C1|v2|one|4": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 255.83333333333334,
+   "sd": 87.33608620738045,
+   "min": 91,
+   "max": 440
+  },
+  "no_waiting": 0
+ },
+ "follow|C1|v2|one|3": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 476.8333333333333,
+   "sd": 198.9656153508792,
+   "min": 146,
+   "max": 1155
+  },
+  "no_waiting": 0
+ },
+ "follow|C1|v2|two|none": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6,
+   "sd": 0.0,
+   "min": 6,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 13.5,
+   "sd": 5.888328607771771,
+   "min": 0,
+   "max": 18
+  },
+  "no_waiting": 1
+ },
+ "follow|C1|v2|two|8": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6,
+   "sd": 0.0,
+   "min": 6,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 13.5,
+   "sd": 5.888328607771771,
+   "min": 0,
+   "max": 18
+  },
+  "no_waiting": 1
+ },
+ "follow|C1|v2|two|6": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6,
+   "sd": 0.0,
+   "min": 6,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 13.5,
+   "sd": 5.888328607771771,
+   "min": 0,
+   "max": 18
+  },
+  "no_waiting": 1
+ },
+ "follow|C1|v2|two|4": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 289.23333333333335,
+   "sd": 68.5538717603414,
+   "min": 181,
+   "max": 418
+  },
+  "no_waiting": 0
+ },
+ "follow|C1|v2|two|3": {
+  "contours": 21,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 555.8666666666667,
+   "sd": 279.05897699890994,
+   "min": 250,
+   "max": 1541
+  },
+  "no_waiting": 0
+ },
+ "follow|C2|v0|one|none": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.333333333333333,
+   "sd": 0.6064784348631227,
+   "min": 5,
+   "max": 7
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 8.966666666666667,
+   "sd": 7.275292781563589,
+   "min": 0,
+   "max": 22
+  },
+  "no_waiting": 4
+ },
+ "follow|C2|v0|one|8": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.366666666666666,
+   "sd": 0.6686751354593717,
+   "min": 5,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 8.966666666666667,
+   "sd": 7.275292781563589,
+   "min": 0,
+   "max": 22
+  },
+  "no_waiting": 4
+ },
+ "follow|C2|v0|one|6": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.933333333333334,
+   "sd": 0.2537081317024624,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 52.06666666666667,
+   "sd": 83.79817022664238,
+   "min": 0,
+   "max": 312
+  },
+  "no_waiting": 1
+ },
+ "follow|C2|v0|one|4": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 711.7,
+   "sd": 390.2492704713851,
+   "min": 178,
+   "max": 1475
+  },
+  "no_waiting": 0
+ },
+ "follow|C2|v0|one|3": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1418,
+   "sd": 268.3620817040882,
+   "min": 981,
+   "max": 2117
+  },
+  "no_waiting": 0
+ },
+ "follow|C2|v0|two|none": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.633333333333334,
+   "sd": 0.5560534167675355,
+   "min": 6,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 11.466666666666667,
+   "sd": 5.18441519552015,
+   "min": 0,
+   "max": 21
+  },
+  "no_waiting": 1
+ },
+ "follow|C2|v0|two|8": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.633333333333334,
+   "sd": 0.5560534167675355,
+   "min": 6,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 11.466666666666667,
+   "sd": 5.18441519552015,
+   "min": 0,
+   "max": 21
+  },
+  "no_waiting": 1
+ },
+ "follow|C2|v0|two|6": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6,
+   "sd": 0.0,
+   "min": 6,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 14.766666666666667,
+   "sd": 12.853775329835397,
+   "min": 0,
+   "max": 61
+  },
+  "no_waiting": 1
+ },
+ "follow|C2|v0|two|4": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1005.3333333333334,
+   "sd": 316.2709808587145,
+   "min": 286,
+   "max": 1483
+  },
+  "no_waiting": 0
+ },
+ "follow|C2|v0|two|3": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1543.8666666666666,
+   "sd": 211.9288646649175,
+   "min": 1166,
+   "max": 2023
+  },
+  "no_waiting": 0
+ },
+ "follow|C2|v2|one|none": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.333333333333333,
+   "sd": 0.6064784348631227,
+   "min": 5,
+   "max": 7
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 8.966666666666667,
+   "sd": 7.275292781563589,
+   "min": 0,
+   "max": 22
+  },
+  "no_waiting": 4
+ },
+ "follow|C2|v2|one|8": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.366666666666666,
+   "sd": 0.6686751354593717,
+   "min": 5,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 8.966666666666667,
+   "sd": 7.275292781563589,
+   "min": 0,
+   "max": 22
+  },
+  "no_waiting": 4
+ },
+ "follow|C2|v2|one|6": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.933333333333334,
+   "sd": 0.2537081317024624,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 52.06666666666667,
+   "sd": 83.79817022664238,
+   "min": 0,
+   "max": 312
+  },
+  "no_waiting": 1
+ },
+ "follow|C2|v2|one|4": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 711.7,
+   "sd": 390.2492704713851,
+   "min": 178,
+   "max": 1475
+  },
+  "no_waiting": 0
+ },
+ "follow|C2|v2|one|3": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1418,
+   "sd": 268.3620817040882,
+   "min": 981,
+   "max": 2117
+  },
+  "no_waiting": 0
+ },
+ "follow|C2|v2|two|none": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.633333333333334,
+   "sd": 0.5560534167675355,
+   "min": 6,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 11.466666666666667,
+   "sd": 5.18441519552015,
+   "min": 0,
+   "max": 21
+  },
+  "no_waiting": 1
+ },
+ "follow|C2|v2|two|8": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.633333333333334,
+   "sd": 0.5560534167675355,
+   "min": 6,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 11.466666666666667,
+   "sd": 5.18441519552015,
+   "min": 0,
+   "max": 21
+  },
+  "no_waiting": 1
+ },
+ "follow|C2|v2|two|6": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6,
+   "sd": 0.0,
+   "min": 6,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 14.766666666666667,
+   "sd": 12.853775329835397,
+   "min": 0,
+   "max": 61
+  },
+  "no_waiting": 1
+ },
+ "follow|C2|v2|two|4": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1005.3333333333334,
+   "sd": 316.2709808587145,
+   "min": 286,
+   "max": 1483
+  },
+  "no_waiting": 0
+ },
+ "follow|C2|v2|two|3": {
+  "contours": 20,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1543.8666666666666,
+   "sd": 211.9288646649175,
+   "min": 1166,
+   "max": 2023
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|one|none": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 9.866666666666667,
+   "sd": 2.968028874909887,
+   "min": 5,
+   "max": 14
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 29.566666666666666,
+   "sd": 14.19976525627566,
+   "min": 6,
+   "max": 55
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|one|8": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 7.533333333333333,
+   "sd": 0.8995528902176072,
+   "min": 5,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 750.6666666666666,
+   "sd": 718.1588688580962,
+   "min": 34,
+   "max": 2506
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|one|6": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.966666666666667,
+   "sd": 0.18257418583505536,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1198.4666666666667,
+   "sd": 967.8018012159213,
+   "min": 37,
+   "max": 2991
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|one|4": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1855.3333333333333,
+   "sd": 1027.921348572241,
+   "min": 103,
+   "max": 3318
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|one|3": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 2151.5666666666666,
+   "sd": 995.5249761612812,
+   "min": 392,
+   "max": 3444
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|two|none": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 9.033333333333333,
+   "sd": 1.7904600320690718,
+   "min": 6,
+   "max": 12
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 24.2,
+   "sd": 13.661927970168374,
+   "min": 4,
+   "max": 48
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|two|8": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 7.6,
+   "sd": 0.7239737088005909,
+   "min": 6,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 199.33333333333334,
+   "sd": 218.43508202088617,
+   "min": 10,
+   "max": 688
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|two|6": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.966666666666667,
+   "sd": 0.18257418583505536,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 532.1666666666666,
+   "sd": 435.5811879137663,
+   "min": 39,
+   "max": 1900
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|two|4": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1180.7666666666667,
+   "sd": 680.5277710177864,
+   "min": 47,
+   "max": 2633
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v0|two|3": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1546.5,
+   "sd": 617.7926083213944,
+   "min": 389,
+   "max": 2759
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v2|one|none": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 9.7,
+   "sd": 3.018905944783354,
+   "min": 5,
+   "max": 13
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 66.23333333333333,
+   "sd": 56.87110855703225,
+   "min": 0,
+   "max": 172
+  },
+  "no_waiting": 3
+ },
+ "follow|C3|v2|one|8": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 7.3,
+   "sd": 1.0553639672872464,
+   "min": 5,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 418.1,
+   "sd": 371.18843156022245,
+   "min": 58,
+   "max": 1356
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v2|one|6": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.866666666666666,
+   "sd": 0.3457459036417604,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 805.2333333333333,
+   "sd": 588.8486535448724,
+   "min": 83,
+   "max": 1806
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v2|one|4": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1178.6333333333334,
+   "sd": 740.2922760795147,
+   "min": 127,
+   "max": 2815
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v2|one|3": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1466.5,
+   "sd": 747.5508862854801,
+   "min": 193,
+   "max": 3413
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v2|two|none": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 8.5,
+   "sd": 1.925330244847397,
+   "min": 6,
+   "max": 12
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 60.63333333333333,
+   "sd": 48.246838976915036,
+   "min": 0,
+   "max": 148
+  },
+  "no_waiting": 2
+ },
+ "follow|C3|v2|two|8": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 7.2,
+   "sd": 0.9247553264475439,
+   "min": 5,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 75.6,
+   "sd": 48.88240639711198,
+   "min": 8,
+   "max": 208
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v2|two|6": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.7,
+   "sd": 0.466091599699399,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 241,
+   "sd": 252.44582894499194,
+   "min": 46,
+   "max": 1028
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v2|two|4": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 624.7,
+   "sd": 471.66924047874176,
+   "min": 56,
+   "max": 1674
+  },
+  "no_waiting": 0
+ },
+ "follow|C3|v2|two|3": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1170.3,
+   "sd": 398.69936388038127,
+   "min": 314,
+   "max": 1791
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v0|one|none": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.666666666666667,
+   "sd": 0.6064784348631227,
+   "min": 5,
+   "max": 7
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 8.7,
+   "sd": 5.311990340664255,
+   "min": 0,
+   "max": 24
+  },
+  "no_waiting": 3
+ },
+ "follow|C4|v0|one|8": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.6,
+   "sd": 0.6214554662658653,
+   "min": 5,
+   "max": 7
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 7.533333333333333,
+   "sd": 3.8572219173312066,
+   "min": 0,
+   "max": 12
+  },
+  "no_waiting": 4
+ },
+ "follow|C4|v0|one|6": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6,
+   "sd": 0.0,
+   "min": 6,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 63.8,
+   "sd": 90.36912808224292,
+   "min": 0,
+   "max": 395
+  },
+  "no_waiting": 1
+ },
+ "follow|C4|v0|one|4": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 625.9,
+   "sd": 192.60650434822128,
+   "min": 172,
+   "max": 1004
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v0|one|3": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1051.7333333333333,
+   "sd": 286.829029134122,
+   "min": 312,
+   "max": 1482
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v0|two|none": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.733333333333333,
+   "sd": 0.5208304597621878,
+   "min": 5,
+   "max": 7
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 7.4,
+   "sd": 5.3019189759544805,
+   "min": 0,
+   "max": 21
+  },
+  "no_waiting": 5
+ },
+ "follow|C4|v0|two|8": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.733333333333333,
+   "sd": 0.5208304597621878,
+   "min": 5,
+   "max": 7
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 6.233333333333333,
+   "sd": 4.840086443609163,
+   "min": 0,
+   "max": 21
+  },
+  "no_waiting": 7
+ },
+ "follow|C4|v0|two|6": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.366666666666666,
+   "sd": 0.490132517853561,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 5.9,
+   "sd": 4.13854880445991,
+   "min": 0,
+   "max": 15
+  },
+  "no_waiting": 6
+ },
+ "follow|C4|v0|two|4": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 222.4,
+   "sd": 100.59670248931691,
+   "min": 84,
+   "max": 435
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v0|two|3": {
+  "contours": 19,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1049.3333333333333,
+   "sd": 148.8633563056225,
+   "min": 726,
+   "max": 1339
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|one|none": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.3,
+   "sd": 0.7943767889097847,
+   "min": 5,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 23.933333333333334,
+   "sd": 6.302344026620973,
+   "min": 10,
+   "max": 45
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|one|8": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.3,
+   "sd": 0.8769067893689609,
+   "min": 5,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 22.133333333333333,
+   "sd": 4.710467678174476,
+   "min": 8,
+   "max": 28
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|one|6": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.966666666666667,
+   "sd": 0.18257418583505536,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 192.63333333333333,
+   "sd": 149.79123019615722,
+   "min": 18,
+   "max": 480
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|one|4": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 690.7333333333333,
+   "sd": 249.4082559999158,
+   "min": 327,
+   "max": 1251
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|one|3": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1119.8666666666666,
+   "sd": 284.4021840613229,
+   "min": 498,
+   "max": 1812
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|two|none": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.5,
+   "sd": 0.6297235299224025,
+   "min": 5,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 21.6,
+   "sd": 7.950710226353887,
+   "min": 1,
+   "max": 38
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|two|8": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 6.433333333333334,
+   "sd": 0.6260623155792926,
+   "min": 5,
+   "max": 8
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 21.266666666666666,
+   "sd": 7.3528475991340905,
+   "min": 2,
+   "max": 33
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|two|6": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 5.866666666666666,
+   "sd": 0.3457459036417604,
+   "min": 5,
+   "max": 6
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 27.333333333333332,
+   "sd": 19.790860540146813,
+   "min": 2,
+   "max": 92
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|two|4": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 4,
+   "sd": 0.0,
+   "min": 4,
+   "max": 4
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 656.9333333333333,
+   "sd": 246.49081025512876,
+   "min": 143,
+   "max": 1019
+  },
+  "no_waiting": 0
+ },
+ "follow|C4|v2|two|3": {
+  "contours": 18,
+  "orders": 30,
+  "in_progress": {
+   "n": 30,
+   "mean": 3,
+   "sd": 0.0,
+   "min": 3,
+   "max": 3
+  },
+  "waiting": {
+   "n": 30,
+   "mean": 1245.2666666666667,
+   "sd": 185.5729122127646,
+   "min": 935,
+   "max": 1627
+  },
+  "no_waiting": 0
+ },
+ "final|C1|real": {
+  "boxes": 4255,
+  "volume": 0.8545555837588569,
+  "share": 0.9279057907181604,
+  "equivalent_positions": 20.412810000551683,
+  "positions": 22
+ },
+ "final|C1|trucks|v0": {
+  "contours": "21: 30",
+  "extra": {
+   "n": 30,
+   "mean": 153.23333333333332,
+   "sd": 9.543668539686523,
+   "min": 135,
+   "max": 176
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9021333333333333,
+   "sd": 0.0017205318610991956,
+   "min": 0.8987,
+   "max": 0.9058
+  },
+  "gain": {
+   "n": 30,
+   "mean": 3.65704830314813,
+   "sd": 0.13182691359436488,
+   "min": 3.3933416459600796,
+   "max": 3.939186763180791
+  }
+ },
+ "final|C1|trucks|v2": {
+  "contours": "21: 30",
+  "extra": {
+   "n": 30,
+   "mean": 193.36666666666667,
+   "sd": 8.547971460642227,
+   "min": 174,
+   "max": 207
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9096766666666667,
+   "sd": 0.0016531439917536752,
+   "min": 0.9053,
+   "max": 0.912
+  },
+  "gain": {
+   "n": 30,
+   "mean": 4.2355895222846485,
+   "sd": 0.12690108666943267,
+   "min": 3.9007056096734383,
+   "max": 4.417805768852512
+  }
+ },
+ "final|C1|trucks|v2m": {
+  "contours": "21: 30",
+  "extra": {
+   "n": 30,
+   "mean": 197.83333333333334,
+   "sd": 6.23717074085476,
+   "min": 181,
+   "max": 209
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.91072,
+   "sd": 0.0008450260146985088,
+   "min": 0.9087,
+   "max": 0.9124
+  },
+  "gain": {
+   "n": 30,
+   "mean": 4.31591055916371,
+   "sd": 0.0649475746089313,
+   "min": 4.159255689262986,
+   "max": 4.446550726894138
+  }
+ },
+ "final|C1|full|v0": {
+  "contours": 21,
+  "extra": 195,
+  "volume": 0.9099,
+  "gain": 4.255226758853592,
+  "cg_outside": 1
+ },
+ "final|C1|full|v2": {
+  "contours": 21,
+  "extra": 208,
+  "volume": 0.9117,
+  "gain": 4.389060810810874,
+  "cg_outside": 1
+ },
+ "final|C2|real": {
+  "boxes": 5363,
+  "volume": 0.8477501212475052,
+  "share": 0.9203022856877927,
+  "equivalent_positions": 20.25024759285077,
+  "positions": 22
+ },
+ "final|C2|trucks|v0": {
+  "contours": "21: 30",
+  "extra": {
+   "n": 30,
+   "mean": 304.76666666666665,
+   "sd": 10.60475928723655,
+   "min": 283,
+   "max": 335
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9245466666666666,
+   "sd": 0.0018475955172608236,
+   "min": 0.9212,
+   "max": 0.9295
+  },
+  "gain": {
+   "n": 30,
+   "mean": 5.902392597943598,
+   "sd": 0.141759290690568,
+   "min": 5.645114920618632,
+   "max": 6.282603909445195
+  }
+ },
+ "final|C2|trucks|v2": {
+  "contours": "20: 2, 21: 28",
+  "extra": {
+   "n": 30,
+   "mean": 345.6,
+   "sd": 13.5050437576689,
+   "min": 321,
+   "max": 366
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9316866666666667,
+   "sd": 0.0018007150559274222,
+   "min": 0.9271,
+   "max": 0.9351
+  },
+  "gain": {
+   "n": 30,
+   "mean": 6.451596445028662,
+   "sd": 0.1387578346275571,
+   "min": 6.0963798533152485,
+   "max": 6.711614681077316
+  }
+ },
+ "final|C2|trucks|v2m": {
+  "contours": "20: 17, 21: 13",
+  "extra": {
+   "n": 30,
+   "mean": 356.06666666666666,
+   "sd": 8.808042302089738,
+   "min": 340,
+   "max": 369
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9341466666666667,
+   "sd": 0.0008488260994611457,
+   "min": 0.9315,
+   "max": 0.9358
+  },
+  "gain": {
+   "n": 30,
+   "mean": 6.639654408875952,
+   "sd": 0.06517920402154875,
+   "min": 6.437455780185597,
+   "max": 6.766786455383023
+  }
+ },
+ "final|C2|full|v0": {
+  "contours": 20,
+  "extra": 341,
+  "volume": 0.9324,
+  "gain": 6.504990977304914,
+  "cg_outside": 0
+ },
+ "final|C2|full|v2": {
+  "contours": 20,
+  "extra": 359,
+  "volume": 0.9349,
+  "gain": 6.698324001552692,
+  "cg_outside": 0
+ },
+ "final|C3|real": {
+  "boxes": 4285,
+  "volume": 0.7860460164189459,
+  "share": 0.8534779853802525,
+  "equivalent_positions": 18.776318696875133,
+  "positions": 22
+ },
+ "final|C3|trucks|v0": {
+  "contours": "20: 30",
+  "extra": {
+   "n": 30,
+   "mean": 414.46666666666664,
+   "sd": 9.737001355771644,
+   "min": 395,
+   "max": 438
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9068966666666667,
+   "sd": 0.001273194010552103,
+   "min": 0.904,
+   "max": 0.9099
+  },
+  "gain": {
+   "n": 30,
+   "mean": 9.288394052842254,
+   "sd": 0.09811831063730259,
+   "min": 9.065795776509455,
+   "max": 9.519842479339136
+  }
+ },
+ "final|C3|trucks|v2": {
+  "contours": "19: 29, 20: 1",
+  "extra": {
+   "n": 30,
+   "mean": 497.23333333333335,
+   "sd": 14.469190414959913,
+   "min": 466,
+   "max": 525
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9180433333333333,
+   "sd": 0.0018934885398583024,
+   "min": 0.9135,
+   "max": 0.9219
+  },
+  "gain": {
+   "n": 30,
+   "mean": 10.144555931258292,
+   "sd": 0.14495255536307475,
+   "min": 9.796783150363908,
+   "max": 10.439526593886239
+  }
+ },
+ "final|C3|trucks|v2m": {
+  "contours": "19: 30",
+  "extra": {
+   "n": 30,
+   "mean": 523.7333333333333,
+   "sd": 14.996398034961212,
+   "min": 466,
+   "max": 547
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9225166666666667,
+   "sd": 0.002135590580246324,
+   "min": 0.9136,
+   "max": 0.9253
+  },
+  "gain": {
+   "n": 30,
+   "mean": 10.48936664210359,
+   "sd": 0.1642125933339742,
+   "min": 9.80327394734104,
+   "max": 10.69931301575714
+  }
+ },
+ "final|C3|full|v0": {
+  "contours": 19,
+  "extra": 472,
+  "volume": 0.9167,
+  "gain": 10.039878951436432,
+  "cg_outside": 1
+ },
+ "final|C3|full|v2": {
+  "contours": 19,
+  "extra": 531,
+  "volume": 0.9241,
+  "gain": 10.608441858077134,
+  "cg_outside": 1
+ },
+ "final|C4|real": {
+  "boxes": 4692,
+  "volume": 0.7532917114361039,
+  "share": 0.8180413247407545,
+  "equivalent_positions": 17.993915051024583,
+  "positions": 22
+ },
+ "final|C4|trucks|v0": {
+  "contours": "19: 30",
+  "extra": {
+   "n": 30,
+   "mean": 628.2333333333333,
+   "sd": 12.039255714574699,
+   "min": 610,
+   "max": 652
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9090833333333334,
+   "sd": 0.0019946624177839068,
+   "min": 0.9061,
+   "max": 0.9131
+  },
+  "gain": {
+   "n": 30,
+   "mean": 11.973571427769508,
+   "sd": 0.1541904370909735,
+   "min": 11.742267241205461,
+   "max": 12.286103302218955
+  }
+ },
+ "final|C4|trucks|v2": {
+  "contours": "19: 30",
+  "extra": {
+   "n": 30,
+   "mean": 693.7333333333333,
+   "sd": 11.617268161673376,
+   "min": 666,
+   "max": 715
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.9187166666666666,
+   "sd": 0.0019089775803552156,
+   "min": 0.9141,
+   "max": 0.922
+  },
+  "gain": {
+   "n": 30,
+   "mean": 12.713620160261101,
+   "sd": 0.1461255222448006,
+   "min": 12.360592924670922,
+   "max": 12.968100613174482
+  }
+ },
+ "final|C4|trucks|v2m": {
+  "contours": "18: 17, 19: 13",
+  "extra": {
+   "n": 30,
+   "mean": 715.7,
+   "sd": 8.27188841384085,
+   "min": 692,
+   "max": 729
+  },
+  "volume": {
+   "n": 30,
+   "mean": 0.92232,
+   "sd": 0.0011960855695372277,
+   "min": 0.9186,
+   "max": 0.9239
+  },
+  "gain": {
+   "n": 30,
+   "mean": 12.991601419372683,
+   "sd": 0.09211500981701955,
+   "min": 12.707850562948074,
+   "max": 13.115843515797076
+  }
+ },
+ "final|C4|full|v0": {
+  "contours": 19,
+  "extra": 680,
+  "volume": 0.9197,
+  "gain": 12.78682192617,
+  "cg_outside": 0
+ },
+ "final|C4|full|v2": {
+  "contours": 18,
+  "extra": 722,
+  "volume": 0.9233,
+  "gain": 13.062835340483748,
+  "cg_outside": 0
+ }
+}

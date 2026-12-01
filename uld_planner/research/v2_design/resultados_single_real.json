@@ -1,0 +1,186 @@
+{
+  "C1": {
+    "SPLIT in every contour": {
+      "real_demand": 4255,
+      "real_loaded": 4048,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 22,
+      "volume_share": 0.8205,
+      "chw_kg": 40807.9,
+      "fbe": 2234.9,
+      "gross_kg": 32074.5,
+      "last_contour_boxes": 207,
+      "cg_outside": 2,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "AREA in every contour": {
+      "real_demand": 4255,
+      "real_loaded": 4182,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 22,
+      "volume_share": 0.8333,
+      "chw_kg": 41444.7,
+      "fbe": 2268.4,
+      "gross_kg": 32555.2,
+      "last_contour_boxes": 228,
+      "cg_outside": 1,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    }
+  },
+  "C2": {
+    "SPLIT in every contour": {
+      "real_demand": 5363,
+      "real_loaded": 5363,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 22,
+      "volume_share": 0.8302,
+      "chw_kg": 41285.9,
+      "fbe": 2198.4,
+      "gross_kg": 31550.8,
+      "last_contour_boxes": 289,
+      "cg_outside": 3,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.2,
+      "never_worse": true
+    },
+    "AREA in every contour": {
+      "real_demand": 5363,
+      "real_loaded": 5363,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 22,
+      "volume_share": 0.8302,
+      "chw_kg": 41285.9,
+      "fbe": 2198.4,
+      "gross_kg": 31550.8,
+      "last_contour_boxes": 348,
+      "cg_outside": 3,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.2,
+      "never_worse": true
+    }
+  },
+  "C3": {
+    "SPLIT in every contour": {
+      "real_demand": 4284,
+      "real_loaded": 4284,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 21,
+      "volume_share": 0.772,
+      "chw_kg": 38395.6,
+      "fbe": 2326.3,
+      "gross_kg": 33386.9,
+      "last_contour_boxes": 78,
+      "cg_outside": 4,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "AREA in every contour": {
+      "real_demand": 4284,
+      "real_loaded": 4284,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 21,
+      "volume_share": 0.772,
+      "chw_kg": 38395.6,
+      "fbe": 2326.3,
+      "gross_kg": 33386.9,
+      "last_contour_boxes": 62,
+      "cg_outside": 3,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    }
+  },
+  "C4": {
+    "SPLIT in every contour": {
+      "real_demand": 4693,
+      "real_loaded": 4693,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 21,
+      "volume_share": 0.7717,
+      "chw_kg": 38378.8,
+      "fbe": 2184.2,
+      "gross_kg": 31347.3,
+      "last_contour_boxes": 91,
+      "cg_outside": 5,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.2,
+      "never_worse": true
+    },
+    "AREA in every contour": {
+      "real_demand": 4693,
+      "real_loaded": 4693,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 20,
+      "volume_share": 0.7717,
+      "chw_kg": 38378.8,
+      "fbe": 2184.2,
+      "gross_kg": 31347.3,
+      "last_contour_boxes": 223,
+      "cg_outside": 3,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.2,
+      "never_worse": true
+    }
+  }
+}

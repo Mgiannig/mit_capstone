@@ -1,0 +1,274 @@
+{
+ "C1_R1": {
+  "first": {
+   "contours": 21,
+   "cg_outside": 1,
+   "volume_share": 0.8546,
+   "extra_loaded": 0,
+   "moves": 2,
+   "evaluations": 132,
+   "seconds": 7.8,
+   "score": [
+    2286.3748,
+    -1.0,
+    -21.0,
+    -7347028.648
+   ]
+  },
+  "best": {
+   "contours": 21,
+   "cg_outside": 0,
+   "volume_share": 0.8546,
+   "extra_loaded": 0,
+   "moves": 1,
+   "evaluations": 133,
+   "seconds": 8.8,
+   "score": [
+    2286.3748,
+    0.0,
+    -21.0,
+    -7848912.958
+   ]
+  },
+  "same_score": false
+ },
+ "C1_R2": {
+  "first": {
+   "contours": 22,
+   "cg_outside": 0,
+   "volume_share": 0.913,
+   "extra_loaded": 215,
+   "moves": 5,
+   "evaluations": 197,
+   "seconds": 16.0,
+   "score": [
+    2286.3748,
+    156.2916,
+    0.0,
+    -22.0,
+    -12379812.978
+   ]
+  },
+  "best": {
+   "contours": 22,
+   "cg_outside": 0,
+   "volume_share": 0.913,
+   "extra_loaded": 215,
+   "moves": 4,
+   "evaluations": 284,
+   "seconds": 24.1,
+   "score": [
+    2286.3748,
+    156.2916,
+    0.0,
+    -22.0,
+    -12379812.978
+   ]
+  },
+  "same_score": true
+ },
+ "C2_R1": {
+  "first": {
+   "contours": 20,
+   "cg_outside": 0,
+   "volume_share": 0.8478,
+   "extra_loaded": 0,
+   "moves": 0,
+   "evaluations": 80,
+   "seconds": 6.8,
+   "score": [
+    2198.076,
+    0.0,
+    -20.0,
+    -12159894.221
+   ]
+  },
+  "best": {
+   "contours": 20,
+   "cg_outside": 0,
+   "volume_share": 0.8478,
+   "extra_loaded": 0,
+   "moves": 0,
+   "evaluations": 80,
+   "seconds": 8.3,
+   "score": [
+    2198.076,
+    0.0,
+    -20.0,
+    -12159894.221
+   ]
+  },
+  "same_score": true
+ },
+ "C2_R2": {
+  "first": {
+   "contours": 22,
+   "cg_outside": 0,
+   "volume_share": 0.9377,
+   "extra_loaded": 371,
+   "moves": 8,
+   "evaluations": 243,
+   "seconds": 27.7,
+   "score": [
+    2198.076,
+    233.249,
+    0.0,
+    -22.0,
+    -12692339.293
+   ]
+  },
+  "best": {
+   "contours": 22,
+   "cg_outside": 0,
+   "volume_share": 0.9377,
+   "extra_loaded": 371,
+   "moves": 7,
+   "evaluations": 482,
+   "seconds": 55.5,
+   "score": [
+    2198.076,
+    233.249,
+    0.0,
+    -22.0,
+    -12692339.293
+   ]
+  },
+  "same_score": true
+ },
+ "C3_R1": {
+  "first": {
+   "contours": 19,
+   "cg_outside": 1,
+   "volume_share": 0.786,
+   "extra_loaded": 0,
+   "moves": 12,
+   "evaluations": 191,
+   "seconds": 15.0,
+   "score": [
+    2326.4943,
+    -1.0,
+    -19.0,
+    -9000238.294
+   ]
+  },
+  "best": {
+   "contours": 19,
+   "cg_outside": 1,
+   "volume_share": 0.786,
+   "extra_loaded": 0,
+   "moves": 11,
+   "evaluations": 542,
+   "seconds": 41.1,
+   "score": [
+    2326.4943,
+    -1.0,
+    -19.0,
+    -9000238.294
+   ]
+  },
+  "same_score": true
+ },
+ "C3_R2": {
+  "first": {
+   "contours": 22,
+   "cg_outside": 0,
+   "volume_share": 0.9241,
+   "extra_loaded": 531,
+   "moves": 19,
+   "evaluations": 265,
+   "seconds": 24.0,
+   "score": [
+    2326.4943,
+    408.5817,
+    0.0,
+    -22.0,
+    -12554954.259
+   ]
+  },
+  "best": {
+   "contours": 22,
+   "cg_outside": 0,
+   "volume_share": 0.9241,
+   "extra_loaded": 531,
+   "moves": 15,
+   "evaluations": 813,
+   "seconds": 77.2,
+   "score": [
+    2326.4943,
+    408.5817,
+    0.0,
+    -22.0,
+    -12554954.259
+   ]
+  },
+  "same_score": true
+ },
+ "C4_R1": {
+  "first": {
+   "contours": 18,
+   "cg_outside": 0,
+   "volume_share": 0.7533,
+   "extra_loaded": 0,
+   "moves": 9,
+   "evaluations": 193,
+   "seconds": 17.7,
+   "score": [
+    2183.283,
+    0.0,
+    -18.0,
+    -11998977.497
+   ]
+  },
+  "best": {
+   "contours": 18,
+   "cg_outside": 0,
+   "volume_share": 0.7533,
+   "extra_loaded": 0,
+   "moves": 9,
+   "evaluations": 450,
+   "seconds": 33.1,
+   "score": [
+    2183.283,
+    0.0,
+    -18.0,
+    -11998977.497
+   ]
+  },
+  "same_score": true
+ },
+ "C4_R2": {
+  "first": {
+   "contours": 22,
+   "cg_outside": 0,
+   "volume_share": 0.9252,
+   "extra_loaded": 750,
+   "moves": 17,
+   "evaluations": 243,
+   "seconds": 22.5,
+   "score": [
+    2183.283,
+    498.372,
+    0.0,
+    -22.0,
+    -12573177.493
+   ]
+  },
+  "best": {
+   "contours": 22,
+   "cg_outside": 0,
+   "volume_share": 0.9259,
+   "extra_loaded": 732,
+   "moves": 8,
+   "evaluations": 526,
+   "seconds": 48.0,
+   "score": [
+    2183.283,
+    500.1236,
+    0.0,
+    -22.0,
+    -12513955.072
+   ]
+  },
+  "same_score": false
+ }
+}

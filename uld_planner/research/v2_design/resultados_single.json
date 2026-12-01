@@ -1,0 +1,358 @@
+{
+  "SPLIT in every contour, no search": {
+    "C1_R1": {
+      "real_demand": 4255,
+      "real_loaded": 4255,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 21,
+      "volume_share": 0.8546,
+      "chw_kg": 42499.5,
+      "fbe": 2286.4,
+      "gross_kg": 34888.9,
+      "last_contour_boxes": 309,
+      "cg_outside": 1,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C1_R2": {
+      "real_demand": 4255,
+      "real_loaded": 4255,
+      "extra_demand": 764,
+      "extra_loaded": 210,
+      "contours_used": 22,
+      "volume_share": 0.9127,
+      "chw_kg": 45392.3,
+      "fbe": 2442.0,
+      "gross_kg": 37263.6,
+      "last_contour_boxes": 152,
+      "cg_outside": 0,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C2_R1": {
+      "real_demand": 5363,
+      "real_loaded": 5363,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 20,
+      "volume_share": 0.8478,
+      "chw_kg": 42161.0,
+      "fbe": 2198.1,
+      "gross_kg": 33163.8,
+      "last_contour_boxes": 463,
+      "cg_outside": 1,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C2_R2": {
+      "real_demand": 5363,
+      "real_loaded": 5363,
+      "extra_demand": 1016,
+      "extra_loaded": 359,
+      "contours_used": 22,
+      "volume_share": 0.9356,
+      "chw_kg": 46530.9,
+      "fbe": 2425.8,
+      "gross_kg": 36600.0,
+      "last_contour_boxes": 222,
+      "cg_outside": 0,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C3_R1": {
+      "real_demand": 4285,
+      "real_loaded": 4285,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 19,
+      "volume_share": 0.786,
+      "chw_kg": 39092.3,
+      "fbe": 2326.5,
+      "gross_kg": 31685.9,
+      "last_contour_boxes": 383,
+      "cg_outside": 1,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C3_R2": {
+      "real_demand": 4285,
+      "real_loaded": 4285,
+      "extra_demand": 1227,
+      "extra_loaded": 503,
+      "contours_used": 22,
+      "volume_share": 0.9212,
+      "chw_kg": 45811.5,
+      "fbe": 2726.3,
+      "gross_kg": 37131.5,
+      "last_contour_boxes": 189,
+      "cg_outside": 0,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.2,
+      "never_worse": true
+    },
+    "C4_R1": {
+      "real_demand": 4692,
+      "real_loaded": 4692,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 18,
+      "volume_share": 0.7533,
+      "chw_kg": 37463.3,
+      "fbe": 2183.3,
+      "gross_kg": 30668.9,
+      "last_contour_boxes": 467,
+      "cg_outside": 0,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C4_R2": {
+      "real_demand": 4692,
+      "real_loaded": 4692,
+      "extra_demand": 1618,
+      "extra_loaded": 702,
+      "contours_used": 22,
+      "volume_share": 0.9228,
+      "chw_kg": 45891.8,
+      "fbe": 2674.3,
+      "gross_kg": 37566.1,
+      "last_contour_boxes": 246,
+      "cg_outside": 0,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "SPLIT": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    }
+  },
+  "AREA in every contour, no search": {
+    "C1_R1": {
+      "real_demand": 4255,
+      "real_loaded": 4255,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 21,
+      "volume_share": 0.8546,
+      "chw_kg": 42499.5,
+      "fbe": 2286.4,
+      "gross_kg": 34888.9,
+      "last_contour_boxes": 309,
+      "cg_outside": 1,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C1_R2": {
+      "real_demand": 4255,
+      "real_loaded": 4255,
+      "extra_demand": 764,
+      "extra_loaded": 215,
+      "contours_used": 22,
+      "volume_share": 0.913,
+      "chw_kg": 45404.5,
+      "fbe": 2442.7,
+      "gross_kg": 37273.8,
+      "last_contour_boxes": 152,
+      "cg_outside": 0,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C2_R1": {
+      "real_demand": 5363,
+      "real_loaded": 5363,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 20,
+      "volume_share": 0.8478,
+      "chw_kg": 42161.0,
+      "fbe": 2198.1,
+      "gross_kg": 33163.8,
+      "last_contour_boxes": 450,
+      "cg_outside": 1,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C2_R2": {
+      "real_demand": 5363,
+      "real_loaded": 5363,
+      "extra_demand": 1016,
+      "extra_loaded": 382,
+      "contours_used": 22,
+      "volume_share": 0.9376,
+      "chw_kg": 46631.3,
+      "fbe": 2431.2,
+      "gross_kg": 36681.1,
+      "last_contour_boxes": 233,
+      "cg_outside": 0,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C3_R1": {
+      "real_demand": 4285,
+      "real_loaded": 4285,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 19,
+      "volume_share": 0.786,
+      "chw_kg": 39092.3,
+      "fbe": 2326.5,
+      "gross_kg": 31685.9,
+      "last_contour_boxes": 357,
+      "cg_outside": 1,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C3_R2": {
+      "real_demand": 4285,
+      "real_loaded": 4285,
+      "extra_demand": 1227,
+      "extra_loaded": 531,
+      "contours_used": 22,
+      "volume_share": 0.9241,
+      "chw_kg": 45956.7,
+      "fbe": 2735.1,
+      "gross_kg": 37250.7,
+      "last_contour_boxes": 205,
+      "cg_outside": 0,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C4_R1": {
+      "real_demand": 4692,
+      "real_loaded": 4692,
+      "extra_demand": 0,
+      "extra_loaded": 0,
+      "contours_used": 18,
+      "volume_share": 0.7533,
+      "chw_kg": 37463.3,
+      "fbe": 2183.3,
+      "gross_kg": 30668.9,
+      "last_contour_boxes": 440,
+      "cg_outside": 1,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    },
+    "C4_R2": {
+      "real_demand": 4692,
+      "real_loaded": 4692,
+      "extra_demand": 1618,
+      "extra_loaded": 742,
+      "contours_used": 22,
+      "volume_share": 0.924,
+      "chw_kg": 45953.2,
+      "fbe": 2678.2,
+      "gross_kg": 37620.5,
+      "last_contour_boxes": 246,
+      "cg_outside": 0,
+      "other_violations": [],
+      "accepted": {},
+      "rule_shares": {
+        "AREA": 1.0
+      },
+      "evaluations": 0,
+      "sweeps": 0,
+      "runtime_s": 0.1,
+      "never_worse": true
+    }
+  }
+}
