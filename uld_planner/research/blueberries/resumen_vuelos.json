@@ -1,0 +1,501 @@
+{
+ "pallet": {
+  "id": "P125_ALTO",
+  "length": 120.0,
+  "width": 103.0,
+  "height": 151.6,
+  "weight": 452.0
+ },
+ "boxes_per_pallet": 240,
+ "chw_aircraft_kg": 64707.0,
+ "flights": {
+  "C1": {
+   "max_pallets": {
+    "v0": 5,
+    "v2": 5,
+    "v0x": 2
+   },
+   "exclusive_at_max": {
+    "contours_with_pallets": 1,
+    "max_pallets_in_a_contour": 2,
+    "contours_used": 22
+   },
+   "exclusive_next": {
+    "flower_boxes_left": 323,
+    "limit": "space"
+   },
+   "kg": {
+    "v0": 2260.0,
+    "v2": 2260.0
+   },
+   "share_pct": {
+    "v0": 3.5,
+    "v2": 3.5
+   },
+   "boxes": {
+    "v0": 1200,
+    "v2": 1200
+   },
+   "flowers_alone": {
+    "v0": {
+     "contours_used": 21,
+     "volume_share": 0.8546,
+     "gross_kg": 34888.9,
+     "payload_left_kg": 3190.0,
+     "cg_outside": 1
+    },
+    "v2": {
+     "contours_used": 21,
+     "volume_share": 0.8546,
+     "gross_kg": 34888.9,
+     "payload_left_kg": 3190.0,
+     "cg_outside": 1
+    }
+   },
+   "at_max": {
+    "v0": {
+     "flight": "C1",
+     "pallets": 5,
+     "algorithm": "v0",
+     "seconds": 0.05,
+     "feasible": true,
+     "limit": null,
+     "flower_boxes": 4255,
+     "flower_boxes_loaded": 4255,
+     "flower_boxes_left": 0,
+     "pallets_loaded": 5,
+     "contours_used": 22,
+     "contours_with_pallets": 3,
+     "max_pallets_in_a_contour": 2,
+     "min_pallet_margin_cm": 31.5,
+     "flower_boxes_over_pallets": 0,
+     "flower_boxes_in_pallet_contours": 246,
+     "last_contour_boxes": 427,
+     "volume_share": 0.886,
+     "gross_kg": 37148.9,
+     "payload_kg": 38078.9,
+     "payload_left_kg": 930.0,
+     "cg_outside": 1,
+     "other_violations": []
+    },
+    "v2": {
+     "flight": "C1",
+     "pallets": 5,
+     "algorithm": "v2",
+     "seconds": 8.09,
+     "feasible": true,
+     "limit": null,
+     "flower_boxes": 4255,
+     "flower_boxes_loaded": 4255,
+     "flower_boxes_left": 0,
+     "pallets_loaded": 5,
+     "contours_used": 22,
+     "contours_with_pallets": 3,
+     "max_pallets_in_a_contour": 2,
+     "min_pallet_margin_cm": 31.5,
+     "flower_boxes_over_pallets": 0,
+     "flower_boxes_in_pallet_contours": 246,
+     "last_contour_boxes": 417,
+     "volume_share": 0.886,
+     "gross_kg": 37148.9,
+     "payload_kg": 38078.9,
+     "payload_left_kg": 930.0,
+     "cg_outside": 1,
+     "other_violations": [],
+     "improvement": {
+      "evaluations": 140,
+      "moves": 2
+     }
+    }
+   },
+   "next": {
+    "v0": {
+     "flower_boxes_left": 61,
+     "limit": "space",
+     "payload_left_kg": 594.4
+    },
+    "v2": {
+     "flower_boxes_left": 23,
+     "limit": "space",
+     "payload_left_kg": 521.9
+    }
+   },
+   "v2_runs": [
+    0,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "C2": {
+   "max_pallets": {
+    "v0": 8,
+    "v2": 8,
+    "v0x": 4
+   },
+   "exclusive_at_max": {
+    "contours_with_pallets": 2,
+    "max_pallets_in_a_contour": 2,
+    "contours_used": 22
+   },
+   "exclusive_next": {
+    "flower_boxes_left": 469,
+    "limit": "space"
+   },
+   "kg": {
+    "v0": 3616.0,
+    "v2": 3616.0
+   },
+   "share_pct": {
+    "v0": 5.6,
+    "v2": 5.6
+   },
+   "boxes": {
+    "v0": 1920,
+    "v2": 1920
+   },
+   "flowers_alone": {
+    "v0": {
+     "contours_used": 20,
+     "volume_share": 0.8478,
+     "gross_kg": 33163.8,
+     "payload_left_kg": 5638.0,
+     "cg_outside": 0
+    },
+    "v2": {
+     "contours_used": 20,
+     "volume_share": 0.8478,
+     "gross_kg": 33163.8,
+     "payload_left_kg": 5638.0,
+     "cg_outside": 0
+    }
+   },
+   "at_max": {
+    "v0": {
+     "flight": "C2",
+     "pallets": 8,
+     "algorithm": "v0",
+     "seconds": 0.07,
+     "feasible": true,
+     "limit": null,
+     "flower_boxes": 5363,
+     "flower_boxes_loaded": 5363,
+     "flower_boxes_left": 0,
+     "pallets_loaded": 8,
+     "contours_used": 22,
+     "contours_with_pallets": 4,
+     "max_pallets_in_a_contour": 2,
+     "min_pallet_margin_cm": 31.5,
+     "flower_boxes_over_pallets": 0,
+     "flower_boxes_in_pallet_contours": 272,
+     "last_contour_boxes": 439,
+     "volume_share": 0.898,
+     "gross_kg": 36779.8,
+     "payload_kg": 38801.8,
+     "payload_left_kg": 2022.0,
+     "cg_outside": 1,
+     "other_violations": []
+    },
+    "v2": {
+     "flight": "C2",
+     "pallets": 8,
+     "algorithm": "v2",
+     "seconds": 17.05,
+     "feasible": true,
+     "limit": null,
+     "flower_boxes": 5363,
+     "flower_boxes_loaded": 5363,
+     "flower_boxes_left": 0,
+     "pallets_loaded": 8,
+     "contours_used": 22,
+     "contours_with_pallets": 4,
+     "max_pallets_in_a_contour": 2,
+     "min_pallet_margin_cm": 31.5,
+     "flower_boxes_over_pallets": 0,
+     "flower_boxes_in_pallet_contours": 272,
+     "last_contour_boxes": 420,
+     "volume_share": 0.898,
+     "gross_kg": 36779.8,
+     "payload_kg": 38801.8,
+     "payload_left_kg": 2022.0,
+     "cg_outside": 1,
+     "other_violations": [],
+     "improvement": {
+      "evaluations": 221,
+      "moves": 3
+     }
+    }
+   },
+   "next": {
+    "v0": {
+     "flower_boxes_left": 131,
+     "limit": "space",
+     "payload_left_kg": 1964.2
+    },
+    "v2": {
+     "flower_boxes_left": 118,
+     "limit": "space",
+     "payload_left_kg": 1896.3
+    }
+   },
+   "v2_runs": [
+    0,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  "C3": {
+   "max_pallets": {
+    "v0": 12,
+    "v2": 13,
+    "v0x": 6
+   },
+   "exclusive_at_max": {
+    "contours_with_pallets": 3,
+    "max_pallets_in_a_contour": 2,
+    "contours_used": 22
+   },
+   "exclusive_next": {
+    "flower_boxes_left": 416,
+    "limit": "space"
+   },
+   "kg": {
+    "v0": 5424.0,
+    "v2": 5876.0
+   },
+   "share_pct": {
+    "v0": 8.4,
+    "v2": 9.1
+   },
+   "boxes": {
+    "v0": 2880,
+    "v2": 3120
+   },
+   "flowers_alone": {
+    "v0": {
+     "contours_used": 19,
+     "volume_share": 0.786,
+     "gross_kg": 31685.9,
+     "payload_left_kg": 7717.0,
+     "cg_outside": 1
+    },
+    "v2": {
+     "contours_used": 19,
+     "volume_share": 0.786,
+     "gross_kg": 31685.9,
+     "payload_left_kg": 7717.0,
+     "cg_outside": 1
+    }
+   },
+   "at_max": {
+    "v0": {
+     "flight": "C3",
+     "pallets": 12,
+     "algorithm": "v0",
+     "seconds": 0.06,
+     "feasible": true,
+     "limit": null,
+     "flower_boxes": 4285,
+     "flower_boxes_loaded": 4285,
+     "flower_boxes_left": 0,
+     "pallets_loaded": 12,
+     "contours_used": 22,
+     "contours_with_pallets": 6,
+     "max_pallets_in_a_contour": 2,
+     "min_pallet_margin_cm": 31.5,
+     "flower_boxes_over_pallets": 0,
+     "flower_boxes_in_pallet_contours": 474,
+     "last_contour_boxes": 392,
+     "volume_share": 0.8614,
+     "gross_kg": 37109.9,
+     "payload_kg": 39402.9,
+     "payload_left_kg": 2293.0,
+     "cg_outside": 1,
+     "other_violations": []
+    },
+    "v2": {
+     "flight": "C3",
+     "pallets": 13,
+     "algorithm": "v2",
+     "seconds": 17.41,
+     "feasible": true,
+     "limit": null,
+     "flower_boxes": 4285,
+     "flower_boxes_loaded": 4285,
+     "flower_boxes_left": 0,
+     "pallets_loaded": 13,
+     "contours_used": 22,
+     "contours_with_pallets": 7,
+     "max_pallets_in_a_contour": 2,
+     "min_pallet_margin_cm": 31.5,
+     "flower_boxes_over_pallets": 0,
+     "flower_boxes_in_pallet_contours": 604,
+     "last_contour_boxes": 485,
+     "volume_share": 0.8677,
+     "gross_kg": 37561.9,
+     "payload_kg": 39402.9,
+     "payload_left_kg": 1841.0,
+     "cg_outside": 0,
+     "other_violations": [],
+     "improvement": {
+      "evaluations": 319,
+      "moves": 22
+     }
+    }
+   },
+   "next": {
+    "v0": {
+     "flower_boxes_left": 65,
+     "limit": "space",
+     "payload_left_kg": 2062.3
+    },
+    "v2": {
+     "flower_boxes_left": 60,
+     "limit": "space",
+     "payload_left_kg": 1593.3
+    }
+   },
+   "v2_runs": [
+    0,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  "C4": {
+   "max_pallets": {
+    "v0": 16,
+    "v2": 16,
+    "v0x": 6
+   },
+   "exclusive_at_max": {
+    "contours_with_pallets": 3,
+    "max_pallets_in_a_contour": 2,
+    "contours_used": 22
+   },
+   "exclusive_next": {
+    "flower_boxes_left": 4,
+    "limit": "space"
+   },
+   "kg": {
+    "v0": 7232.0,
+    "v2": 7232.0
+   },
+   "share_pct": {
+    "v0": 11.2,
+    "v2": 11.2
+   },
+   "boxes": {
+    "v0": 3840,
+    "v2": 3840
+   },
+   "flowers_alone": {
+    "v0": {
+     "contours_used": 19,
+     "volume_share": 0.7533,
+     "gross_kg": 30668.9,
+     "payload_left_kg": 9147.0,
+     "cg_outside": 0
+    },
+    "v2": {
+     "contours_used": 18,
+     "volume_share": 0.7533,
+     "gross_kg": 30668.9,
+     "payload_left_kg": 9147.0,
+     "cg_outside": 0
+    }
+   },
+   "at_max": {
+    "v0": {
+     "flight": "C4",
+     "pallets": 16,
+     "algorithm": "v0",
+     "seconds": 0.06,
+     "feasible": true,
+     "limit": null,
+     "flower_boxes": 4692,
+     "flower_boxes_loaded": 4692,
+     "flower_boxes_left": 0,
+     "pallets_loaded": 16,
+     "contours_used": 22,
+     "contours_with_pallets": 8,
+     "max_pallets_in_a_contour": 2,
+     "min_pallet_margin_cm": 31.5,
+     "flower_boxes_over_pallets": 0,
+     "flower_boxes_in_pallet_contours": 608,
+     "last_contour_boxes": 456,
+     "volume_share": 0.8538,
+     "gross_kg": 37900.9,
+     "payload_kg": 39815.9,
+     "payload_left_kg": 1915.0,
+     "cg_outside": 1,
+     "other_violations": []
+    },
+    "v2": {
+     "flight": "C4",
+     "pallets": 16,
+     "algorithm": "v2",
+     "seconds": 12.27,
+     "feasible": true,
+     "limit": null,
+     "flower_boxes": 4692,
+     "flower_boxes_loaded": 4692,
+     "flower_boxes_left": 0,
+     "pallets_loaded": 16,
+     "contours_used": 22,
+     "contours_with_pallets": 8,
+     "max_pallets_in_a_contour": 2,
+     "min_pallet_margin_cm": 31.5,
+     "flower_boxes_over_pallets": 0,
+     "flower_boxes_in_pallet_contours": 632,
+     "last_contour_boxes": 403,
+     "volume_share": 0.8538,
+     "gross_kg": 37900.9,
+     "payload_kg": 39815.9,
+     "payload_left_kg": 1915.0,
+     "cg_outside": 1,
+     "other_violations": [],
+     "improvement": {
+      "evaluations": 188,
+      "moves": 13
+     }
+    }
+   },
+   "next": {
+    "v0": {
+     "flower_boxes_left": 133,
+     "limit": "space",
+     "payload_left_kg": 1930.1
+    },
+    "v2": {
+     "flower_boxes_left": 72,
+     "limit": "space",
+     "payload_left_kg": 1691.3
+    }
+   },
+   "v2_runs": [
+    0,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ },
+ "runs": {
+  "v0": 180,
+  "v2": 21,
+  "v0x": 180
+ },
+ "checks": [
+  "Version 0 without pallets is run R1 of the calibration in the four flights (boxes, contours in use, gross weight, volume used and payload equal calibration/resultados_v0_completa.json).",
+  "Version 0: 45 runs per flight (0 to 44 pallets); the feasible numbers are 0 to the maximum, without gaps. Version 2: feasible from the maximum of version 0 to its own maximum, and the three numbers after its maximum are not feasible.",
+  "Reference with exclusive contours (version 0, 45 runs per flight): the feasible numbers are 0 to the maximum, without gaps, and no contour with pallets holds flowers.",
+  "In the 381 runs: no flower box stands on a pallet or above it; with mixed contours, at most two pallets per contour, at least 25 cm from the edges of the base; the gross weight stays within the payload of the 22 positions; the only thing the validator flags is the center of gravity tolerance. A number of pallets counts as feasible only when every pallet and every flower box of the flight is loaded."
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "workbook": "Vuelos calibración-todos.xlsx",
+ "flights": 35,
+ "groups": {
+  "Calibración": 4,
+  "Elegible (no seleccionado)": 16,
+  "Excluido: 5Y (> capacidad 767)": 11,
+  "Excluido: destino LAX": 2,
+  "Excluido: vuelo partido/combinado": 2
+ },
+ "list_against_pipeline": {
+  "flights_compared": 35,
+  "differences": []
+ },
+ "wet_pack_share_against_real_catalog": {
+  "flights_compared": 35,
+  "differences": []
+ },
+ "eligible_in_workbook": 20,
+ "eligible_are_f01_to_f20": true,
+ "calibration_labels_match": true,
+ "excluded_match": true,
+ "box_sheet": {
+  "blocks": 35,
+  "box_lines": 1122,
+  "cells_turned_into_dates": {
+   "width": 412,
+   "fe": 162,
+   "length": 33,
+   "height": 444,
+   "volume": 134
+  },
+  "cells_turned_into_dates_total": 1185,
+  "numbers_stored_as_text": {
+   "width": 280,
+   "height": 194,
+   "volume": 934,
+   "fe": 493,
+   "length": 643
+  },
+  "numbers_stored_as_text_total": 2544,
+  "lines_with_dimensions_where_l_w_h_give_the_volume": 1068,
+  "lines_where_they_do_not": 0,
+  "block_totals_not_matching": [],
+  "lines_without_dimensions": {
+   "Wet pack": 32,
+   "Otra / sin código": 22
+  },
+  "boxes_without_dimensions": {
+   "Wet pack": 1524,
+   "Otra / sin código": 478
+  },
+  "catalog_volume_over_billed_volumetric_weight": {
+   "all_flights": {
+    "flights": 35,
+    "min": 0.9506080094094435,
+    "median": 1.439925663146908,
+    "max": 2.0270101394169826
+   },
+   "the_20_eligible": {
+    "flights": 20,
+    "min": 0.9506080094094435,
+    "median": 1.3762422240208636,
+    "max": 2.0270101394169826,
+    "above_1_10": 17
+   },
+   "by_flight": {
+    "F01": 1.44,
+    "F02": 1.589,
+    "F03": 1.119,
+    "F04": 1.307,
+    "F05": 1.823,
+    "F06": 1.435,
+    "F07": 1.201,
+    "F08": 1.546,
+    "F09": 1.473,
+    "F10": 1.817,
+    "F11": 1.203,
+    "F12": 2.027,
+    "F13": 1.277,
+    "F14": 1.035,
+    "F15": 1.931,
+    "F16": 1.093,
+    "F17": 1.208,
+    "F18": 1.532,
+    "F19": 1.317,
+    "F20": 0.951
+   }
+  }
+ },
+ "numbers_divided_by_1000": {
+  "list_sheet": 105,
+  "block_headers": 70,
+  "block_totals": 35,
+  "total": 210
+ },
+ "examples": {
+  "Lista de Vuelos!F2": 6.012,
+  "Lista de Vuelos!G2": 60.042,
+  "Todos los vuelos!F8": "2026-05-30 00:00:00",
+  "Todos los vuelos!G14": "2026-03-20 00:00:00",
+  "Todos los vuelos!F6": "'38.1'"
+ },
+ "rows": [
+  {
+   "date": "2026-01-30",
+   "group": "Calibración C1",
+   "id": "F01",
+   "calibration_id": "C1",
+   "status": "C1",
+   "boxes": 6012,
+   "chw_kg": 60042.0,
+   "wet_share": "67.6%"
+  },
+  {
+   "date": "2026-04-26",
+   "group": "Calibración C2",
+   "id": "F02",
+   "calibration_id": "C2",
+   "status": "C2",
+   "boxes": 7575,
+   "chw_kg": 59550.0,
+   "wet_share": "58.1%"
+  },
+  {
+   "date": "2026-04-30",
+   "group": "Calibración C3",
+   "id": "F09",
+   "calibration_id": "C3",
+   "status": "C3",
+   "boxes": 6053,
+   "chw_kg": 55226.0,
+   "wet_share": "48.5%"
+  },
+  {
+   "date": "2026-04-21",
+   "group": "Calibración C4",
+   "id": "F11",
+   "calibration_id": "C4",
+   "status": "C4",
+   "boxes": 6629,
+   "chw_kg": 52933.0,
+   "wet_share": "18.2%"
+  },
+  {
+   "date": "2026-01-26",
+   "group": "Elegible (no seleccionado)",
+   "id": "F13",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 5380,
+   "chw_kg": 52427.0,
+   "wet_share": "22.4%"
+  },
+  {
+   "date": "2026-01-28",
+   "group": "Elegible (no seleccionado)",
+   "id": "F10",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 5313,
+   "chw_kg": 54696.0,
+   "wet_share": "72.5%"
+  },
+  {
+   "date": "2026-02-02",
+   "group": "Elegible (no seleccionado)",
+   "id": "F18",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 4676,
+   "chw_kg": 40507.0,
+   "wet_share": "42.5%"
+  },
+  {
+   "date": "2026-03-28",
+   "group": "Elegible (no seleccionado)",
+   "id": "F19",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 4424,
+   "chw_kg": 35687.0,
+   "wet_share": "54.5%"
+  },
+  {
+   "date": "2026-03-31",
+   "group": "Elegible (no seleccionado)",
+   "id": "F07",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 6826,
+   "chw_kg": 55878.0,
+   "wet_share": "39.9%"
+  },
+  {
+   "date": "2026-04-11",
+   "group": "Elegible (no seleccionado)",
+   "id": "F03",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 6076,
+   "chw_kg": 59424.0,
+   "wet_share": "36.0%"
+  },
+  {
+   "date": "2026-04-14",
+   "group": "Elegible (no seleccionado)",
+   "id": "F17",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 5213,
+   "chw_kg": 44250.0,
+   "wet_share": "46.6%"
+  },
+  {
+   "date": "2026-04-17",
+   "group": "Elegible (no seleccionado)",
+   "id": "F04",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 6412,
+   "chw_kg": 57073.0,
+   "wet_share": "50.6%"
+  },
+  {
+   "date": "2026-04-19",
+   "group": "Elegible (no seleccionado)",
+   "id": "F16",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 4370,
+   "chw_kg": 45366.0,
+   "wet_share": "24.4%"
+  },
+  {
+   "date": "2026-04-24",
+   "group": "Elegible (no seleccionado)",
+   "id": "F05",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 6655,
+   "chw_kg": 56691.0,
+   "wet_share": "52.2%"
+  },
+  {
+   "date": "2026-04-24",
+   "group": "Elegible (no seleccionado)",
+   "id": "F14",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 4386,
+   "chw_kg": 49104.0,
+   "wet_share": "6.0%"
+  },
+  {
+   "date": "2026-04-26",
+   "group": "Elegible (no seleccionado)",
+   "id": "F15",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 5482,
+   "chw_kg": 46359.0,
+   "wet_share": "61.8%"
+  },
+  {
+   "date": "2026-04-27",
+   "group": "Elegible (no seleccionado)",
+   "id": "F12",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 6471,
+   "chw_kg": 52600.0,
+   "wet_share": "59.7%"
+  },
+  {
+   "date": "2026-04-29",
+   "group": "Elegible (no seleccionado)",
+   "id": "F08",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 5849,
+   "chw_kg": 55573.0,
+   "wet_share": "57.8%"
+  },
+  {
+   "date": "2026-04-30",
+   "group": "Elegible (no seleccionado)",
+   "id": "F20",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 2028,
+   "chw_kg": 18332.0,
+   "wet_share": "92.7%"
+  },
+  {
+   "date": "2026-04-30",
+   "group": "Elegible (no seleccionado)",
+   "id": "F06",
+   "calibration_id": null,
+   "status": "candidate",
+   "boxes": 5434,
+   "chw_kg": 56371.0,
+   "wet_share": "63.7%"
+  },
+  {
+   "date": "2026-01-27",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 10201,
+   "chw_kg": 100905.0,
+   "wet_share": "45.8%"
+  },
+  {
+   "date": "2026-01-29",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 12178,
+   "chw_kg": 107193.0,
+   "wet_share": "44.2%"
+  },
+  {
+   "date": "2026-02-01",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 10398,
+   "chw_kg": 97857.0,
+   "wet_share": "26.4%"
+  },
+  {
+   "date": "2026-02-03",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 10489,
+   "chw_kg": 97382.0,
+   "wet_share": "41.5%"
+  },
+  {
+   "date": "2026-02-07",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 11232,
+   "chw_kg": 93726.0,
+   "wet_share": "73.9%"
+  },
+  {
+   "date": "2026-04-15",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 9763,
+   "chw_kg": 87934.0,
+   "wet_share": "30.2%"
+  },
+  {
+   "date": "2026-04-19",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 9208,
+   "chw_kg": 93253.0,
+   "wet_share": "40.3%"
+  },
+  {
+   "date": "2026-04-21",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 10210,
+   "chw_kg": 97862.0,
+   "wet_share": "57.5%"
+  },
+  {
+   "date": "2026-04-23",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 9701,
+   "chw_kg": 79622.0,
+   "wet_share": "26.9%"
+  },
+  {
+   "date": "2026-04-25",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 10117,
+   "chw_kg": 98101.0,
+   "wet_share": "32.8%"
+  },
+  {
+   "date": "2026-04-27",
+   "group": "Excluido: 5Y (> capacidad 767)",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: chargeable weight above the 767 target",
+   "boxes": 9084,
+   "chw_kg": 87004.0,
+   "wet_share": "37.1%"
+  },
+  {
+   "date": "2026-02-05",
+   "group": "Excluido: destino LAX",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: not bound for Miami",
+   "boxes": 6273,
+   "chw_kg": 49226.0,
+   "wet_share": "75.5%"
+  },
+  {
+   "date": "2026-04-23",
+   "group": "Excluido: destino LAX",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: not bound for Miami",
+   "boxes": 6128,
+   "chw_kg": 50035.0,
+   "wet_share": "89.1%"
+  },
+  {
+   "date": "2026-01-27",
+   "group": "Excluido: vuelo partido/combinado",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: combined code or split load",
+   "boxes": 2451,
+   "chw_kg": 25048.0,
+   "wet_share": "23.7%"
+  },
+  {
+   "date": "2026-01-28",
+   "group": "Excluido: vuelo partido/combinado",
+   "id": null,
+   "calibration_id": null,
+   "status": "excluded: combined code or split load",
+   "boxes": 4749,
+   "chw_kg": 47319.0,
+   "wet_share": "21.8%"
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "fe_difference_v2_minus_v0": {
+  "NUC_workbook": {
+   "E00_FLOR": 0.0,
+   "E05_NUC": 0.1,
+   "E10_NUC": 0.1,
+   "E20_NUC": 0.1,
+   "E30_NUC": 0.1
+  },
+  "NUC_53000": {
+   "E00_FLOR": 0.0,
+   "E05_NUC": 0.0,
+   "E10_NUC": 0.0,
+   "E20_NUC": 0.0,
+   "E30_NUC": 0.1
+  },
+  "NUC_space": {
+   "E00_FLOR": 18.8,
+   "E05_NUC": 17.4,
+   "E10_NUC": 16.4,
+   "E20_NUC": 14.3,
+   "E30_NUC": 12.7
+  },
+  "SEG_workbook": {
+   "E00_FLOR": 0.0,
+   "E05_SEG": 14.4,
+   "E10_SEG": 12.2,
+   "E20_SEG": 0.0,
+   "E30_SEG": 0
+  },
+  "SEG_53000": {
+   "E00_FLOR": 0.0,
+   "E05_SEG": 14.4,
+   "E10_SEG": 12.2,
+   "E20_SEG": 0.0,
+   "E30_SEG": 0
+  },
+  "SEG_space": {
+   "E00_FLOR": 18.8,
+   "E05_SEG": 14.4,
+   "E10_SEG": 12.2,
+   "E20_SEG": 0.0,
+   "E30_SEG": 0
+  }
+ },
+ "box_difference_v2_minus_v0_NUC_workbook": {
+  "E00_FLOR": 5,
+  "E05_NUC": 11,
+  "E10_NUC": 7,
+  "E20_NUC": 23,
+  "E30_NUC": 12
+ },
+ "payload_left_kg_NUC_workbook": {
+  "v0": {
+   "E00_FLOR": 1.5,
+   "E05_NUC": 1.6,
+   "E10_NUC": 1.3,
+   "E20_NUC": 0.7,
+   "E30_NUC": 1.4
+  },
+  "v2": {
+   "E00_FLOR": 1.5,
+   "E05_NUC": 0.3,
+   "E10_NUC": 0.1,
+   "E20_NUC": 0.1,
+   "E30_NUC": 0.2
+  }
+ },
+ "payload_left_kg_NUC_53000": {
+  "v0": {
+   "E00_FLOR": 1.3,
+   "E05_NUC": 1.3,
+   "E10_NUC": 1.1,
+   "E20_NUC": 0.5,
+   "E30_NUC": 1.2
+  },
+  "v2": {
+   "E00_FLOR": 1.3,
+   "E05_NUC": 1.3,
+   "E10_NUC": 0.5,
+   "E20_NUC": 0.5,
+   "E30_NUC": 0.0
+  }
+ },
+ "lightest_flower_box_kg": 1.794,
+ "flagged_contours": {
+  "E00_FLOR|workbook|v0": [
+   "PAG22"
+  ],
+  "E00_FLOR|53000|v0": [
+   "PAG22"
+  ],
+  "E05_NUC|workbook|v0": [
+   "PAG22"
+  ],
+  "E05_NUC|53000|v0": [
+   "PAG22"
+  ],
+  "E05_SEG|workbook|v0": [
+   "PAG01"
+  ],
+  "E05_SEG|workbook|v2": [
+   "PAG01"
+  ],
+  "E05_SEG|53000|v0": [
+   "PAG01"
+  ],
+  "E05_SEG|53000|v2": [
+   "PAG01"
+  ],
+  "E05_SEG|space|v0": [
+   "PAG01"
+  ],
+  "E05_SEG|space|v2": [
+   "PAG01"
+  ],
+  "E10_NUC|workbook|v0": [
+   "PAG22"
+  ],
+  "E10_NUC|53000|v0": [
+   "PAG22"
+  ],
+  "E10_SEG|workbook|v0": [
+   "PAG01"
+  ],
+  "E10_SEG|workbook|v2": [
+   "PAG01"
+  ],
+  "E10_SEG|53000|v0": [
+   "PAG01"
+  ],
+  "E10_SEG|53000|v2": [
+   "PAG01"
+  ],
+  "E10_SEG|space|v0": [
+   "PAG01"
+  ],
+  "E10_SEG|space|v2": [
+   "PAG01"
+  ],
+  "E20_NUC|workbook|v0": [
+   "PAG22"
+  ],
+  "E20_NUC|53000|v0": [
+   "PAG22"
+  ],
+  "E20_SEG|workbook|v0": [
+   "PAG01",
+   "PAG22"
+  ],
+  "E20_SEG|workbook|v2": [
+   "PAG01",
+   "PAG22"
+  ],
+  "E20_SEG|53000|v0": [
+   "PAG01",
+   "PAG22"
+  ],
+  "E20_SEG|53000|v2": [
+   "PAG01",
+   "PAG22"
+  ],
+  "E20_SEG|space|v0": [
+   "PAG01",
+   "PAG22"
+  ],
+  "E20_SEG|space|v2": [
+   "PAG01",
+   "PAG22"
+  ],
+  "E30_NUC|53000|v0": [
+   "PAG21"
+  ]
+ },
+ "flower_boxes_in_blueberry_contours_NUC_workbook": {
+  "v0": {
+   "E05_NUC": 284,
+   "E10_NUC": 610,
+   "E20_NUC": 1107,
+   "E30_NUC": 1746
+  },
+  "v2": {
+   "E05_NUC": 296,
+   "E10_NUC": 628,
+   "E20_NUC": 1152,
+   "E30_NUC": 1758
+  }
+ },
+ "left_by_type_NUC_workbook_v0": {
+  "E00_FLOR": {
+   "Q": 1642,
+   "O": 42
+  },
+  "E05_NUC": {
+   "Q": 1597,
+   "T": 3,
+   "O": 39
+  },
+  "E10_NUC": {
+   "Q": 1466,
+   "T": 116,
+   "O": 15
+  },
+  "E20_NUC": {
+   "H": 107,
+   "Q": 1223,
+   "T": 157,
+   "O": 15
+  },
+  "E30_NUC": {
+   "H": 271,
+   "Q": 953,
+   "T": 123,
+   "O": 35
+  }
+ },
+ "seconds_v2": {
+  "min": 5.44,
+  "max": 20.34
+ },
+ "seconds_v0_max": 0.11,
+ "min_pallet_margin_cm_NUC": 31.5,
+ "max_pallets_in_a_contour": {
+  "NUC": 2,
+  "SEG": 3
+ },
+ "volume_used_NUC_workbook": {
+  "v0": {
+   "E00_FLOR": 0.9043,
+   "E05_NUC": 0.8699,
+   "E10_NUC": 0.8358,
+   "E20_NUC": 0.7671,
+   "E30_NUC": 0.6983
+  },
+  "v2": {
+   "E00_FLOR": 0.9043,
+   "E05_NUC": 0.8699,
+   "E10_NUC": 0.8358,
+   "E20_NUC": 0.7671,
+   "E30_NUC": 0.6984
+  }
+ },
+ "last_contour_NUC_workbook": {
+  "v0": {
+   "E00_FLOR": {
+    "id": "PAG22",
+    "boxes": 161,
+    "cargo_m3": 4.72,
+    "median_m3": 12.6,
+    "contours_used": 22
+   },
+   "E05_NUC": {
+    "id": "PAG22",
+    "boxes": 169,
+    "cargo_m3": 5.64,
+    "median_m3": 12.6,
+    "contours_used": 22
+   },
+   "E10_NUC": {
+    "id": "PAG22",
+    "boxes": 140,
+    "cargo_m3": 5.22,
+    "median_m3": 12.6,
+    "contours_used": 22
+   },
+   "E20_NUC": {
+    "id": "PAG22",
+    "boxes": 25,
+    "cargo_m3": 1.27,
+    "median_m3": 10.15,
+    "contours_used": 22
+   },
+   "E30_NUC": {
+    "id": "PAG22",
+    "boxes": 1,
+    "cargo_m3": 1.77,
+    "median_m3": 10.15,
+    "contours_used": 22
+   }
+  },
+  "v2": {
+   "E00_FLOR": {
+    "id": "PAG22",
+    "boxes": 137,
+    "cargo_m3": 3.85,
+    "median_m3": 12.68,
+    "contours_used": 22
+   },
+   "E05_NUC": {
+    "id": "PAG22",
+    "boxes": 137,
+    "cargo_m3": 4.53,
+    "median_m3": 12.68,
+    "contours_used": 22
+   },
+   "E10_NUC": {
+    "id": "PAG22",
+    "boxes": 120,
+    "cargo_m3": 4.52,
+    "median_m3": 12.6,
+    "contours_used": 22
+   },
+   "E20_NUC": {
+    "id": "PAG22",
+    "boxes": 3,
+    "cargo_m3": 0.1,
+    "median_m3": 10.23,
+    "contours_used": 22
+   },
+   "E30_NUC": {
+    "id": "PAG22",
+    "boxes": 1,
+    "cargo_m3": 1.77,
+    "median_m3": 10.23,
+    "contours_used": 22
+   }
+  }
+ },
+ "rest_of_aircraft_gross_kg": 15585.6,
+ "main_deck_payload_kg": {
+  "workbook": 36894.4,
+  "53000": 37414.4,
+  "53977": 38391.4,
+  "54884": 39298.4
+ },
+ "control": {
+  "53977": {
+   "E00_FLOR": {
+    "fe_v0": 2645.9,
+    "fe_v2": 2664.7,
+    "limit": "space",
+    "flagged": [
+     [],
+     []
+    ],
+    "gross_aircraft_kg": [
+     53558,
+     53829
+    ]
+   },
+   "E05_NUC": {
+    "fe_v0": 2409.5,
+    "fe_v2": 2426.9,
+    "limit": "space",
+    "flagged": [
+     [],
+     []
+    ],
+    "gross_aircraft_kg": [
+     53431,
+     53680
+    ]
+   },
+   "E10_NUC": {
+    "fe_v0": 2186.7,
+    "fe_v2": 2203.1,
+    "limit": "space",
+    "flagged": [
+     [],
+     []
+    ],
+    "gross_aircraft_kg": [
+     53452,
+     53687
+    ]
+   },
+   "E20_NUC": {
+    "fe_v0": 1772.9,
+    "fe_v2": 1773.0,
+    "limit": "weight",
+    "flagged": [
+     [
+      "PAG22"
+     ],
+     [
+      "PAG22"
+     ]
+    ],
+    "gross_aircraft_kg": [
+     53975,
+     53977
+    ]
+   },
+   "E30_NUC": {
+    "fe_v0": 1322.6,
+    "fe_v2": 1322.6,
+    "limit": "weight",
+    "flagged": [
+     [
+      "PAG22"
+     ],
+     [
+      "PAG22"
+     ]
+    ],
+    "gross_aircraft_kg": [
+     53977,
+     53977
+    ]
+   }
+  },
+  "54884": {
+   "E00_FLOR": {
+    "fe_v0": 2645.9,
+    "fe_v2": 2664.7,
+    "limit": "space",
+    "flagged": [
+     [],
+     []
+    ],
+    "gross_aircraft_kg": [
+     53558,
+     53829
+    ]
+   },
+   "E05_NUC": {
+    "fe_v0": 2409.5,
+    "fe_v2": 2426.9,
+    "limit": "space",
+    "flagged": [
+     [],
+     []
+    ],
+    "gross_aircraft_kg": [
+     53431,
+     53680
+    ]
+   },
+   "E10_NUC": {
+    "fe_v0": 2186.7,
+    "fe_v2": 2203.1,
+    "limit": "space",
+    "flagged": [
+     [],
+     []
+    ],
+    "gross_aircraft_kg": [
+     53452,
+     53687
+    ]
+   },
+   "E20_NUC": {
+    "fe_v0": 1777.3,
+    "fe_v2": 1791.6,
+    "limit": "space",
+    "flagged": [
+     [],
+     []
+    ],
+    "gross_aircraft_kg": [
+     54039,
+     54244
+    ]
+   },
+   "E30_NUC": {
+    "fe_v0": 1363.9,
+    "fe_v2": 1376.6,
+    "limit": "space",
+    "flagged": [
+     [],
+     []
+    ],
+    "gross_aircraft_kg": [
+     54569,
+     54751
+    ]
+   }
+  }
+ },
+ "checks": [
+  "Version 0 with the workbook's payload reproduces the table of section 5.4 of Delivery 3 (8 scenarios: pallets, contours with blueberries, flower FE, limiting factor) and the five shares of the main deck target quoted under its Figure 5.1.",
+  "Version 0 equals the output files of Delivery 3 in uld_planner/outputs/ (243 fields in 9 scenarios, 0 differences).",
+  "In the 54 runs: every blueberry pallet is loaded; no flower box stands on a pallet or above it; the gross weight of the aircraft stays within the payload (runs with a payload); the only thing the validator flags is the center of gravity tolerance. In the 27 runs of version 2: without the improvement it builds the plan of version 0 box by box; the pallets stay where version 0 put them; it loads no fewer flower FE than version 0.",
+  "In the 24 runs with mixed contours: at most two pallets per contour, at least 25 cm from the edges of the base (31.5 cm), the block of pallets centered on the base.",
+  "Control run with 53,977 kg and 54,884 kg (mixed contours and flowers only, 20 runs): where the plan built without a payload limit weighs less than the payload, the plan is that one and space stops the load (54,884 kg: the five scenarios; 53,977 kg: flowers only, 5% and 10%); otherwise weight stops it (53,977 kg: 20% and 30%)."
+ ]
+}

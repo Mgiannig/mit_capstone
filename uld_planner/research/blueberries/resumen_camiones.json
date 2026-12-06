@@ -1,0 +1,319 @@
+{
+ "orders_v0": 30,
+ "orders_v2": 10,
+ "flights": {
+  "C1": {
+   "full": {
+    "v0": 5,
+    "v2": 5
+   },
+   "trucks": {
+    "v0": 4,
+    "v2m": 4
+   },
+   "levels": {
+    "v0": {
+     "0": {
+      "fits": 30,
+      "orders": 30,
+      "worst_left": 0,
+      "limits": []
+     },
+     "4": {
+      "fits": 30,
+      "orders": 30,
+      "worst_left": 0,
+      "limits": []
+     },
+     "5": {
+      "fits": 0,
+      "orders": 30,
+      "worst_left": 101,
+      "limits": [
+       "space"
+      ]
+     },
+     "6": {
+      "fits": 0,
+      "orders": 30,
+      "worst_left": 143,
+      "limits": [
+       "space"
+      ]
+     }
+    },
+    "v2m": {
+     "4": {
+      "fits": 10,
+      "orders": 10,
+      "worst_left": 0,
+      "limits": []
+     },
+     "5": {
+      "fits": 9,
+      "orders": 10,
+      "worst_left": 1,
+      "limits": [
+       "space"
+      ]
+     },
+     "6": {
+      "fits": 0,
+      "orders": 10,
+      "worst_left": 35,
+      "limits": [
+       "space"
+      ]
+     }
+    }
+   },
+   "trucks_per_flight": 13
+  },
+  "C2": {
+   "full": {
+    "v0": 8,
+    "v2": 8
+   },
+   "trucks": {
+    "v0": 6,
+    "v2m": 7
+   },
+   "levels": {
+    "v0": {
+     "0": {
+      "fits": 30,
+      "orders": 30,
+      "worst_left": 0,
+      "limits": []
+     },
+     "6": {
+      "fits": 30,
+      "orders": 30,
+      "worst_left": 0,
+      "limits": []
+     },
+     "7": {
+      "fits": 16,
+      "orders": 30,
+      "worst_left": 47,
+      "limits": [
+       "space"
+      ]
+     },
+     "8": {
+      "fits": 0,
+      "orders": 30,
+      "worst_left": 103,
+      "limits": [
+       "space"
+      ]
+     },
+     "9": {
+      "fits": 0,
+      "orders": 30,
+      "worst_left": 268,
+      "limits": [
+       "space"
+      ]
+     }
+    },
+    "v2m": {
+     "7": {
+      "fits": 10,
+      "orders": 10,
+      "worst_left": 0,
+      "limits": []
+     },
+     "8": {
+      "fits": 8,
+      "orders": 10,
+      "worst_left": 9,
+      "limits": [
+       "space"
+      ]
+     },
+     "9": {
+      "fits": 0,
+      "orders": 10,
+      "worst_left": 146,
+      "limits": [
+       "space"
+      ]
+     }
+    }
+   },
+   "trucks_per_flight": 17
+  },
+  "C3": {
+   "full": {
+    "v0": 12,
+    "v2": 13
+   },
+   "trucks": {
+    "v0": 10,
+    "v2m": 12
+   },
+   "levels": {
+    "v0": {
+     "0": {
+      "fits": 30,
+      "orders": 30,
+      "worst_left": 0,
+      "limits": []
+     },
+     "10": {
+      "fits": 30,
+      "orders": 30,
+      "worst_left": 0,
+      "limits": []
+     },
+     "11": {
+      "fits": 27,
+      "orders": 30,
+      "worst_left": 35,
+      "limits": [
+       "space"
+      ]
+     },
+     "12": {
+      "fits": 12,
+      "orders": 30,
+      "worst_left": 77,
+      "limits": [
+       "space"
+      ]
+     },
+     "13": {
+      "fits": 0,
+      "orders": 30,
+      "worst_left": 206,
+      "limits": [
+       "space"
+      ]
+     }
+    },
+    "v2m": {
+     "12": {
+      "fits": 10,
+      "orders": 10,
+      "worst_left": 0,
+      "limits": []
+     },
+     "13": {
+      "fits": 6,
+      "orders": 10,
+      "worst_left": 15,
+      "limits": [
+       "space"
+      ]
+     },
+     "14": {
+      "fits": 0,
+      "orders": 10,
+      "worst_left": 47,
+      "limits": [
+       "space"
+      ]
+     }
+    }
+   },
+   "trucks_per_flight": 13
+  },
+  "C4": {
+   "full": {
+    "v0": 16,
+    "v2": 16
+   },
+   "trucks": {
+    "v0": 14,
+    "v2m": 14
+   },
+   "levels": {
+    "v0": {
+     "0": {
+      "fits": 30,
+      "orders": 30,
+      "worst_left": 0,
+      "limits": []
+     },
+     "14": {
+      "fits": 30,
+      "orders": 30,
+      "worst_left": 0,
+      "limits": []
+     },
+     "15": {
+      "fits": 7,
+      "orders": 30,
+      "worst_left": 154,
+      "limits": [
+       "space"
+      ]
+     },
+     "16": {
+      "fits": 0,
+      "orders": 30,
+      "worst_left": 195,
+      "limits": [
+       "space"
+      ]
+     },
+     "17": {
+      "fits": 0,
+      "orders": 30,
+      "worst_left": 395,
+      "limits": [
+       "space"
+      ]
+     }
+    },
+    "v2m": {
+     "14": {
+      "fits": 10,
+      "orders": 10,
+      "worst_left": 0,
+      "limits": []
+     },
+     "15": {
+      "fits": 9,
+      "orders": 10,
+      "worst_left": 3,
+      "limits": [
+       "space"
+      ]
+     },
+     "16": {
+      "fits": 8,
+      "orders": 10,
+      "worst_left": 23,
+      "limits": [
+       "space"
+      ]
+     },
+     "17": {
+      "fits": 0,
+      "orders": 10,
+      "worst_left": 147,
+      "limits": [
+       "space"
+      ]
+     }
+    }
+   },
+   "trucks_per_flight": 11
+  }
+ },
+ "runs": {
+  "v0": 570,
+  "v2m": 130
+ },
+ "seconds_per_order": {
+  "v0": 0.1,
+  "v2m": 41.1
+ },
+ "checks": [
+  "Without pallets, version 0 truck by truck is the run of research/batches in the 30 arrival orders of each flight (contours in use and boxes loaded equal resultados_final.json), and every flower box is loaded.",
+  "For each flight and builder the run goes down from the full information maximum plus one until a number of pallets fits in every arrival order tried (30 orders for version 0, 10 for version 2 with the manifest). One pallet more than the full information maximum fits in no arrival order.",
+  "In the 700 runs: no flower box stands on a pallet or above it; at most two pallets per contour; the gross weight stays within the payload of the 22 positions; the only thing the validator flags is the center of gravity tolerance."
+ ]
+}

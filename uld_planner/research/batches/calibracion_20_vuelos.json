@@ -1,0 +1,779 @@
+{
+ "target_per_position_kg": 2082.0,
+ "flights": {
+  "F01": {
+   "id": "F01",
+   "calibration_id": "C1",
+   "criterion1": true,
+   "share": 0.9279057907181604,
+   "contours_r1": 21,
+   "equivalent_positions": 20.412810000551683,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 3190.0,
+   "volume_r1": 0.8546,
+   "extra_offered": 764,
+   "extra_loaded": 195,
+   "contours_r2": 22,
+   "volume_r2": 0.9099,
+   "payload_left_r2_kg": 929.7,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 4.255226758853592,
+   "median_contour_fill": 0.913,
+   "median_contour_chw_kg": 2063.3,
+   "median_contour_share_of_target": 0.9910182516810759,
+   "actual_per_position_kg": 1931.7941100522091,
+   "actual_share_of_target": 0.9278550000250765,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F02": {
+   "id": "F02",
+   "calibration_id": "C2",
+   "criterion1": true,
+   "share": 0.9203022856877927,
+   "contours_r1": 20,
+   "equivalent_positions": 20.25024759285077,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 5638.0,
+   "volume_r1": 0.8478,
+   "extra_offered": 1016,
+   "extra_loaded": 341,
+   "contours_r2": 22,
+   "volume_r2": 0.9324,
+   "payload_left_r2_kg": 2328.1,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 6.504990977304914,
+   "median_contour_fill": 0.936,
+   "median_contour_chw_kg": 2115.4,
+   "median_contour_share_of_target": 1.0160422670509126,
+   "actual_per_position_kg": 1916.4097949234229,
+   "actual_share_of_target": 0.920465799675035,
+   "violations_r1": [],
+   "contours_with_violations_r1": 0,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F03": {
+   "id": "F03",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.9183550465946497,
+   "contours_r1": 21,
+   "equivalent_positions": 20.202362374373134,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 6104.0,
+   "volume_r1": 0.8457,
+   "extra_offered": 827,
+   "extra_loaded": 195,
+   "contours_r2": 22,
+   "volume_r2": 0.9096,
+   "payload_left_r2_kg": 3626.2,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 4.9068594380131,
+   "median_contour_fill": 0.913,
+   "median_contour_chw_kg": 2064.0,
+   "median_contour_share_of_target": 0.9913544668587896,
+   "actual_per_position_kg": 1911.8781119747664,
+   "actual_share_of_target": 0.9182891988351424,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F04": {
+   "id": "F04",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.8820220378011653,
+   "contours_r1": 20,
+   "equivalent_positions": 19.406783313449075,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 7408.0,
+   "volume_r1": 0.8124,
+   "extra_offered": 1103,
+   "extra_loaded": 304,
+   "contours_r2": 22,
+   "volume_r2": 0.9074,
+   "payload_left_r2_kg": 3679.9,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 7.294693219279247,
+   "median_contour_fill": 0.906,
+   "median_contour_chw_kg": 2047.95,
+   "median_contour_share_of_target": 0.9836455331412104,
+   "actual_per_position_kg": 1836.587402663681,
+   "actual_share_of_target": 0.8821265142476854,
+   "violations_r1": [],
+   "contours_with_violations_r1": 0,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F05": {
+   "id": "F05",
+   "calibration_id": null,
+   "criterion1": false,
+   "share": 0.8761185034076684,
+   "contours_r1": 20,
+   "equivalent_positions": 19.281430680794074,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 6361.0,
+   "volume_r1": 0.8072,
+   "extra_offered": 1184,
+   "extra_loaded": 309,
+   "contours_r2": 22,
+   "volume_r2": 0.904,
+   "payload_left_r2_kg": 2447.1,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 7.439784447720854,
+   "median_contour_fill": 0.9005000000000001,
+   "median_contour_chw_kg": 2034.55,
+   "median_contour_share_of_target": 0.977209414024976,
+   "actual_per_position_kg": 1824.7244853369666,
+   "actual_share_of_target": 0.8764286673088216,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F06": {
+   "id": "F06",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.871173134282226,
+   "contours_r1": 20,
+   "equivalent_positions": 19.167899417904582,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 9101.0,
+   "volume_r1": 0.8024,
+   "extra_offered": 998,
+   "extra_loaded": 334,
+   "contours_r2": 22,
+   "volume_r2": 0.9104,
+   "payload_left_r2_kg": 4970.2,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 8.295599258075114,
+   "median_contour_fill": 0.9035,
+   "median_contour_chw_kg": 2042.35,
+   "median_contour_share_of_target": 0.9809558117195004,
+   "actual_per_position_kg": 1813.9802994580607,
+   "actual_share_of_target": 0.8712681553592991,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F07": {
+   "id": "F07",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.8635541749733414,
+   "contours_r1": 20,
+   "equivalent_positions": 18.995837524674005,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 6283.0,
+   "volume_r1": 0.7952,
+   "extra_offered": 1310,
+   "extra_loaded": 504,
+   "contours_r2": 22,
+   "volume_r2": 0.9146,
+   "payload_left_r2_kg": 1377.1,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 9.17082583588903,
+   "median_contour_fill": 0.922,
+   "median_contour_chw_kg": 2084.9,
+   "median_contour_share_of_target": 1.0013928914505283,
+   "actual_per_position_kg": 1797.696987562331,
+   "actual_share_of_target": 0.8634471602124549,
+   "violations_r1": [],
+   "contours_with_violations_r1": 0,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F08": {
+   "id": "F08",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.8588406200256541,
+   "contours_r1": 20,
+   "equivalent_positions": 18.891390284318682,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 9798.0,
+   "volume_r1": 0.7909,
+   "extra_offered": 1153,
+   "extra_loaded": 397,
+   "contours_r2": 22,
+   "volume_r2": 0.9121,
+   "payload_left_r2_kg": 5168.3,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 9.319123785755023,
+   "median_contour_fill": 0.914,
+   "median_contour_chw_kg": 2065.9,
+   "median_contour_share_of_target": 0.992267050912584,
+   "actual_per_position_kg": 1787.8124805432499,
+   "actual_share_of_target": 0.858699558378122,
+   "violations_r1": [],
+   "contours_with_violations_r1": 0,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F09": {
+   "id": "F09",
+   "calibration_id": "C3",
+   "criterion1": true,
+   "share": 0.8534779853802525,
+   "contours_r1": 19,
+   "equivalent_positions": 18.776318696875133,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 7717.0,
+   "volume_r1": 0.786,
+   "extra_offered": 1227,
+   "extra_loaded": 472,
+   "contours_r2": 22,
+   "volume_r2": 0.9167,
+   "payload_left_r2_kg": 2451.9,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 10.039878951436432,
+   "median_contour_fill": 0.913,
+   "median_contour_chw_kg": 2062.7,
+   "median_contour_share_of_target": 0.9907300672430355,
+   "actual_per_position_kg": 1776.9225239497284,
+   "actual_share_of_target": 0.8534690316761424,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F10": {
+   "id": "F10",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.8452872177662386,
+   "contours_r1": 19,
+   "equivalent_positions": 18.593964411025524,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 8795.0,
+   "volume_r1": 0.7784,
+   "extra_offered": 1127,
+   "extra_loaded": 441,
+   "contours_r2": 22,
+   "volume_r2": 0.9024,
+   "payload_left_r2_kg": 3870.9,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 9.52781939549795,
+   "median_contour_fill": 0.894,
+   "median_contour_chw_kg": 2020.5,
+   "median_contour_share_of_target": 0.9704610951008645,
+   "actual_per_position_kg": 1759.6651774434156,
+   "actual_share_of_target": 0.8451802005011603,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F11": {
+   "id": "F11",
+   "calibration_id": "C4",
+   "criterion1": true,
+   "share": 0.8180413247407545,
+   "contours_r1": 19,
+   "equivalent_positions": 17.993915051024583,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 9147.0,
+   "volume_r1": 0.7533,
+   "extra_offered": 1618,
+   "extra_loaded": 680,
+   "contours_r2": 22,
+   "volume_r2": 0.9197,
+   "payload_left_r2_kg": 2376.3,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 12.78682192617,
+   "median_contour_fill": 0.923,
+   "median_contour_chw_kg": 2085.7,
+   "median_contour_share_of_target": 1.0017771373679154,
+   "actual_per_position_kg": 1702.878688010599,
+   "actual_share_of_target": 0.8179052295920264,
+   "violations_r1": [],
+   "contours_with_violations_r1": 0,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F12": {
+   "id": "F12",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.8128950499945911,
+   "contours_r1": 19,
+   "equivalent_positions": 17.883457283739,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 9057.0,
+   "volume_r1": 0.7487,
+   "extra_offered": 1617,
+   "extra_loaded": 674,
+   "contours_r2": 22,
+   "volume_r2": 0.9034,
+   "payload_left_r2_kg": 2707.1,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 11.889504899400993,
+   "median_contour_fill": 0.912,
+   "median_contour_chw_kg": 2062.2,
+   "median_contour_share_of_target": 0.9904899135446685,
+   "actual_per_position_kg": 1692.4253665792996,
+   "actual_share_of_target": 0.8128844219881363,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F13": {
+   "id": "F13",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.8102214598111487,
+   "contours_r1": 19,
+   "equivalent_positions": 17.82880811521574,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 7794.0,
+   "volume_r1": 0.7464,
+   "extra_offered": 1364,
+   "extra_loaded": 523,
+   "contours_r2": 22,
+   "volume_r2": 0.9105,
+   "payload_left_r2_kg": 839.0,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 12.612733559152545,
+   "median_contour_fill": 0.911,
+   "median_contour_chw_kg": 2059.0,
+   "median_contour_share_of_target": 0.9889529298751201,
+   "actual_per_position_kg": 1687.2535679945076,
+   "actual_share_of_target": 0.8104003688734427,
+   "violations_r1": [],
+   "contours_with_violations_r1": 0,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F14": {
+   "id": "F14",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.7588668922991331,
+   "contours_r1": 17,
+   "equivalent_positions": 16.664936675180464,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 12225.0,
+   "volume_r1": 0.6977,
+   "extra_offered": 1416,
+   "extra_loaded": 699,
+   "contours_r2": 22,
+   "volume_r2": 0.9094,
+   "payload_left_r2_kg": 3574.8,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 16.277376237925225,
+   "median_contour_fill": 0.907,
+   "median_contour_chw_kg": 2050.0,
+   "median_contour_share_of_target": 0.9846301633045149,
+   "actual_per_position_kg": 1577.109007169351,
+   "actual_share_of_target": 0.7574971215991119,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F15": {
+   "id": "F15",
+   "calibration_id": null,
+   "criterion1": false,
+   "share": 0.7164448977699476,
+   "contours_r1": 16,
+   "equivalent_positions": 15.763838695590254,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 15092.0,
+   "volume_r1": 0.6599,
+   "extra_offered": 2103,
+   "extra_loaded": 1173,
+   "contours_r2": 22,
+   "volume_r2": 0.9236,
+   "payload_left_r2_kg": 4514.9,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 20.26471299207365,
+   "median_contour_fill": 0.9305000000000001,
+   "median_contour_chw_kg": 2102.75,
+   "median_contour_share_of_target": 1.0099663784822286,
+   "actual_per_position_kg": 1491.8323711008595,
+   "actual_share_of_target": 0.7165381225268297,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F16": {
+   "id": "F16",
+   "calibration_id": null,
+   "criterion1": false,
+   "share": 0.7010987992025592,
+   "contours_r1": 16,
+   "equivalent_positions": 15.410646672398489,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 16639.0,
+   "volume_r1": 0.6451,
+   "extra_offered": 1789,
+   "extra_loaded": 997,
+   "contours_r2": 22,
+   "volume_r2": 0.9081,
+   "payload_left_r2_kg": 6300.7,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 20.20698475909306,
+   "median_contour_fill": 0.908,
+   "median_contour_chw_kg": 2051.4,
+   "median_contour_share_of_target": 0.9853025936599424,
+   "actual_per_position_kg": 1458.4075623606207,
+   "actual_share_of_target": 0.7004839396544768,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F17": {
+   "id": "F17",
+   "calibration_id": null,
+   "criterion1": false,
+   "share": 0.683851824377579,
+   "contours_r1": 16,
+   "equivalent_positions": 15.048543927448408,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 13176.0,
+   "volume_r1": 0.63,
+   "extra_offered": 2280,
+   "extra_loaded": 1368,
+   "contours_r2": 22,
+   "volume_r2": 0.9138,
+   "payload_left_r2_kg": 639.4,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 21.812371989201186,
+   "median_contour_fill": 0.91,
+   "median_contour_chw_kg": 2056.75,
+   "median_contour_share_of_target": 0.9878722382324687,
+   "actual_per_position_kg": 1424.1394753157992,
+   "actual_share_of_target": 0.6840247239749276,
+   "violations_r1": [],
+   "contours_with_violations_r1": 0,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F18": {
+   "id": "F18",
+   "calibration_id": null,
+   "criterion1": false,
+   "share": 0.6260064598884201,
+   "contours_r1": 14,
+   "equivalent_positions": 13.778192860107454,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 18254.0,
+   "volume_r1": 0.5768,
+   "extra_offered": 2555,
+   "extra_loaded": 1654,
+   "contours_r2": 22,
+   "volume_r2": 0.9284,
+   "payload_left_r2_kg": 3486.6,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 27.02443702421111,
+   "median_contour_fill": 0.934,
+   "median_contour_chw_kg": 2110.3,
+   "median_contour_share_of_target": 1.0135926993275697,
+   "actual_per_position_kg": 1303.9180697610782,
+   "actual_share_of_target": 0.626281493641248,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F19": {
+   "id": "F19",
+   "calibration_id": null,
+   "criterion1": true,
+   "share": 0.5515168374364443,
+   "contours_r1": 13,
+   "equivalent_positions": 12.135740115237805,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 21943.0,
+   "volume_r1": 0.508,
+   "extra_offered": 3187,
+   "extra_loaded": 2066,
+   "contours_r2": 22,
+   "volume_r2": 0.9264,
+   "payload_left_r2_kg": 4137.7,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 32.155700434380954,
+   "median_contour_fill": 0.932,
+   "median_contour_chw_kg": 2106.5,
+   "median_contour_share_of_target": 1.0117675312199808,
+   "actual_per_position_kg": 1148.4823145420505,
+   "actual_share_of_target": 0.5516245506926275,
+   "violations_r1": [],
+   "contours_with_violations_r1": 0,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  },
+  "F20": {
+   "id": "F20",
+   "calibration_id": null,
+   "criterion1": false,
+   "share": 0.28330783377378027,
+   "contours_r1": 6,
+   "equivalent_positions": 5.970679518586699,
+   "all_loaded_r1": true,
+   "payload_left_r1_kg": 35613.0,
+   "volume_r1": 0.25,
+   "extra_offered": 4523,
+   "extra_loaded": 3753,
+   "contours_r2": 22,
+   "volume_r2": 0.9291,
+   "payload_left_r2_kg": 3190.2,
+   "stopped_by_r2": "space (no box left fits in the contours)",
+   "gain_points": 52.19890466611417,
+   "median_contour_fill": 0.932,
+   "median_contour_chw_kg": 2107.5,
+   "median_contour_share_of_target": 1.0122478386167146,
+   "actual_per_position_kg": 565.0433980771594,
+   "actual_share_of_target": 0.2713945235721227,
+   "violations_r1": [
+    "center of gravity outside the tolerance"
+   ],
+   "contours_with_violations_r1": 1,
+   "violations_r2": [],
+   "contours_with_violations_r2": 0
+  }
+ },
+ "groups": {
+  "all": {
+   "flights": 20,
+   "median_contour_share_of_target": {
+    "min": 0.9704610951008645,
+    "median": 0.9908741594620557,
+    "max": 1.0160422670509126
+   },
+   "median_contour_chw_kg": {
+    "min": 2020.5,
+    "median": 2063.0,
+    "max": 2115.4
+   },
+   "median_contour_fill": {
+    "min": 0.894,
+    "median": 0.913,
+    "max": 0.936
+   },
+   "actual_share_of_target": {
+    "min": 0.2713945235721227,
+    "median": 0.8315427150465933,
+    "max": 0.9278550000250765
+   },
+   "volume_r1": {
+    "min": 0.25,
+    "median": 0.7658499999999999,
+    "max": 0.8546
+   },
+   "volume_r2": {
+    "min": 0.9024,
+    "median": 0.9113,
+    "max": 0.9324
+   },
+   "gain_points": {
+    "min": 4.255226758853592,
+    "median": 10.964691925418713,
+    "max": 52.19890466611417
+   },
+   "contours_r2": {
+    "min": 22,
+    "median": 22.0,
+    "max": 22
+   },
+   "stopped_by_r2": [
+    "space (no box left fits in the contours)"
+   ],
+   "all_loaded_r1": 20,
+   "heuristic_above_actual": 20,
+   "other_violations": [
+    "center of gravity outside the tolerance"
+   ]
+  },
+  "criterion1": {
+   "flights": 14,
+   "median_contour_share_of_target": {
+    "min": 0.9704610951008645,
+    "median": 0.9908741594620557,
+    "max": 1.0160422670509126
+   },
+   "median_contour_chw_kg": {
+    "min": 2020.5,
+    "median": 2063.0,
+    "max": 2115.4
+   },
+   "median_contour_fill": {
+    "min": 0.894,
+    "median": 0.913,
+    "max": 0.936
+   },
+   "actual_share_of_target": {
+    "min": 0.5516245506926275,
+    "median": 0.8560842950271321,
+    "max": 0.9278550000250765
+   },
+   "volume_r1": {
+    "min": 0.508,
+    "median": 0.7884500000000001,
+    "max": 0.8546
+   },
+   "volume_r2": {
+    "min": 0.9024,
+    "median": 0.91045,
+    "max": 0.9324
+   },
+   "gain_points": {
+    "min": 4.255226758853592,
+    "median": 9.423471590626487,
+    "max": 32.155700434380954
+   },
+   "contours_r2": {
+    "min": 22,
+    "median": 22.0,
+    "max": 22
+   },
+   "stopped_by_r2": [
+    "space (no box left fits in the contours)"
+   ],
+   "all_loaded_r1": 14,
+   "heuristic_above_actual": 14,
+   "other_violations": [
+    "center of gravity outside the tolerance"
+   ]
+  },
+  "calibration": {
+   "flights": 4,
+   "median_contour_share_of_target": {
+    "min": 0.9907300672430355,
+    "median": 0.9963976945244957,
+    "max": 1.0160422670509126
+   },
+   "median_contour_chw_kg": {
+    "min": 2062.7,
+    "median": 2074.5,
+    "max": 2115.4
+   },
+   "median_contour_fill": {
+    "min": 0.913,
+    "median": 0.918,
+    "max": 0.936
+   },
+   "actual_share_of_target": {
+    "min": 0.8179052295920264,
+    "median": 0.8869674156755887,
+    "max": 0.9278550000250765
+   },
+   "volume_r1": {
+    "min": 0.7533,
+    "median": 0.8169,
+    "max": 0.8546
+   },
+   "volume_r2": {
+    "min": 0.9099,
+    "median": 0.9181999999999999,
+    "max": 0.9324
+   },
+   "gain_points": {
+    "min": 4.255226758853592,
+    "median": 8.272434964370673,
+    "max": 12.78682192617
+   },
+   "contours_r2": {
+    "min": 22,
+    "median": 22.0,
+    "max": 22
+   },
+   "stopped_by_r2": [
+    "space (no box left fits in the contours)"
+   ],
+   "all_loaded_r1": 4,
+   "heuristic_above_actual": 4,
+   "other_violations": [
+    "center of gravity outside the tolerance"
+   ]
+  },
+  "new": {
+   "flights": 16,
+   "median_contour_share_of_target": {
+    "min": 0.9704610951008645,
+    "median": 0.9897214217098943,
+    "max": 1.0135926993275697
+   },
+   "median_contour_chw_kg": {
+    "min": 2020.5,
+    "median": 2060.6,
+    "max": 2110.3
+   },
+   "median_contour_fill": {
+    "min": 0.894,
+    "median": 0.9115,
+    "max": 0.934
+   },
+   "actual_share_of_target": {
+    "min": 0.2713945235721227,
+    "median": 0.8116423954307894,
+    "max": 0.9182891988351424
+   },
+   "volume_r1": {
+    "min": 0.25,
+    "median": 0.7475499999999999,
+    "max": 0.8457
+   },
+   "volume_r2": {
+    "min": 0.9024,
+    "median": 0.91045,
+    "max": 0.9291
+   },
+   "gain_points": {
+    "min": 4.9068594380131,
+    "median": 12.25111922927677,
+    "max": 52.19890466611417
+   },
+   "contours_r2": {
+    "min": 22,
+    "median": 22.0,
+    "max": 22
+   },
+   "stopped_by_r2": [
+    "space (no box left fits in the contours)"
+   ],
+   "all_loaded_r1": 16,
+   "heuristic_above_actual": 16,
+   "other_violations": [
+    "center of gravity outside the tolerance"
+   ]
+  }
+ },
+ "checks": [
+  "Flights F01, F02, F09 and F11 give the stored calibration of C1 to C4 (calibration/resultados_v0_completa.json): 168 fields compared, no difference.",
+  "Run R2 of each of the 20 flights gives the extra boxes, the volume and the chargeable weight of the full-information run of version 0 of final20.py, and run R1 the same contours."
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "old_workbook": "Vuelos calibración-todos.xlsx",
+ "new_workbook": "Vuelos calibración-todos-corregido.xlsx",
+ "cells_written_and_what_the_old_cell_was": {
+  "was divided by 1,000": 210,
+  "was text": 4051,
+  "codes that were numbers": 172,
+  "was a sound number": 2825,
+  "box lines": 1122,
+  "was a date": 1185,
+  "FE totals that differ from the unrounded sum in the decimal shown": 4,
+  "lines without dimensions": 54,
+  "dates that were text": 28,
+  "flight codes that were numbers": 1,
+  "dates that were dates": 7
+ },
+ "saved_workbook_read_again": {
+  "flights_equal_to_calibration_vuelos_csv": 35,
+  "box_lines": 1122,
+  "measures_that_are_numbers": 7638,
+  "measures_that_are_dates": 0,
+  "measures_that_are_text": 0,
+  "lines_where_length_width_height_give_the_volume": 1068
+ }
+}

@@ -1,0 +1,422 @@
+{
+ "max": {
+  "F01": {
+   "v0": 5,
+   "side": 4,
+   "flowers_first": 2,
+   "top_v0": 6,
+   "base_split": 5,
+   "top_split": 7,
+   "v0x": 2
+  },
+  "F02": {
+   "v0": 8,
+   "side": 6,
+   "flowers_first": 4,
+   "top_v0": 9,
+   "base_split": 8,
+   "top_split": 10,
+   "v0x": 4
+  },
+  "F03": {
+   "v0": 6,
+   "side": 5,
+   "flowers_first": 2,
+   "top_v0": 8,
+   "base_split": 6,
+   "top_split": 8,
+   "v0x": 2
+  },
+  "F04": {
+   "v0": 9,
+   "side": 7,
+   "flowers_first": 4,
+   "top_v0": 11,
+   "base_split": 10,
+   "top_split": 12,
+   "v0x": 4
+  },
+  "F05": {
+   "v0": 9,
+   "side": 7,
+   "flowers_first": 4,
+   "top_v0": 11,
+   "base_split": 10,
+   "top_split": 12,
+   "v0x": 4
+  },
+  "F06": {
+   "v0": 10,
+   "side": 8,
+   "flowers_first": 4,
+   "top_v0": 12,
+   "base_split": 12,
+   "top_split": 14,
+   "v0x": 4
+  },
+  "F07": {
+   "v0": 12,
+   "side": 9,
+   "flowers_first": 4,
+   "top_v0": 13,
+   "base_split": 12,
+   "top_split": 13,
+   "v0x": 4
+  },
+  "F08": {
+   "v0": 12,
+   "side": 9,
+   "flowers_first": 4,
+   "top_v0": 14,
+   "base_split": 12,
+   "top_split": 15,
+   "v0x": 4
+  },
+  "F09": {
+   "v0": 12,
+   "side": 10,
+   "flowers_first": 6,
+   "top_v0": 15,
+   "base_split": 12,
+   "top_split": 16,
+   "v0x": 6
+  },
+  "F10": {
+   "v0": 12,
+   "side": 10,
+   "flowers_first": 6,
+   "top_v0": 14,
+   "base_split": 13,
+   "top_split": 17,
+   "v0x": 6
+  },
+  "F11": {
+   "v0": 16,
+   "side": 12,
+   "flowers_first": 6,
+   "top_v0": 18,
+   "base_split": 16,
+   "top_split": 20,
+   "v0x": 6
+  },
+  "F12": {
+   "v0": 15,
+   "side": 12,
+   "flowers_first": 6,
+   "top_v0": 18,
+   "base_split": 16,
+   "top_split": 20,
+   "v0x": 6
+  },
+  "F13": {
+   "v0": 16,
+   "side": 13,
+   "flowers_first": 6,
+   "top_v0": 17,
+   "base_split": 16,
+   "top_split": 17,
+   "v0x": 6
+  },
+  "F14": {
+   "v0": 20,
+   "side": 16,
+   "flowers_first": 10,
+   "top_v0": 24,
+   "base_split": 21,
+   "top_split": 26,
+   "v0x": 10
+  },
+  "F15": {
+   "v0": 25,
+   "side": 20,
+   "flowers_first": 12,
+   "top_v0": 30,
+   "base_split": 26,
+   "top_split": 32,
+   "v0x": 12
+  },
+  "F16": {
+   "v0": 26,
+   "side": 21,
+   "flowers_first": 12,
+   "top_v0": 31,
+   "base_split": 26,
+   "top_split": 34,
+   "v0x": 12
+  },
+  "F17": {
+   "v0": 28,
+   "side": 22,
+   "flowers_first": 12,
+   "top_v0": 29,
+   "base_split": 28,
+   "top_split": 29,
+   "v0x": 12
+  },
+  "F18": {
+   "v0": 34,
+   "side": 26,
+   "flowers_first": 16,
+   "top_v0": 37,
+   "base_split": 34,
+   "top_split": 40,
+   "v0x": 16
+  },
+  "F19": {
+   "v0": 39,
+   "side": 32,
+   "flowers_first": 18,
+   "top_v0": 44,
+   "base_split": 40,
+   "top_split": 44,
+   "v0x": 18
+  },
+  "F20": {
+   "v0": 44,
+   "side": 44,
+   "flowers_first": 32,
+   "top_v0": 44,
+   "base_split": 44,
+   "top_split": 44,
+   "v0x": 32
+  }
+ },
+ "calibration": {
+  "C1": {
+   "v0": 5,
+   "side": 4,
+   "flowers_first": 2,
+   "top_v0": 6,
+   "base_split": 5,
+   "top_split": 7,
+   "v0x": 2
+  },
+  "C2": {
+   "v0": 8,
+   "side": 6,
+   "flowers_first": 4,
+   "top_v0": 9,
+   "base_split": 8,
+   "top_split": 10,
+   "v0x": 4
+  },
+  "C3": {
+   "v0": 12,
+   "side": 10,
+   "flowers_first": 6,
+   "top_v0": 15,
+   "base_split": 12,
+   "top_split": 16,
+   "v0x": 6
+  },
+  "C4": {
+   "v0": 16,
+   "side": 12,
+   "flowers_first": 6,
+   "top_v0": 18,
+   "base_split": 16,
+   "top_split": 20,
+   "v0x": 6
+  }
+ },
+ "center_vs_side": {
+  "more_in": 19,
+  "equal_in": 1,
+  "less_in": 0,
+  "difference_min": 0,
+  "difference_median": 3.0,
+  "difference_max": 8,
+  "equal_flights": [
+   "F20"
+  ]
+ },
+ "pallets_first_vs_flowers_first": {
+  "more_in": 20,
+  "equal_in": 0,
+  "less_in": 0,
+  "difference_min": 3,
+  "difference_median": 8.5,
+  "difference_max": 21,
+  "equal_flights": []
+ },
+ "flowers_first_vs_exclusive": {
+  "more_in": 0,
+  "equal_in": 20,
+  "less_in": 0,
+  "difference_min": 0,
+  "difference_median": 0.0,
+  "difference_max": 0,
+  "equal_flights": [
+   "F01",
+   "F02",
+   "F03",
+   "F04",
+   "F05",
+   "F06",
+   "F07",
+   "F08",
+   "F09",
+   "F10",
+   "F11",
+   "F12",
+   "F13",
+   "F14",
+   "F15",
+   "F16",
+   "F17",
+   "F18",
+   "F19",
+   "F20"
+  ]
+ },
+ "top_v0_vs_base": {
+  "more_in": 19,
+  "equal_in": 1,
+  "less_in": 0,
+  "difference_min": 0,
+  "difference_median": 2.0,
+  "difference_max": 5,
+  "equal_flights": [
+   "F20"
+  ]
+ },
+ "top_split_vs_base_split": {
+  "more_in": 19,
+  "equal_in": 1,
+  "less_in": 0,
+  "difference_min": 0,
+  "difference_median": 2.5,
+  "difference_max": 8,
+  "equal_flights": [
+   "F20"
+  ]
+ },
+ "details": {
+  "C1|v0": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C1|side": {
+   "above_m3_per_pallet": 1.25,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C1|flowers_first": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C1|top_v0": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 66.1,
+   "on_top_kg_max": 66.1
+  },
+  "C1|base_split": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C1|top_split": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 96.7,
+   "on_top_kg_max": 97.3
+  },
+  "C2|v0": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C2|side": {
+   "above_m3_per_pallet": 1.25,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C2|flowers_first": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C2|top_v0": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 60.4,
+   "on_top_kg_max": 60.4
+  },
+  "C2|base_split": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C2|top_split": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 88.6,
+   "on_top_kg_max": 88.6
+  },
+  "C3|v0": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C3|side": {
+   "above_m3_per_pallet": 1.25,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C3|flowers_first": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C3|top_v0": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 68.1,
+   "on_top_kg_max": 68.1
+  },
+  "C3|base_split": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C3|top_split": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 85.8,
+   "on_top_kg_max": 93.6
+  },
+  "C4|v0": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C4|side": {
+   "above_m3_per_pallet": 1.25,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C4|flowers_first": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C4|top_v0": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 60.9,
+   "on_top_kg_max": 60.9
+  },
+  "C4|base_split": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 0,
+   "on_top_kg_max": 0
+  },
+  "C4|top_split": {
+   "above_m3_per_pallet": 0.963,
+   "on_top_kg_mean": 82.0,
+   "on_top_kg_max": 89.0
+  }
+ },
+ "runs": 4500,
+ "checks": [
+  "The builder written for the runs with flowers on the pallets, used with the rule of version 0 and nothing on the pallets, gives the plan of columns.build box by box (checked on F01 with 0, 3, 5 and 6 pallets).",
+  "In the 4500 runs: at most two pallets per contour; the gross weight stays within the payload of the 22 positions; the only thing the validator flags is the center of gravity tolerance; no flower box stands on a pallet except in the two alternatives that allow it. For every flight and alternative the numbers of pallets that fit run from 0 to the maximum, with no gaps.",
+  "Flowers first gives, in the 20 flights, the maximum of the exclusive contours of resultados_20_vuelos.json: the pallets only get the contours the flowers leave empty."
+ ]
+}
