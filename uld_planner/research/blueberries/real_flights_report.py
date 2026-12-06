@@ -20,6 +20,7 @@ FLIGHTS = ["C1", "C2", "C3", "C4"]
 BOXES_PER_PALLET = 240      # Delivery 3, section 5.4
 LIMIT_ES = {"space": "espacio", "weight": "peso", "pallets": "no entra el pallet"}
 LIMIT_EN = {"space": "space", "weight": "weight", "pallets": "the pallet does not fit"}
+SHORT = {"es": {"v0": "base", "v2": "con mejora"}, "en": {"v0": "base", "v2": "with improvement"}}   # column "Heuristic"
 
 
 def es(x, nd: int = 1) -> str:
@@ -46,7 +47,7 @@ def check(d, R) -> List[str]:
         r, c = R[(cid, "v0", 0)], cal[f"{cid}_R1"]
         assert (r["flower_boxes"], r["flower_boxes_loaded"], r["contours_used"], r["gross_kg"], r["volume_share"], r["payload_kg"]) == \
                (c["real_boxes_demand"], c["real_boxes_loaded"], c["contours_used"], c["gross_md_kg"], c["volume_used_share"], c["payload_md_kg"]), cid
-    notes.append("Version 0 without pallets is run R1 of the calibration in the four flights (boxes, contours in use, gross weight, "
+    notes.append("Base heuristic without pallets is run R1 of the calibration in the four flights (boxes, contours in use, gross weight, "
                  "volume used and payload equal calibration/resultados_v0_completa.json).")
     for cid in FLIGHTS:
         v0 = sorted(n for (c, a, n), r in R.items() if c == cid and a == "v0" and r["feasible"])
@@ -56,13 +57,13 @@ def check(d, R) -> List[str]:
         tried = sorted(n for (c, a, n) in R if c == cid and a == "v2" and n > b2)
         assert tried[:3] == [b2 + 1, b2 + 2, b2 + 3] and not any(R[(cid, "v2", n)]["feasible"] for n in tried), (cid, tried)
         assert all(R[(cid, "v2", n)]["feasible"] for n in range(b0, b2 + 1))
-    notes.append("Version 0: 45 runs per flight (0 to 44 pallets); the feasible numbers are 0 to the maximum, without gaps. Version 2: "
-                 "feasible from the maximum of version 0 to its own maximum, and the three numbers after its maximum are not feasible.")
+    notes.append("Base heuristic: 45 runs per flight (0 to 44 pallets); the feasible numbers are 0 to the maximum, without gaps. Heuristic with improvement: "
+                 "feasible from the maximum of the base heuristic to its own maximum, and the three numbers after its maximum are not feasible.")
     for cid in FLIGHTS:
         vx = sorted(n for (c, a, n), r in R.items() if c == cid and a == "v0x" and r["feasible"])
         assert len([1 for (c, a, n) in R if c == cid and a == "v0x"]) == 45 and vx == list(range(vx[-1] + 1)), cid
         assert all(r["flower_boxes_in_pallet_contours"] == 0 for (c, a, n), r in R.items() if c == cid and a == "v0x")
-    notes.append("Reference with exclusive contours (version 0, 45 runs per flight): the feasible numbers are 0 to the maximum, without gaps, "
+    notes.append("Reference with exclusive contours (base heuristic, 45 runs per flight): the feasible numbers are 0 to the maximum, without gaps, "
                  "and no contour with pallets holds flowers.")
     for key, r in R.items():
         assert r["flower_boxes_over_pallets"] == 0 and not r["other_violations"] and r["gross_kg"] <= r["payload_kg"], key
@@ -83,12 +84,12 @@ def share(d, n: int) -> float:
 
 def table_main(d, R, lang: str) -> str:
     f, lim = (es, LIMIT_ES) if lang == "es" else (en, LIMIT_EN)
-    head = (["Vuelo", "Cajas de flor del vuelo", "Volumen que usa la flor sola", "PAG que usa la flor sola, versión 0", "Ídem, versión 2",
-             "Máximo de pallets de arándano, versión 0", "Ídem, versión 2", "Arándano con el máximo de la versión 2 (kg)",
-             "Ídem, en % del CHW del avión", "Qué frena el pallet siguiente", "Referencia: máximo con PAG exclusivas, versión 0"] if lang == "es" else
-            ["Flight", "Flower boxes of the flight", "Volume used by the flowers alone", "Contours used by the flowers alone, version 0", "Same, version 2",
-             "Most blueberry pallets, version 0", "Same, version 2", "Blueberries at the maximum of version 2 (kg)",
-             "Same, as % of the aircraft CHW", "What stops the next pallet", "Reference: most pallets with exclusive contours, version 0"])
+    head = (["Vuelo", "Cajas de flor del vuelo", "Volumen que usa la flor sola", "PAG que usa la flor sola, heurístico base", "Ídem, heurístico con mejora",
+             "Máximo de pallets de arándano, heurístico base", "Ídem, heurístico con mejora", "Arándano con el máximo del heurístico con mejora (kg)",
+             "Ídem, en % del CHW del avión", "Qué frena el pallet siguiente", "Referencia: máximo con PAG exclusivas, heurístico base"] if lang == "es" else
+            ["Flight", "Flower boxes of the flight", "Volume used by the flowers alone", "Contours used by the flowers alone, base heuristic", "Same, heuristic with improvement",
+             "Most blueberry pallets, base heuristic", "Same, heuristic with improvement", "Blueberries at the maximum of the heuristic with improvement (kg)",
+             "Same, as % of the aircraft CHW", "What stops the next pallet", "Reference: most pallets with exclusive contours, base heuristic"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for cid in FLIGHTS:
         b0, b2 = best(R, cid, "v0"), best(R, cid, "v2")
@@ -102,40 +103,40 @@ def table_main(d, R, lang: str) -> str:
 
 def table_detail(d, R, lang: str) -> str:
     f = es if lang == "es" else en
-    head = (["Vuelo", "Versión", "Pallets", "PAG con arándanos", "PAG en uso", "Volumen usado", "Payload sin usar (kg)",
+    head = (["Vuelo", "Heurístico", "Pallets", "PAG con arándanos", "PAG en uso", "Volumen usado", "Payload sin usar (kg)",
              "PAG fuera de la tolerancia de centro de gravedad", "Cajas en la última PAG"] if lang == "es" else
-            ["Flight", "Version", "Pallets", "Contours with blueberries", "Contours in use", "Volume used", "Payload left (kg)",
+            ["Flight", "Heuristic", "Pallets", "Contours with blueberries", "Contours in use", "Volume used", "Payload left (kg)",
              "Contours outside the center of gravity tolerance", "Boxes in the last contour"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for cid in FLIGHTS:
         for a in ("v0", "v2"):
             n = best(R, cid, a)
             r = R[(cid, a, n)]
-            out.append("| " + " | ".join([cid, a[1], str(n), str(r["contours_with_pallets"]), str(r["contours_used"]), f(100 * r["volume_share"]) + "%",
+            out.append("| " + " | ".join([cid, SHORT[lang][a], str(n), str(r["contours_with_pallets"]), str(r["contours_used"]), f(100 * r["volume_share"]) + "%",
                                           f(r["payload_left_kg"], 0), str(r["cg_outside"]), str(r["last_contour_boxes"])]) + " |")
     return "\n".join(out)
 
 
 def table_next(d, R, lang: str) -> str:
     f, lim = (es, LIMIT_ES) if lang == "es" else (en, LIMIT_EN)
-    head = (["Vuelo", "Versión", "Pallets", "Cajas de flor del vuelo que quedan sin cargar", "En % de las cajas del vuelo", "Qué frena", "Payload sin usar (kg)"]
+    head = (["Vuelo", "Heurístico", "Pallets", "Cajas de flor del vuelo que quedan sin cargar", "En % de las cajas del vuelo", "Qué frena", "Payload sin usar (kg)"]
             if lang == "es" else
-            ["Flight", "Version", "Pallets", "Flower boxes of the flight left unloaded", "As % of the boxes of the flight", "What stops the load", "Payload left (kg)"])
+            ["Flight", "Heuristic", "Pallets", "Flower boxes of the flight left unloaded", "As % of the boxes of the flight", "What stops the load", "Payload left (kg)"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for cid in FLIGHTS:
         for a in ("v0", "v2"):
             n = best(R, cid, a) + 1
             r = R[(cid, a, n)]
-            out.append("| " + " | ".join([cid, a[1], str(n), str(r["flower_boxes_left"]), f(100 * r["flower_boxes_left"] / r["flower_boxes"], 2) + "%",
+            out.append("| " + " | ".join([cid, SHORT[lang][a], str(n), str(r["flower_boxes_left"]), f(100 * r["flower_boxes_left"] / r["flower_boxes"], 2) + "%",
                                           lim[r["limit"]], f(r["payload_left_kg"], 0)]) + " |")
     return "\n".join(out)
 
 
 def table_time(d, R, lang: str) -> str:
     f = es if lang == "es" else en
-    head = (["Vuelo", "Corridas de la versión 0", "Segundos por corrida, versión 0 (máximo)", "Corridas de la versión 2",
-             "Segundos por corrida, versión 2 (mínimo a máximo)"] if lang == "es" else
-            ["Flight", "Runs of version 0", "Seconds per run, version 0 (largest)", "Runs of version 2", "Seconds per run, version 2 (smallest to largest)"])
+    head = (["Vuelo", "Corridas del heurístico base", "Segundos por corrida, heurístico base (máximo)", "Corridas del heurístico con mejora",
+             "Segundos por corrida, heurístico con mejora (mínimo a máximo)"] if lang == "es" else
+            ["Flight", "Runs of the base heuristic", "Seconds per run, base heuristic (largest)", "Runs of the heuristic with improvement", "Seconds per run, heuristic with improvement (smallest to largest)"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for cid in FLIGHTS:
         s0 = [r["seconds"] for (c, a, n), r in R.items() if c == cid and a == "v0"]
@@ -175,7 +176,7 @@ def main() -> int:
              "## V3. Un pallet más que el máximo", "", table_next(d, R, "es"), "",
              "## V4. Corridas y tiempos", "", table_time(d, R, "es"), ""]
     (HERE / "tablas_vuelos_es.md").write_text("\n".join(es_md), encoding="utf8")
-    en_md = ["# Blueberry pallets on the calibration flights: version 0 and version 2 with full information", "",
+    en_md = ["# Blueberry pallets on the calibration flights: base heuristic and heuristic with improvement with full information", "",
              "Generated by `research/blueberries/real_flights_report.py` from `resultados_vuelos.json` (`real_flights.py`). The flowers of each "
              "flight (run R1 of the calibration) are mandatory; a number of pallets is feasible when all of them and every flower box are loaded. "
              f"Pallet: {d['pallet']['length']:.0f} x {d['pallet']['width']:.0f} x {d['pallet']['height']} cm, {d['pallet']['weight']:.0f} kg, nothing on top; "

@@ -2,7 +2,7 @@
 
 ## W1. Cuántos pallets de arándano entran en cada uno de los 20 vuelos
 
-| Vuelo | Fecha | CHW del vuelo, % de la meta del avión | k_vol | k_weight | Dentro del criterio 1 de la calibración | Cajas de flor en las 22 posiciones | PAG que usa la flor sola, versión 0 | Máximo de pallets, versión 0 | Ídem, versión 2 | Arándano con el máximo de la versión 2 (kg) | Ídem, en % del CHW del avión | Qué frena el pallet siguiente | Máximo con un pallet por PAG, versión 0 | Máximo con PAG exclusivas, versión 0 |
+| Vuelo | Fecha | CHW del vuelo, % de la meta del avión | k_vol | k_weight | Dentro del criterio 1 de la calibración | Cajas de flor en las 22 posiciones | PAG que usa la flor sola, heurístico base | Máximo de pallets, heurístico base | Ídem, heurístico con mejora | Arándano con el máximo del heurístico con mejora (kg) | Ídem, en % del CHW del avión | Qué frena el pallet siguiente | Máximo con un pallet por PAG, heurístico base | Máximo con PAG exclusivas, heurístico base |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | F01 (C1) | 30-ene | 92,8% | 1,062 | 1,063 | sí | 4.255 | 21 | 5 | 5 | 2.260 | 3,5% | espacio | 4 | 2 |
 | F02 (C2) | 26-abr | 92,0% | 1,096 | 1,051 | sí | 5.363 | 20 | 8 | 8 | 3.616 | 5,6% | espacio | 5 | 4 |

@@ -59,10 +59,10 @@ def check(d, R, F):
             for a in ("v0", "v2", "v0x"):
                 old = max(r["pallets"] for r in four if r["flight"] == s["calibration_id"] and r["algorithm"] == a and r["feasible"])
                 assert old == best(R, cid, a), (cid, a)
-    notes.append("In the 20 flights the flowers alone fit with version 0. For version 0 (two pallets per contour, one per contour and exclusive contours) "
-                 "the numbers of pallets that fit run from 0 to the maximum without gaps. Version 2 fits at least as many pallets as version 0, and the "
+    notes.append("In the 20 flights the flowers alone fit with the base heuristic. For base heuristic (two pallets per contour, one per contour and exclusive contours) "
+                 "the numbers of pallets that fit run from 0 to the maximum without gaps. Heuristic with improvement fits at least as many pallets as the base heuristic, and the "
                  "three numbers after its maximum do not fit (or the limit of 44 pallets is reached).")
-    notes.append("The four calibration flights give the same maxima as research/blueberries/resultados_vuelos.json (version 0, version 2 and exclusive contours).")
+    notes.append("The four calibration flights give the same maxima as research/blueberries/resultados_vuelos.json (base heuristic, heuristic with improvement and exclusive contours).")
     for key, r in R.items():
         assert r["flower_boxes_over_pallets"] == 0 and not r["other_violations"] and r["gross_kg"] <= r["payload_kg"] + 1e-6, key
     notes.append(f"In the {len(R)} runs: no flower box stands on a pallet or above it; the gross weight stays within the payload of the 22 positions; "
@@ -81,11 +81,11 @@ def stop(R, cid, lang):
 def table(d, R, F, lang):
     f, month = (es, MONTH_ES) if lang == "es" else (en, MONTH_EN)
     head = (["Vuelo", "Fecha", "CHW del vuelo, % de la meta del avión", "k_vol", "k_weight", "Dentro del criterio 1 de la calibración", "Cajas de flor en las 22 posiciones",
-             "PAG que usa la flor sola, versión 0", "Máximo de pallets, versión 0", "Ídem, versión 2", "Arándano con el máximo de la versión 2 (kg)", "Ídem, en % del CHW del avión",
-             "Qué frena el pallet siguiente", "Máximo con un pallet por PAG, versión 0", "Máximo con PAG exclusivas, versión 0"] if lang == "es" else
+             "PAG que usa la flor sola, heurístico base", "Máximo de pallets, heurístico base", "Ídem, heurístico con mejora", "Arándano con el máximo del heurístico con mejora (kg)", "Ídem, en % del CHW del avión",
+             "Qué frena el pallet siguiente", "Máximo con un pallet por PAG, heurístico base", "Máximo con PAG exclusivas, heurístico base"] if lang == "es" else
             ["Flight", "Date", "CHW of the flight, % of the aircraft target", "k_vol", "k_weight", "Within criterion 1 of the calibration", "Flower boxes on the 22 positions",
-             "Contours used by the flowers alone, version 0", "Most pallets, version 0", "Same, version 2", "Blueberries at the maximum of version 2 (kg)", "Same, as % of the aircraft CHW",
-             "What stops the next pallet", "Most with one pallet per contour, version 0", "Most with exclusive contours, version 0"])
+             "Contours used by the flowers alone, base heuristic", "Most pallets, base heuristic", "Same, heuristic with improvement", "Blueberries at the maximum of the heuristic with improvement (kg)", "Same, as % of the aircraft CHW",
+             "What stops the next pallet", "Most with one pallet per contour, base heuristic", "Most with exclusive contours, base heuristic"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for s in F:
         cid = s["id"]

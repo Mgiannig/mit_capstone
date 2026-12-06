@@ -1,9 +1,9 @@
 """Checks and tables of ``real_flights_trucks_together.py`` (blueberry pallets by trucks,
 the blueberries arriving together with the flowers).
 
-Reads ``resultados_camiones_juntos_v0.csv`` (version 0, every position of the blueberry
+Reads ``resultados_camiones_juntos_v0.csv`` (base heuristic, every position of the blueberry
 truck), ``resultados_camiones_juntos_v2m.json`` and ``resultados_camiones_juntos_v2m_ultimo.json``
-(version 2 with the manifest: positions drawn, and the blueberry truck last). Writes
+(heuristic with improvement and manifest: positions drawn, and the blueberry truck last). Writes
 ``resultados_camiones_juntos.md`` (English), ``tablas_camiones_juntos_es.md`` (Spanish)
 and ``resumen_camiones_juntos.json``.
 
@@ -118,10 +118,10 @@ def check(cases, alone, full, v2):
     n_cases = len(cases)
     n_runs = sum(len(v) for v in cases.values()) + sum(len(v) for v in alone.values())
     assert gaps == 0, f"{gaps} cases in which the numbers that fit have gaps"
-    notes.append(f"Version 0: {n_runs} runs ({n_cases} cases: every position of the blueberry truck and {tg.ORDERS_V0} arrival orders of the flower trucks, with 1 to the "
+    notes.append(f"Base heuristic: {n_runs} runs ({n_cases} cases: every position of the blueberry truck and {tg.ORDERS_V0} arrival orders of the flower trucks, with 1 to the "
                  "full information maximum plus one pallets; and the flowers alone). In every case the numbers of pallets that fit run from 1 to the largest, with no "
                  "gaps, and one pallet more than the full information maximum does not fit.")
-    notes.append("Without pallets, version 0 truck by truck is the run of research/batches (contours in use equal resultados_final.json; every flower box loaded).")
+    notes.append("Without pallets, base heuristic truck by truck is the run of research/batches (contours in use equal resultados_final.json; every flower box loaded).")
     notes.append(f"With the blueberry truck before every flower truck (position 0) the runs equal those of real_flights_trucks.py ({same} runs compared with "
                  "resultados_camiones.json: same result, same flower boxes left, same contours in use).")
     notes.append("In every run: no flower box stands on a pallet or above it; at most two pallets per contour, at least 25 cm from the edges of the base; the gross "
@@ -137,8 +137,8 @@ def check(cases, alone, full, v2):
             if case == "drawn":
                 assert p == tg.drawn(cid, s), (cid, s, p)
         n2 = sum(len(v) for v in d.values())
-        notes.append(f"Version 2 with the manifest, {'positions drawn' if case == 'drawn' else 'blueberry truck last'}: {n2} runs, {tg.ORDERS_V2} cases per flight. In every "
-                     "case the largest number that fits was found by going up or down from the largest of version 0: it fits, one more does not, and every "
+        notes.append(f"Heuristic with improvement and manifest, {'positions drawn' if case == 'drawn' else 'blueberry truck last'}: {n2} runs, {tg.ORDERS_V2} cases per flight. In every "
+                     "case the largest number that fits was found by going up or down from the largest of the base heuristic: it fits, one more does not, and every "
                      "smaller number that was run fits. The number that fits in the 10 cases was run in the 10 cases.")
     return notes
 
@@ -190,10 +190,10 @@ def summary(cases, alone, full, v2):
 
 
 def table_main(s, lang):
-    head = (["Vuelo", "Camiones de flor", "Máximo con información completa, versión 0", "Arándano antes que toda la flor: pallets que entran en los 30 órdenes",
+    head = (["Vuelo", "Camiones de flor", "Máximo con información completa, heurístico base", "Arándano antes que toda la flor: pallets que entran en los 30 órdenes",
              "Arándano en cualquier momento: pallets que entran en todos los casos", "Ídem: mediana de los casos", "Ídem: casos en los que entra lo mismo que llegando antes",
              "Arándano después de toda la flor: pallets que entran en los 30 órdenes"] if lang == "es" else
-            ["Flight", "Flower trucks", "Maximum with full information, version 0", "Blueberries before every flower truck: pallets that fit in the 30 orders",
+            ["Flight", "Flower trucks", "Maximum with full information, base heuristic", "Blueberries before every flower truck: pallets that fit in the 30 orders",
              "Blueberries at any moment: pallets that fit in every case", "Same: median of the cases", "Same: cases in which as many fit as when they arrive first",
              "Blueberries after every flower truck: pallets that fit in the 30 orders"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
@@ -228,12 +228,12 @@ def table_empty(s, lang):
 
 
 def table_v2m(s, lang, case):
-    head = (["Vuelo", "Camiones de flor que llegaron antes que el arándano, en cada uno de los 10 casos", "Versión 0: lo que entra en cada caso",
-             "Versión 2 con el manifiesto: lo que entra en cada caso", "Versión 0: entra en los 10 casos", "Versión 2 con el manifiesto: entra en los 10 casos",
-             "Casos en los que la versión 2 entra más", "Casos en los que entra menos", "Segundos por corrida, versión 2 (media)"] if lang == "es" else
-            ["Flight", "Flower trucks that arrived before the blueberries, in each of the 10 cases", "Version 0: what fits in each case",
-             "Version 2 with the manifest: what fits in each case", "Version 0: fits in the 10 cases", "Version 2 with the manifest: fits in the 10 cases",
-             "Cases in which version 2 fits more", "Cases in which it fits fewer", "Seconds per run, version 2 (mean)"])
+    head = (["Vuelo", "Camiones de flor que llegaron antes que el arándano, en cada uno de los 10 casos", "Heurístico base: lo que entra en cada caso",
+             "Heurístico con mejora y manifiesto: lo que entra en cada caso", "Heurístico base: entra en los 10 casos", "Heurístico con mejora y manifiesto: entra en los 10 casos",
+             "Casos en los que el heurístico con mejora entra más", "Casos en los que entra menos", "Segundos por corrida, heurístico con mejora (media)"] if lang == "es" else
+            ["Flight", "Flower trucks that arrived before the blueberries, in each of the 10 cases", "Base heuristic: what fits in each case",
+             "Heuristic with improvement and manifest: what fits in each case", "Base heuristic: fits in the 10 cases", "Heuristic with improvement and manifest: fits in the 10 cases",
+             "Cases in which the heuristic with improvement fits more", "Cases in which it fits fewer", "Seconds per run, heuristic with improvement (mean)"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for cid in FLIGHTS:
         v = s["flights"][cid][f"v2m_{case}"]
@@ -250,7 +250,7 @@ def main() -> int:
     v2 = {case: load_v2m(case) for case in ("drawn", "last")}
     for case in v2:
         if v2[case] is not None and not complete(v2[case]):
-            print(f"version 2, case '{case}': the run is not complete; left out")
+            print(f"heuristic with improvement, case '{case}': the run is not complete; left out")
             v2[case] = None
     notes = check(cases, alone, full, v2)
     s = summary(cases, alone, full, v2)
@@ -258,18 +258,18 @@ def main() -> int:
     (HERE / "resumen_camiones_juntos.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf8")
     es_parts = ["# Tablas en castellano de los arándanos por camiones, con el arándano llegando junto con la flor (generadas por "
                 "real_flights_trucks_together_report.py; no editar a mano)",
-                "## Y1. Versión 0: cuántos pallets entran según cuándo llega el camión de arándanos\n\n" + table_main(s, "es"),
-                "## Y2. Versión 0, por posición del camión de arándanos: pallets que entran en los 30 órdenes (entre paréntesis, la mediana)\n\n" + table_position(s, "es"),
-                "## Y3. PAG vacías cuando llega el camión de arándanos, versión 0 (mínimo a máximo de los 30 órdenes)\n\n" + table_empty(s, "es")]
-    en_parts = ["## 1. Version 0: pallets that fit depending on when the blueberry truck arrives\n\n" + table_main(s, "en"),
-                "## 2. Version 0, by position of the blueberry truck: pallets that fit in the 30 orders (median in brackets)\n\n" + table_position(s, "en"),
-                "## 3. Contours empty when the blueberry truck arrives, version 0 (smallest to largest of the 30 orders)\n\n" + table_empty(s, "en")]
+                "## Y1. Heurístico base: cuántos pallets entran según cuándo llega el camión de arándanos\n\n" + table_main(s, "es"),
+                "## Y2. Heurístico base, por posición del camión de arándanos: pallets que entran en los 30 órdenes (entre paréntesis, la mediana)\n\n" + table_position(s, "es"),
+                "## Y3. PAG vacías cuando llega el camión de arándanos, heurístico base (mínimo a máximo de los 30 órdenes)\n\n" + table_empty(s, "es")]
+    en_parts = ["## 1. Base heuristic: pallets that fit depending on when the blueberry truck arrives\n\n" + table_main(s, "en"),
+                "## 2. Base heuristic, by position of the blueberry truck: pallets that fit in the 30 orders (median in brackets)\n\n" + table_position(s, "en"),
+                "## 3. Contours empty when the blueberry truck arrives, base heuristic (smallest to largest of the 30 orders)\n\n" + table_empty(s, "en")]
     if v2["drawn"] is not None:
-        es_parts.append("## Y4. Versión 2 con el manifiesto contra versión 0, en los mismos 10 casos (posición sorteada)\n\n" + table_v2m(s, "es", "drawn"))
-        en_parts.append("## 4. Version 2 with the manifest against version 0, on the same 10 cases (position drawn)\n\n" + table_v2m(s, "en", "drawn"))
+        es_parts.append("## Y4. Heurístico con mejora y manifiesto contra heurístico base, en los mismos 10 casos (posición sorteada)\n\n" + table_v2m(s, "es", "drawn"))
+        en_parts.append("## 4. Heuristic with improvement and manifest against the base heuristic, on the same 10 cases (position drawn)\n\n" + table_v2m(s, "en", "drawn"))
     if v2["last"] is not None:
-        es_parts.append("## Y5. Versión 2 con el manifiesto contra versión 0, con el camión de arándanos después de toda la flor (10 órdenes)\n\n" + table_v2m(s, "es", "last"))
-        en_parts.append("## 5. Version 2 with the manifest against version 0, the blueberry truck after every flower truck (10 orders)\n\n" + table_v2m(s, "en", "last"))
+        es_parts.append("## Y5. Heurístico con mejora y manifiesto contra heurístico base, con el camión de arándanos después de toda la flor (10 órdenes)\n\n" + table_v2m(s, "es", "last"))
+        en_parts.append("## 5. Heuristic with improvement and manifest against the base heuristic, the blueberry truck after every flower truck (10 orders)\n\n" + table_v2m(s, "en", "last"))
     (HERE / "tablas_camiones_juntos_es.md").write_text("\n\n".join(es_parts) + "\n", encoding="utf8")
     (HERE / "resultados_camiones_juntos.md").write_text(
         "# Blueberry pallets by trucks, the blueberries arriving together with the flowers\n\nGenerated by "

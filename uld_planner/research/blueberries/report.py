@@ -2,11 +2,11 @@
 
 Checks:
 
-* Version 0 with the workbook's payload gives the table of section 5.4 of Delivery 3
+* Base heuristic with the workbook's payload gives the table of section 5.4 of Delivery 3
   (pallets, contours with blueberries, flower full box equivalents) and the shares of the
   main deck target of its Figure 5.1.
 * When the output files of Delivery 3 are in ``uld_planner/outputs/`` (they are not in
-  git), every field of version 0 equals them.
+  git), every field of the base heuristic equals them.
 * What ``run.py`` asserts in every run is recorded in the results and read back here.
 * When the control run is there (``resultados_control.json``, two more payloads): with a
   payload above the weight of the plan built without a payload limit, the plan is that
@@ -95,10 +95,10 @@ def check_control(R: Dict[tuple, dict], C: Dict[tuple, dict]) -> str:
 
 def table_control(R, C, lang: str) -> str:
     f, lim = (es, LIMIT_ES) if lang == "es" else (en, LIMIT_EN)
-    head = (["Payload (kg)", "Arándano (% del CHW del avión)", "FE de flor, versión 0", "FE de flor, versión 2", "Diferencia (FE)", "Qué frena la carga",
-             "PAG fuera de la tolerancia de centro de gravedad, versión 0", "Ídem, versión 2"] if lang == "es" else
-            ["Payload (kg)", "Blueberries (% of aircraft CHW)", "Flower FE, version 0", "Flower FE, version 2", "Difference (FE)", "What stops the load",
-             "Contours outside the center of gravity tolerance, version 0", "Same, version 2"])
+    head = (["Payload (kg)", "Arándano (% del CHW del avión)", "FE de flor, heurístico base", "FE de flor, heurístico con mejora", "Diferencia (FE)", "Qué frena la carga",
+             "PAG fuera de la tolerancia de centro de gravedad, heurístico base", "Ídem, heurístico con mejora"] if lang == "es" else
+            ["Payload (kg)", "Blueberries (% of aircraft CHW)", "Flower FE, base heuristic", "Flower FE, heuristic with improvement", "Difference (FE)", "What stops the load",
+             "Contours outside the center of gravity tolerance, base heuristic", "Same, heuristic with improvement"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for payload in CONTROL:
         for sid in NUC:
@@ -122,7 +122,7 @@ def check(R: Dict[tuple, dict]) -> List[str]:
     for sid, pct in D3_TARGET.items():
         assert round(100 * R[(sid, "workbook", "v0")]["metrics"]["chw_vs_target"], 1) == pct, sid
     assert round(100 * R[("E00_FLOR", "53000", "v0")]["metrics"]["chw_vs_target"], 1) == D3_FLOWERS_53T
-    notes.append("Version 0 with the workbook's payload reproduces the table of section 5.4 of Delivery 3 (8 scenarios: pallets, "
+    notes.append("Base heuristic with the workbook's payload reproduces the table of section 5.4 of Delivery 3 (8 scenarios: pallets, "
                  "contours with blueberries, flower FE, limiting factor) and the five shares of the main deck target quoted under its Figure 5.1.")
     # Output files of Delivery 3, when they are on this machine.
     fields = 0
@@ -138,7 +138,7 @@ def check(R: Dict[tuple, dict]) -> List[str]:
                 if k in m and k != "runtime_s":
                     assert m[k] == v, (sid, k, m[k], v)
                     fields += 1
-        notes.append(f"Version 0 equals the output files of Delivery 3 in uld_planner/outputs/ ({fields} fields in {len(ids)} scenarios, 0 differences).")
+        notes.append(f"Base heuristic equals the output files of Delivery 3 in uld_planner/outputs/ ({fields} fields in {len(ids)} scenarios, 0 differences).")
     else:
         notes.append("The output files of Delivery 3 (uld_planner/outputs/, not in git) are not on this machine: that comparison was skipped.")
     for (sid, payload, algorithm), r in R.items():
@@ -156,8 +156,8 @@ def check(R: Dict[tuple, dict]) -> List[str]:
             assert m["blueberry_pallets_loaded"] == v0["blueberry_pallets_loaded"] and m["fbe_loaded"] >= v0["fbe_loaded"]
     notes.append("In the 54 runs: every blueberry pallet is loaded; no flower box stands on a pallet or above it; the gross weight of the "
                  "aircraft stays within the payload (runs with a payload); the only thing the validator flags is the center of gravity "
-                 "tolerance. In the 27 runs of version 2: without the improvement it builds the plan of version 0 box by box; the pallets "
-                 "stay where version 0 put them; it loads no fewer flower FE than version 0.")
+                 "tolerance. In the 27 runs of the heuristic with improvement: without the improvement it builds the plan of the base heuristic box by box; the pallets "
+                 "stay where the base heuristic put them; it loads no fewer flower FE than the base heuristic.")
     notes.append("In the 24 runs with mixed contours: at most two pallets per contour, at least 25 cm from the edges of the base "
                  "(31.5 cm), the block of pallets centered on the base.")
     return notes
@@ -174,12 +174,12 @@ def flagged(r) -> int:
 
 def table_load(R, mode: str, payload: str, lang: str) -> str:
     f, lim = (es, LIMIT_ES) if lang == "es" else (en, LIMIT_EN)
-    head = (["Arándano (% del CHW del avión)", "Pallets de arándano", "PAG con arándanos", "FE de flor, versión 0", "FE de flor, versión 2",
-             "Carga de cubierta principal, % de la meta CHW, versión 0", "Ídem, versión 2", "PAG fuera de la tolerancia de centro de gravedad, versión 0",
-             "Ídem, versión 2", "Qué frena la carga"] if lang == "es" else
-            ["Blueberries (% of aircraft CHW)", "Blueberry pallets", "Contours with blueberries", "Flower FE, version 0", "Flower FE, version 2",
-             "Main deck load, % of the CHW target, version 0", "Same, version 2", "Contours outside the center of gravity tolerance, version 0",
-             "Same, version 2", "What stops the load"])
+    head = (["Arándano (% del CHW del avión)", "Pallets de arándano", "PAG con arándanos", "FE de flor, heurístico base", "FE de flor, heurístico con mejora",
+             "Carga de cubierta principal, % de la meta CHW, heurístico base", "Ídem, heurístico con mejora", "PAG fuera de la tolerancia de centro de gravedad, heurístico base",
+             "Ídem, heurístico con mejora", "Qué frena la carga"] if lang == "es" else
+            ["Blueberries (% of aircraft CHW)", "Blueberry pallets", "Contours with blueberries", "Flower FE, base heuristic", "Flower FE, heuristic with improvement",
+             "Main deck load, % of the CHW target, base heuristic", "Same, heuristic with improvement", "Contours outside the center of gravity tolerance, base heuristic",
+             "Same, heuristic with improvement", "What stops the load"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for sid, a, b in rows_for(R, mode, payload):
         m0, m2 = a["metrics"], b["metrics"]
@@ -196,12 +196,12 @@ def table_load(R, mode: str, payload: str, lang: str) -> str:
 
 def table_space(R, lang: str) -> str:
     f = es if lang == "es" else en
-    head = (["Arándano (% del CHW del avión)", "FE de flor, versión 0", "FE de flor, versión 2", "Diferencia (FE)", "Diferencia (%)",
-             "Volumen usado, versión 0", "Volumen usado, versión 2", "Peso bruto del avión (kg), versión 0", "Ídem, versión 2",
-             "Flor ofrecida que quedó sin cargar con la versión 2 (cajas por tipo)"] if lang == "es" else
-            ["Blueberries (% of aircraft CHW)", "Flower FE, version 0", "Flower FE, version 2", "Difference (FE)", "Difference (%)",
-             "Volume used, version 0", "Volume used, version 2", "Aircraft gross weight (kg), version 0", "Same, version 2",
-             "Flower pool left unloaded by version 2 (boxes by type)"])
+    head = (["Arándano (% del CHW del avión)", "FE de flor, heurístico base", "FE de flor, heurístico con mejora", "Diferencia (FE)", "Diferencia (%)",
+             "Volumen usado, heurístico base", "Volumen usado, heurístico con mejora", "Peso bruto del avión (kg), heurístico base", "Ídem, heurístico con mejora",
+             "Flor ofrecida que quedó sin cargar con el heurístico con mejora (cajas por tipo)"] if lang == "es" else
+            ["Blueberries (% of aircraft CHW)", "Flower FE, base heuristic", "Flower FE, heuristic with improvement", "Difference (FE)", "Difference (%)",
+             "Volume used, base heuristic", "Volume used, heuristic with improvement", "Aircraft gross weight (kg), base heuristic", "Same, heuristic with improvement",
+             "Flower pool left unloaded by the heuristic with improvement (boxes by type)"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for sid, a, b in rows_for(R, "NUC", "space"):
         m0, m2 = a["metrics"], b["metrics"]
@@ -217,9 +217,9 @@ def table_space(R, lang: str) -> str:
 
 def table_time(R, lang: str) -> str:
     f = es if lang == "es" else en
-    head = (["Escenario", "Segundos, versión 0", "Segundos, versión 2", "Reconstrucciones probadas", "Cambios aceptados",
+    head = (["Escenario", "Segundos, heurístico base", "Segundos, heurístico con mejora", "Reconstrucciones probadas", "Cambios aceptados",
              "PAG con cada regla al final (r_0 / r_1 / r_2)"] if lang == "es" else
-            ["Scenario", "Seconds, version 0", "Seconds, version 2", "Rebuilds tried", "Moves accepted", "Contours by final rule (r_0 / r_1 / r_2)"])
+            ["Scenario", "Seconds, base heuristic", "Seconds, heuristic with improvement", "Rebuilds tried", "Moves accepted", "Contours by final rule (r_0 / r_1 / r_2)"])
     name = {"NUC": "combinadas" if lang == "es" else "mixed", "SEG": "exclusivas" if lang == "es" else "exclusive"}
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for sid in ["E00_FLOR"] + [f"E{k}_{mode}" for mode in ("NUC", "SEG") for k in ("05", "10", "20", "30")]:
@@ -234,10 +234,10 @@ def table_time(R, lang: str) -> str:
 
 def table_last(R, lang: str) -> str:
     f = es if lang == "es" else en
-    head = (["Arándano (% del CHW del avión)", "PAG en uso", "Última PAG en uso", "Cajas en la última PAG, versión 0", "Carga de la última PAG (m³), versión 0",
-             "Cajas en la última PAG, versión 2", "Carga de la última PAG (m³), versión 2", "Carga mediana de una PAG (m³), versión 0"] if lang == "es" else
-            ["Blueberries (% of aircraft CHW)", "Contours in use", "Last contour in use", "Boxes in the last contour, version 0", "Cargo in the last contour (m3), version 0",
-             "Boxes in the last contour, version 2", "Cargo in the last contour (m3), version 2", "Median cargo of a contour (m3), version 0"])
+    head = (["Arándano (% del CHW del avión)", "PAG en uso", "Última PAG en uso", "Cajas en la última PAG, heurístico base", "Carga de la última PAG (m³), heurístico base",
+             "Cajas en la última PAG, heurístico con mejora", "Carga de la última PAG (m³), heurístico con mejora", "Carga mediana de una PAG (m³), heurístico base"] if lang == "es" else
+            ["Blueberries (% of aircraft CHW)", "Contours in use", "Last contour in use", "Boxes in the last contour, base heuristic", "Cargo in the last contour (m3), base heuristic",
+             "Boxes in the last contour, heuristic with improvement", "Cargo in the last contour (m3), heuristic with improvement", "Median cargo of a contour (m3), base heuristic"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for sid, a, b in rows_for(R, "NUC", "workbook"):
         la, lb = a["last_contour"], b["last_contour"]
@@ -311,7 +311,7 @@ def main() -> int:
              "## T6. PAG exclusivas, payload del D3 (52.480 kg)", "", table_load(R, "SEG", "workbook", "es"), "",
              "## T7. Tiempos y fase de mejora, payload del D3", "", table_time(R, "es"), ""]
     (HERE / "tablas_es.md").write_text("\n".join(es_md), encoding="utf8")
-    en_md = ["# Blueberry scenarios of Delivery 3: version 0 and version 2 with full information", "",
+    en_md = ["# Blueberry scenarios of Delivery 3: base heuristic and heuristic with improvement with full information", "",
              "Generated by `research/blueberries/report.py` from `resultados.json` (`run.py`). FE = full box equivalents. "
              "CHW target of the main deck: 45,804 kg. Preliminary results on the assumed box dimensions of the team's workbook.", "",
              "## Checks", ""] + [f"- {n}" for n in notes] + ["",

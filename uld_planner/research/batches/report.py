@@ -32,7 +32,7 @@ def load(pattern: str) -> dict:
 
 def final_comparison(check: dict | None = None) -> dict:
     """Numbers of the comparison of the final deliverable (``run.py final``): the real
-    flight (no heuristic), version 0 and version 2 truck by truck (one truck per
+    flight (no heuristic), base heuristic and heuristic with improvement truck by truck (one truck per
     postharvest site), and the full information case, with the measures of the
     calibration of Delivery 3. ``check``: the records of ``trucks`` and ``manifest``;
     the runs are deterministic, so the same order has to give the same result."""
@@ -89,7 +89,7 @@ def counts(v) -> str:
 
 def main() -> int:
     tr = load("resultados_trucks*.json")
-    for k, v in load("resultados_manifest*.json").items():      # version 2 with the manifest, same arrival orders
+    for k, v in load("resultados_manifest*.json").items():      # heuristic with improvement and manifest, same arrival orders
         tr[k]["v2m"] = v["v2m"]
     fo = load("resultados_follow*.json")
     ALGS = {"v0": "v0", "v2": "v2", "v2m": "v2 with the manifest"}
@@ -115,11 +115,11 @@ def main() -> int:
             L.append(f"| {cid} | {sum(sizes):,} | {NAMES[name]} | {len(sizes)} | {sizes[-1]:,} | {med:,.0f} | {sizes[0]:,} |")
             summary[f"trucks|{cid}|{name}"] = {"n": len(sizes), "max": sizes[-1], "median": med, "min": sizes[0], "boxes": sum(sizes)}
 
-    # ---- 2. version 0 and version 2, truck by truck -------------------------------------
+    # ---- 2. base heuristic and heuristic with improvement, truck by truck -------------------------------------
     scen = [s for s in NAMES if any(k.split("|")[1] == s for k in tr if k.count("|") == 2)]
-    L += ["", "## 2. Truck by truck: version 0, version 2 and version 2 with the manifest", "",
+    L += ["", "## 2. Truck by truck: base heuristic, heuristic with improvement and heuristic with improvement and manifest", "",
           "Every truck is planned when it arrives, on top of what is already built. `full` is full information (one batch). "
-          "`v2 with the manifest`: version 2 knows how many boxes of each type the flight brings and judges every rebuild by the projected end of the flight.",
+          "`v2 with the manifest`: heuristic with improvement knows how many boxes of each type the flight brings and judges every rebuild by the projected end of the flight.",
           "Extra boxes: after the last truck, the optional extra boxes of run R2 of Delivery 3 are offered; the column says how many still fit.",
           "Open between trucks: contours that already have boxes when a truck is done and receive more from a later truck (largest number at any time).", ""]
     head = "| Flight | Arrival | Algorithm | Orders | Boxes loaded | Contours used | Orders by contours used | Extra boxes that still fit | Contours outside CG | Open between trucks | Seconds, whole flight | Seconds, slowest truck |"
@@ -206,7 +206,7 @@ def main() -> int:
         summary[f"{cid}|limit"] = lim
 
     # ---- 5. operators -------------------------------------------------------------------
-    L += ["", "## 5. What the improvement phase did (version 2, truck by truck)", "",
+    L += ["", "## 5. What the improvement phase did (heuristic with improvement, truck by truck)", "",
           "Accepted rebuilds per flight (mean over the arrival orders) by neighborhood and rule, and share of the contours left with each rule.", "",
           "| Flight | Arrival | Algorithm | Rebuilds tried | Accepted | one:SPLIT | one:AREA | one:V0 | tail:SPLIT | tail:AREA | tail:V0 | Contours with V0 | with SPLIT | with AREA | Never worse, truck by truck |",
           "|" + "---|" * 15]
@@ -251,7 +251,7 @@ def main() -> int:
     # ---- 7. the comparison of the final deliverable ---------------------------------------
     fc = final_comparison(tr)
     if fc:
-        L += ["", "## 7. Final comparison: no heuristic, version 0 (Delivery 3) and version 2, truck by truck", "",
+        L += ["", "## 7. Final comparison: no heuristic, base heuristic (Delivery 3) and heuristic with improvement, truck by truck", "",
               "One truck per site, the same arrival orders for every algorithm (`run.py final`). No heuristic is the real flight: the boxes "
               "that flew in the 22 positions; the records do not say how many contours were built. Extra boxes: optional boxes of run R2 of "
               "Delivery 3 that still fit after the last truck. Volume used: volume of the boxes in the 22 positions over the volume of the 22 "
@@ -265,14 +265,14 @@ def main() -> int:
             L.append(f"| {cid} | No heuristic (real flight) | | no record ({re['positions']} positions; {re['equivalent_positions']:.2f} equivalent by weight) | 0 | "
                      f"{100 * re['volume']:.1f}% | {100 * re['share']:.1f}% | 0 |")
             summary[f"final|{cid}|real"] = re
-            for a, lab in (("v0", "Version 0 (Delivery 3), truck by truck"), ("v2", "Version 2, truck by truck"), ("v2m", "Version 2 with the manifest, truck by truck")):
+            for a, lab in (("v0", "Base heuristic (Delivery 3), truck by truck"), ("v2", "Heuristic with improvement, truck by truck"), ("v2m", "Heuristic with improvement and manifest, truck by truck")):
                 r = f["trucks"][a]
                 E, V, G = stats(x["extra"] for x in r), stats(x["volume"] for x in r), stats(x["gain"] for x in r)
                 L.append(f"| {cid} | {lab} | {len(r)} | {counts(x['contours'] for x in r)} | {E['mean']:.1f} ({E['min']} to {E['max']}) | "
                          f"{100 * V['mean']:.1f}% ({100 * V['min']:.1f}% to {100 * V['max']:.1f}%) | {100 * re['share'] + G['mean']:.1f}% | "
                          f"{G['mean']:.2f} ({G['min']:.2f} to {G['max']:.2f}) |")
                 summary[f"final|{cid}|trucks|{a}"] = {"contours": counts(x["contours"] for x in r), "extra": E, "volume": V, "gain": G}
-            for a, lab in (("v0", "Reference: version 0, full information (Delivery 3)"), ("v2", "Reference: version 2, full information")):
+            for a, lab in (("v0", "Reference: base heuristic, full information (Delivery 3)"), ("v2", "Reference: heuristic with improvement, full information")):
                 r = f["full"][a]
                 L.append(f"| {cid} | {lab} | 1 | {r['contours']} | {r['extra']} | {100 * r['volume']:.1f}% | {100 * re['share'] + r['gain']:.1f}% | {r['gain']:.2f} |")
                 summary[f"final|{cid}|full|{a}"] = r

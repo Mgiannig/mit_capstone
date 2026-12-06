@@ -17,6 +17,8 @@ Original: `papers heuristics/RESUMEN_papers_heuristicas.md` en la carpeta del pr
 | **B** | `An_Improvement_of_a_Heuristic_Algorithm_for_3D_Bin-Packing_Problem.pdf` (6 págs.) | Krisadee, S. y Jindaluang, W. (2024). *An Improvement of a Heuristic Algorithm for 3D Bin-Packing Problem*. 28th International Computer Science and Engineering Conference (ICSEC), IEEE. DOI 10.1109/ICSEC62781.2024.10770638. Chiang Mai University. |
 | **C** | `heuristic 3d packing.pdf` (87 págs.) | Zanchetta, R. *3D Bin Packing: A New Heuristic Approach for Real-Case Scenarios*. Tesis de maestría en Data Science and Engineering, Politecnico di Torino, año académico 2024-2025. Director: Prof. Federico Della Croce di Dojola. La página impresa es la del PDF menos 2. |
 
+**Nombres (6-dic-2026).** "Heurístico base" es el heurístico del D3 y "heurístico con mejora" es el que le suma la fase de mejora (destruir y reconstruir). Hasta el 6-dic se llamaban "versión 0" y "versión 2" (`DECISIONES.md` 52); el código y los nombres de archivos conservan `v0` y `v2`.
+
 ---
 
 ## 0. En una página
@@ -301,9 +303,9 @@ Otros resultados:
 
 ---
 
-## 6. Para ubicarse: la versión 0 con estas mismas palabras
+## 6. Para ubicarse: el heurístico base con estas mismas palabras
 
-No es una propuesta. Solo describe la versión 0 con el vocabulario de la tabla de la sección 4, para poder compararla después. Fuente: `claude/v0-logic-and-test-scenarios.md`, sección 1, y `claude/ESTADO.md`, sección 3.
+No es una propuesta. Solo describe el heurístico base con el vocabulario de la tabla de la sección 4, para poder compararlo después. Fuente: `claude/v0-logic-and-test-scenarios.md`, sección 1, y `claude/ESTADO.md`, sección 3.
 
 - **Tipo de método:** constructivo, una pasada, sin fase de mejora.
 - **Unidad que decide:** un tipo de caja por vez (apila el mismo tipo mientras entra).

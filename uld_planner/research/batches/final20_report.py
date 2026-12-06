@@ -17,7 +17,7 @@ criteria of the calibration of Delivery 3 on the 20 flights; N5 detail by flight
 alternative; N6 the same measures on the four calibration flights and on the other 16.
 
 Checks made while building: the four calibration flights carry the numbers of the
-comparison of the four flights; version 0 with full information uses the contours and
+comparison of the four flights; base heuristic with full information uses the contours and
 the volume of the flowers-only runs of 3 December; no run has a violation other than
 the center of gravity tolerance. Boxes that flew and were left out are counted, not
 assumed to be zero.
@@ -136,7 +136,7 @@ def build(partial: bool) -> dict:
                     "payload_left": stats(r["payload_left"] for r in runs) if all(r["payload_left"] is not None for r in runs) else None,
                     "stopped": dict(sorted(Counter(str(r["stopped"]) for r in runs).items())),
                     "criterion3_orders": sum(r["contours"] <= s["equivalent_positions"] + 1 for r in runs),
-                    # against full information, same version (version 2 with the manifest against version 2)
+                    # against full information, same version (heuristic with improvement and manifest against the heuristic with improvement)
                     "orders_more_contours_than_full": sum(r["contours"] > f["full"]["v0" if a == "v0" else "v2"]["contours"] for r in runs),
                     "orders_fewer_contours_than_full": sum(r["contours"] < f["full"]["v0" if a == "v0" else "v2"]["contours"] for r in runs),
                     "gain_minus_full_same_version": st.mean(r["gain"] for r in runs) - f["full"]["v0" if a == "v0" else "v2"]["gain"],
@@ -258,13 +258,13 @@ def table_flights(d, lang):
 
 def table_comparison(d, lang):
     f_ = es if lang == "es" else en
-    head = (["Vuelo", "Sin heurístico (vuelo real): volumen usado", "Versión 0: PAG usadas para lo que voló", "Versión 2: PAG usadas para lo que voló",
-             "Versión 0: cajas extra que entran (media)", "Versión 2: cajas extra que entran (media)", "Versión 0: volumen usado (media)",
-             "Versión 2: volumen usado (media)", "Versión 0: ganancia sobre el vuelo real (puntos, media)", "Versión 2: ganancia sobre el vuelo real (puntos, media)"]
+    head = (["Vuelo", "Sin heurístico (vuelo real): volumen usado", "Heurístico base: PAG usadas para lo que voló", "Heurístico con mejora: PAG usadas para lo que voló",
+             "Heurístico base: cajas extra que entran (media)", "Heurístico con mejora: cajas extra que entran (media)", "Heurístico base: volumen usado (media)",
+             "Heurístico con mejora: volumen usado (media)", "Heurístico base: ganancia sobre el vuelo real (puntos, media)", "Heurístico con mejora: ganancia sobre el vuelo real (puntos, media)"]
             if lang == "es" else
-            ["Flight", "No heuristic (real flight): volume used", "Version 0: contours used by what flew", "Version 2: contours used by what flew",
-             "Version 0: extra boxes that fit (mean)", "Version 2: extra boxes that fit (mean)", "Version 0: volume used (mean)", "Version 2: volume used (mean)",
-             "Version 0: gain over the real flight (points, mean)", "Version 2: gain over the real flight (points, mean)"])
+            ["Flight", "No heuristic (real flight): volume used", "Base heuristic: contours used by what flew", "Heuristic with improvement: contours used by what flew",
+             "Base heuristic: extra boxes that fit (mean)", "Heuristic with improvement: extra boxes that fit (mean)", "Base heuristic: volume used (mean)", "Heuristic with improvement: volume used (mean)",
+             "Base heuristic: gain over the real flight (points, mean)", "Heuristic with improvement: gain over the real flight (points, mean)"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for c, f in d["flights"].items():
         t = f["trucks_summary"]
@@ -278,13 +278,13 @@ def table_comparison(d, lang):
 def table_groups(d, lang):
     f_ = es if lang == "es" else en
     rng = (lambda s, nd=1: f"{f_(s['mean'], nd)} ({f_(s['min'], nd)} a {f_(s['max'], nd)})") if lang == "es" else (lambda s, nd=1: f"{f_(s['mean'], nd)} ({f_(s['min'], nd)} to {f_(s['max'], nd)})")
-    head = (["Grupo", "Vuelos", "Volumen que usó el vuelo real (mínimo a máximo)", "Versión 0: ganancia en puntos, media de los vuelos (mínimo a máximo)",
-             "Versión 2: ganancia en puntos, media de los vuelos (mínimo a máximo)", "Vuelos en que la versión 2 gana más que la versión 0",
-             "Órdenes en que la versión 2 usa menos PAG", "Órdenes en que usa más PAG", "Órdenes en que deja entrar más cajas extra", "Órdenes en total"]
+    head = (["Grupo", "Vuelos", "Volumen que usó el vuelo real (mínimo a máximo)", "Heurístico base: ganancia en puntos, media de los vuelos (mínimo a máximo)",
+             "Heurístico con mejora: ganancia en puntos, media de los vuelos (mínimo a máximo)", "Vuelos en que el heurístico con mejora gana más que el heurístico base",
+             "Órdenes en que el heurístico con mejora usa menos PAG", "Órdenes en que usa más PAG", "Órdenes en que deja entrar más cajas extra", "Órdenes en total"]
             if lang == "es" else
-            ["Group", "Flights", "Volume used by the real flight (smallest to largest)", "Version 0: gain in points, mean of the flights (smallest to largest)",
-             "Version 2: gain in points, mean of the flights (smallest to largest)", "Flights in which version 2 gains more than version 0",
-             "Orders in which version 2 uses fewer contours", "Orders in which it uses more", "Orders in which it lets more extra boxes in", "Orders in all"])
+            ["Group", "Flights", "Volume used by the real flight (smallest to largest)", "Base heuristic: gain in points, mean of the flights (smallest to largest)",
+             "Heuristic with improvement: gain in points, mean of the flights (smallest to largest)", "Flights in which the heuristic with improvement gains more than the base heuristic",
+             "Orders in which the heuristic with improvement uses fewer contours", "Orders in which it uses more", "Orders in which it lets more extra boxes in", "Orders in all"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for g, name_es, name_en in GROUPS:
         x = d["groups"][g]
@@ -298,14 +298,14 @@ def table_groups(d, lang):
 def table_criteria(d, lang):
     f_ = es if lang == "es" else en
     yes = (lambda b: "cumple" if b else "no cumple") if lang == "es" else (lambda b: "pass" if b else "does not pass")
-    head = (["Vuelo", "Criterio 1: k_vol y k_weight entre 0,90 y 1,10", "Criterio 2: carga todo lo que voló", "PAG usadas (versión 0, información completa)",
+    head = (["Vuelo", "Criterio 1: k_vol y k_weight entre 0,90 y 1,10", "Criterio 2: carga todo lo que voló", "PAG usadas (heurístico base, información completa)",
              "Posiciones equivalentes más una", "Criterio 3: no usa más PAG que eso", "Ganancia (puntos)", "Criterio 4: ganancia entre 0 y 15 puntos",
-             "Versión 2 con información completa: PAG usadas", "Ídem: ganancia (puntos)", "Por camiones, versión 0: órdenes que cumplen el criterio 3",
-             "Por camiones, versión 2: órdenes que cumplen el criterio 3"] if lang == "es" else
-            ["Flight", "Criterion 1: k_vol and k_weight between 0.90 and 1.10", "Criterion 2: loads every box that flew", "Contours used (version 0, full information)",
+             "Heurístico con mejora con información completa: PAG usadas", "Ídem: ganancia (puntos)", "Por camiones, heurístico base: órdenes que cumplen el criterio 3",
+             "Por camiones, heurístico con mejora: órdenes que cumplen el criterio 3"] if lang == "es" else
+            ["Flight", "Criterion 1: k_vol and k_weight between 0.90 and 1.10", "Criterion 2: loads every box that flew", "Contours used (base heuristic, full information)",
              "Equivalent positions plus one", "Criterion 3: no more contours than that", "Gain (points)", "Criterion 4: gain between 0 and 15 points",
-             "Version 2 with full information: contours used", "Same: gain (points)", "By trucks, version 0: orders that meet criterion 3",
-             "By trucks, version 2: orders that meet criterion 3"])
+             "Heuristic with improvement with full information: contours used", "Same: gain (points)", "By trucks, base heuristic: orders that meet criterion 3",
+             "By trucks, heuristic with improvement: orders that meet criterion 3"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for c, f in d["flights"].items():
         k, t = f["criteria_full_v0"], f["trucks_summary"]
@@ -333,7 +333,7 @@ def table_detail(d, lang):
         if len(c) == 1:
             return word[next(iter(c))] + (f" en las {d['orders']}" if lang == "es" else f" in the {d['orders']}")
         return ", ".join(f"{word[k]} {'en' if lang == 'es' else 'in'} {n}" for k, n in c.items())
-    names = {"v0": "Versión 0, por camiones", "v2m": "Versión 2 con el manifiesto, por camiones"} if lang == "es" else {"v0": "Version 0, by trucks", "v2m": "Version 2 with the manifest, by trucks"}
+    names = {"v0": "Heurístico base, por camiones", "v2m": "Heurístico con mejora y manifiesto, por camiones"} if lang == "es" else {"v0": "Base heuristic, by trucks", "v2m": "Heuristic with improvement and manifest, by trucks"}
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for c, f in d["flights"].items():
         name = c + (f" ({f['calibration_id']})" if f["calibration_id"] else "")
@@ -366,42 +366,42 @@ def table_claims(d, lang):
                {"space": "space", "payload": "weight", "none left": "no extra boxes left", "None": "no data"}
         return ", ".join(f"{word[k]} {'en' if lang == 'es' else 'in'} {n}" for k, n in c.items())
     rows = [
-        (("Órdenes de llegada corridos, por versión", "Arrival orders run, per version"), lambda x: str(x["orders"])),
-        (("Órdenes en que la versión 0 carga todo lo que voló", "Orders in which version 0 loads every box that flew"),
+        (("Órdenes de llegada corridos, por heurístico", "Arrival orders run, per heuristic"), lambda x: str(x["orders"])),
+        (("Órdenes en que el heurístico base carga todo lo que voló", "Orders in which the base heuristic loads every box that flew"),
          lambda x: f"{x['orders'] - x['orders_with_boxes_left']['v0']} {of} {x['orders']}"),
-        (("Órdenes en que la versión 2 carga todo lo que voló", "Orders in which version 2 loads every box that flew"),
+        (("Órdenes en que el heurístico con mejora carga todo lo que voló", "Orders in which the heuristic with improvement loads every box that flew"),
          lambda x: f"{x['orders'] - x['orders_with_boxes_left']['v2m']} {of} {x['orders']}"),
-        (("Órdenes en que la versión 2 usa más PAG que la versión 0", "Orders in which version 2 uses more contours than version 0"),
+        (("Órdenes en que el heurístico con mejora usa más PAG que el heurístico base", "Orders in which the heuristic with improvement uses more contours than the base heuristic"),
          lambda x: f"{x['orders_v2m_more_contours']} {of} {x['orders']}"),
-        (("Órdenes en que la versión 2 usa menos PAG que la versión 0", "Orders in which version 2 uses fewer contours than version 0"),
+        (("Órdenes en que el heurístico con mejora usa menos PAG que el heurístico base", "Orders in which the heuristic with improvement uses fewer contours than the base heuristic"),
          lambda x: f"{x['orders_v2m_fewer_contours']} {of} {x['orders']}"),
         (("Vuelos en que eso pasa en algún orden", "Flights in which that happens in some order"),
          lambda x: f"{len(x['flights_v2m_fewer_contours_some_order'])} {of} {x['flights']}"),
-        (("Órdenes en que la versión 2 deja entrar más cajas extra que la versión 0", "Orders in which version 2 lets more extra boxes in than version 0"),
+        (("Órdenes en que el heurístico con mejora deja entrar más cajas extra que el heurístico base", "Orders in which the heuristic with improvement lets more extra boxes in than the base heuristic"),
          lambda x: f"{x['orders_v2m_more_extra']} {of} {x['orders']}"),
-        (("Cajas extra de más con la versión 2, por orden: media (mínimo a máximo)", "More extra boxes with version 2, per order: mean (smallest to largest)"),
+        (("Cajas extra de más con el heurístico con mejora, por orden: media (mínimo a máximo)", "More extra boxes with the heuristic with improvement, per order: mean (smallest to largest)"),
          lambda x: mm(x["v2m_extra_difference_orders"], 0)),
-        (("Volumen usado con la versión 0, por vuelo: mínimo a máximo", "Volume used with version 0, per flight: smallest to largest"),
+        (("Volumen usado con el heurístico base, por vuelo: mínimo a máximo", "Volume used with the base heuristic, per flight: smallest to largest"),
          lambda x: span(x["volume_v0"], 1, 100, "%")),
-        (("Volumen usado con la versión 2, por vuelo: mínimo a máximo", "Volume used with version 2, per flight: smallest to largest"),
+        (("Volumen usado con el heurístico con mejora, por vuelo: mínimo a máximo", "Volume used with the heuristic with improvement, per flight: smallest to largest"),
          lambda x: span(x["volume_v2m"], 1, 100, "%")),
-        (("Ganancia de la versión 2 por encima de la versión 0, en puntos, por vuelo: media (mínimo a máximo)",
-          "Gain of version 2 above version 0, in points, per flight: mean (smallest to largest)"), lambda x: mm(x["gain_difference"], 2)),
-        (("Vuelos en que la versión 2 gana más que la versión 0", "Flights in which version 2 gains more than version 0"),
+        (("Ganancia del heurístico con mejora por encima del heurístico base, en puntos, por vuelo: media (mínimo a máximo)",
+          "Gain of the heuristic with improvement above base heuristic, in points, per flight: mean (smallest to largest)"), lambda x: mm(x["gain_difference"], 2)),
+        (("Vuelos en que el heurístico con mejora gana más que el heurístico base", "Flights in which the heuristic with improvement gains more than the base heuristic"),
          lambda x: f"{x['flights_v2m_gains_more']} {of} {x['flights']}"),
-        (("Versión 0 por camiones contra versión 0 con información completa, en puntos, por vuelo: media (mínimo a máximo)",
-          "Version 0 by trucks against version 0 with full information, in points, per flight: mean (smallest to largest)"),
+        (("Heurístico base por camiones contra heurístico base con información completa, en puntos, por vuelo: media (mínimo a máximo)",
+          "Base heuristic by trucks against the base heuristic with full information, in points, per flight: mean (smallest to largest)"),
          lambda x: mm(x["gain_minus_full_same_version"]["v0"], 2)),
-        (("Versión 2 por camiones contra versión 0 con información completa, en puntos, por vuelo: media (mínimo a máximo)",
-          "Version 2 by trucks against version 0 with full information, in points, per flight: mean (smallest to largest)"),
+        (("Heurístico con mejora por camiones contra heurístico base con información completa, en puntos, por vuelo: media (mínimo a máximo)",
+          "Heuristic with improvement by trucks against the base heuristic with full information, in points, per flight: mean (smallest to largest)"),
          lambda x: mm(x["gain_minus_full_v0"]["v2m"], 2)),
-        (("Órdenes en que la versión 0 por camiones usa más PAG que con información completa", "Orders in which version 0 by trucks uses more contours than with full information"),
+        (("Órdenes en que el heurístico base por camiones usa más PAG que con información completa", "Orders in which the base heuristic by trucks uses more contours than with full information"),
          lambda x: f"{x['orders_more_contours_than_full']['v0']} {of} {x['orders']}"),
-        (("Órdenes en que la versión 2 por camiones usa más PAG que la versión 2 con información completa",
-          "Orders in which version 2 by trucks uses more contours than version 2 with full information"),
+        (("Órdenes en que el heurístico con mejora por camiones usa más PAG que el heurístico con mejora con información completa",
+          "Orders in which the heuristic with improvement by trucks uses more contours than the heuristic with improvement with full information"),
          lambda x: f"{x['orders_more_contours_than_full']['v2m']} {of} {x['orders']}"),
-        (("Qué frenó las cajas extra, versión 0", "What stopped the extra boxes, version 0"), lambda x: stopped(x["stopped"]["v0"])),
-        (("Qué frenó las cajas extra, versión 2", "What stopped the extra boxes, version 2"), lambda x: stopped(x["stopped"]["v2m"])),
+        (("Qué frenó las cajas extra, heurístico base", "What stopped the extra boxes, base heuristic"), lambda x: stopped(x["stopped"]["v0"])),
+        (("Qué frenó las cajas extra, heurístico con mejora", "What stopped the extra boxes, heuristic with improvement"), lambda x: stopped(x["stopped"]["v2m"])),
     ]
     head = [("Medida" if lang == "es" else "Measure")] + [c[1] if lang == "es" else c[2] for c in cols]
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
@@ -428,19 +428,19 @@ def check(d) -> list:
             assert all(abs(f["full"][a][k] - o["full"][a][k]) < 1e-9 for k in ("contours", "extra", "volume", "gain")), (c, a)
     notes.append(f"The four calibration flights (F01, F02, F09, F11) carry the numbers of the comparison of the four flights (comparacion_final.json): {n} orders compared, "
                  "same contours, extra boxes, volume and gain. final20.py check also runs 17 of those runs again from the inputs of the 20 flights, with the same result.")
-    # An independent run of 3 December (research/blueberries/real_flights_20.py, version 0, no pallets): same contours and same volume.
+    # An independent run of 3 December (research/blueberries/real_flights_20.py, base heuristic, no pallets): same contours and same volume.
     rec = f20.records()
     alone = {f["id"]: f for f in json.loads((PKG / "research" / "blueberries" / "resumen_20.json").read_text(encoding="utf8"))["flights"]}
     for c, f in d["flights"].items():
         assert f["full"]["v0"]["contours"] == alone[c]["flowers_alone_contours"], c
         assert rec[(c, "full", None, "v0")]["volume_share"] == alone[c]["flowers_alone_volume"] == round(f["real_volume"], 4), c
-    notes.append("With full information, version 0 uses in every one of the 20 flights the contours and the volume of the flowers-only runs of 3 December "
+    notes.append("With full information, base heuristic uses in every one of the 20 flights the contours and the volume of the flowers-only runs of 3 December "
                  "(research/blueberries/resumen_20.json), made with another script.")
     notes.append("No run has a violation other than the center of gravity tolerance (asserted for every run).")
     g = d["groups"]["all"]
-    notes.append(f"Runs by trucks: {d['runs']['by_trucks_v0']} of version 0 and {d['runs']['by_trucks_v2m']} of version 2 with the manifest ({d['orders']} arrival orders in each of "
-                 f"the 20 flights); with full information, {d['runs']['full']}. Orders in which boxes that flew were left out: version 0 {g['orders_with_boxes_left']['v0']}, "
-                 f"version 2 with the manifest {g['orders_with_boxes_left']['v2m']}.")
+    notes.append(f"Runs by trucks: {d['runs']['by_trucks_v0']} of the base heuristic and {d['runs']['by_trucks_v2m']} of the heuristic with improvement and manifest ({d['orders']} arrival orders in each of "
+                 f"the 20 flights); with full information, {d['runs']['full']}. Orders in which boxes that flew were left out: base heuristic {g['orders_with_boxes_left']['v0']}, "
+                 f"heuristic with improvement and manifest {g['orders_with_boxes_left']['v2m']}.")
     return notes
 
 
@@ -466,7 +466,7 @@ def main(argv=None) -> int:
         + "\n\n## N6. Lo que se dijo con cuatro vuelos, en los otros 16\n\n" + table_claims(d, "es") + "\n", encoding="utf8")
     (HERE / f"resultados_final_20{tag}.md").write_text(
         "# The comparison of the final deliverable on the 20 candidate flights of Delivery 3\n\nGenerated by `research/batches/final20_report.py`. One truck per "
-        f"postharvest site, {d['orders']} arrival orders per flight. Version 2 is version 2 with the manifest. Preliminary results; the extra boxes measure room "
+        f"postharvest site, {d['orders']} arrival orders per flight. Heuristic with improvement is the heuristic with improvement and manifest. Preliminary results; the extra boxes measure room "
         "left under the assumptions of the model, not savings.\n\n## Checks\n\n" + "\n".join(f"- {n}" for n in notes)
         + "\n\n## 1. The 20 flights\n\n" + table_flights(d, "en") + "\n\n## 2. Comparison\n\n" + table_comparison(d, "en")
         + "\n\n## 3. Summary by group of flights\n\n" + table_groups(d, "en") + "\n\n## 4. The criteria of the calibration of Delivery 3 on the 20 flights\n\n"

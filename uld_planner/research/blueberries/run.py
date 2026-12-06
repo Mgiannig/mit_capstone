@@ -1,4 +1,4 @@
-"""Blueberry scenarios of Delivery 3 with version 0 and with version 2, full information.
+"""Blueberry scenarios of Delivery 3 with the base heuristic and with the heuristic with improvement, full information.
 
 The scenarios are those of section 5.4 of Delivery 3: flowers only, and blueberries at 5%,
 10%, 20% and 30% of the chargeable weight of the aircraft, in two build modes of the
@@ -10,17 +10,17 @@ team's workbook ``sets_prueba_heuristico_v1.xlsx``:
 
 10%, 20% and 30% are read from the workbook. 5% is derived from it with the workbook's
 own formulas, as in Delivery 3 (``scripts/d3_scenario_5pct.py``). Nothing is changed in
-the scenarios. Only the builder changes: ``columns.build`` (version 0) or
-``rebuild.build_v2`` (version 2 with full information: one batch with everything).
+the scenarios. Only the builder changes: ``columns.build`` (base heuristic) or
+``rebuild.build_v2`` (heuristic with improvement with full information: one batch with everything).
 
 Every scenario is run with three payloads: the workbook's (52,480 kg), 53,000 kg (the
 variant already run for Delivery 3) and no payload limit (``space``), which shows what
 the space alone would take. The last one is a diagnostic, not a loading plan: it tells
 whether weight or space stops each builder.
 
-Checks made in every run: version 2 without its improvement phase builds the plan of
-version 0 box by box; version 2 loads the same blueberry pallets as version 0, leaves
-them where version 0 put them, and loads at least the same full box equivalents of
+Checks made in every run: heuristic with improvement without its improvement phase builds the plan of
+base heuristic box by box; heuristic with improvement loads the same blueberry pallets as the base heuristic, leaves
+them where the base heuristic put them, and loads at least the same full box equivalents of
 flowers; no flower box stands on a pallet or above it.
 
 Usage (from uld_planner/):
@@ -177,7 +177,7 @@ def run(ids: List[str], payloads: List[str], out: Path) -> dict:
             t0 = time.perf_counter()
             plan2, m2, rep = build(sc, "v2", payload)
             s2 = time.perf_counter() - t0
-            assert same, (sid, label, "version 2 without improvement differs from version 0")
+            assert same, (sid, label, "heuristic with improvement without improvement differs from the base heuristic")
             assert m2["blueberry_pallets_loaded"] == m0["blueberry_pallets_loaded"], (sid, label)
             assert m2["fbe_loaded"] >= m0["fbe_loaded"] - 1e-6, (sid, label)
             same_pallets = pallets(plan2) == pallets(plan0)

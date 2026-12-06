@@ -672,8 +672,8 @@
  },
  "seconds_v2_max": 23.28,
  "checks": [
-  "In the 20 flights the flowers alone fit with version 0. For version 0 (two pallets per contour, one per contour and exclusive contours) the numbers of pallets that fit run from 0 to the maximum without gaps. Version 2 fits at least as many pallets as version 0, and the three numbers after its maximum do not fit (or the limit of 44 pallets is reached).",
-  "The four calibration flights give the same maxima as research/blueberries/resultados_vuelos.json (version 0, version 2 and exclusive contours).",
+  "In the 20 flights the flowers alone fit with the base heuristic. For base heuristic (two pallets per contour, one per contour and exclusive contours) the numbers of pallets that fit run from 0 to the maximum without gaps. Heuristic with improvement fits at least as many pallets as the base heuristic, and the three numbers after its maximum do not fit (or the limit of 44 pallets is reached).",
+  "The four calibration flights give the same maxima as research/blueberries/resultados_vuelos.json (base heuristic, heuristic with improvement and exclusive contours).",
   "In the 2368 runs: no flower box stands on a pallet or above it; the gross weight stays within the payload of the 22 positions; the only thing the validator flags is the center of gravity tolerance."
  ]
 }

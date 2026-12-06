@@ -1,4 +1,4 @@
-"""Design check around version 2. It is not part of the proposal: it is an alternative that
+"""Design check around heuristic with improvement. It is not part of the proposal: it is an alternative that
 was tried, kept out of ``packing/rebuild.py`` so that the module stays as documented.
 
 ``BestImprovement``: instead of accepting the first rebuild that improves the plan (first
@@ -26,7 +26,7 @@ import run as R  # noqa: E402
 
 
 class BestImprovement(rb.Planner):
-    """Version 2 with best improvement: same rules, neighborhoods and acceptance."""
+    """Heuristic with improvement with best improvement: same rules, neighborhoods and acceptance."""
 
     def add_batch(self, demand: Dict[str, int], types: Optional[Dict[str, BoxType]] = None, final: bool = False) -> Plan:
         t0 = time.perf_counter()

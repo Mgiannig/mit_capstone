@@ -1737,9 +1737,9 @@
  },
  "checks": [
   "The four calibration flights (F01, F02, F09, F11) carry the numbers of the comparison of the four flights (comparacion_final.json): 240 orders compared, same contours, extra boxes, volume and gain. final20.py check also runs 17 of those runs again from the inputs of the 20 flights, with the same result.",
-  "With full information, version 0 uses in every one of the 20 flights the contours and the volume of the flowers-only runs of 3 December (research/blueberries/resumen_20.json), made with another script.",
+  "With full information, base heuristic uses in every one of the 20 flights the contours and the volume of the flowers-only runs of 3 December (research/blueberries/resumen_20.json), made with another script.",
   "No run has a violation other than the center of gravity tolerance (asserted for every run).",
-  "Runs by trucks: 600 of version 0 and 600 of version 2 with the manifest (30 arrival orders in each of the 20 flights); with full information, 40. Orders in which boxes that flew were left out: version 0 0, version 2 with the manifest 0."
+  "Runs by trucks: 600 of the base heuristic and 600 of the heuristic with improvement and manifest (30 arrival orders in each of the 20 flights); with full information, 40. Orders in which boxes that flew were left out: base heuristic 0, heuristic with improvement and manifest 0."
  ],
  "flights": {
   "F01": {

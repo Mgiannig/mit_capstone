@@ -1,0 +1,50 @@
+[
+ {
+  "mode": "v0full",
+  "flight": "C1",
+  "boxes": 4255,
+  "contours_code": 21,
+  "contours_indep": 21,
+  "mismatched": [],
+  "worst_cm": 0.0,
+  "unplaced_code": {},
+  "unplaced_indep": {},
+  "sec_indep": 0.02
+ },
+ {
+  "mode": "v0full",
+  "flight": "C2",
+  "boxes": 5363,
+  "contours_code": 20,
+  "contours_indep": 20,
+  "mismatched": [],
+  "worst_cm": 1e-06,
+  "unplaced_code": {},
+  "unplaced_indep": {},
+  "sec_indep": 0.03
+ },
+ {
+  "mode": "v0full",
+  "flight": "C3",
+  "boxes": 4285,
+  "contours_code": 19,
+  "contours_indep": 19,
+  "mismatched": [],
+  "worst_cm": 1.4e-05,
+  "unplaced_code": {},
+  "unplaced_indep": {},
+  "sec_indep": 0.02
+ },
+ {
+  "mode": "v0full",
+  "flight": "C4",
+  "boxes": 4692,
+  "contours_code": 19,
+  "contours_indep": 19,
+  "mismatched": [],
+  "worst_cm": 9e-06,
+  "unplaced_code": {},
+  "unplaced_indep": {},
+  "sec_indep": 0.03
+ }
+]

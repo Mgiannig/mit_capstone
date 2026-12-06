@@ -4,11 +4,11 @@ Same question and rules as ``real_flights.py``, on the 20 flights prepared by
 ``flights20.py``: with every flower box of the flight on board, how many full blueberry
 pallets fit as well? For each flight:
 
-* ``v0``: version 0, mixed contours with up to two pallets, 0 to 44 pallets.
+* ``v0``: base heuristic, mixed contours with up to two pallets, 0 to 44 pallets.
 * ``v0c1``: the same with one pallet per contour, 0 to 22 pallets (sensitivity).
-* ``v0x``: version 0 with exclusive contours, 0 to 44 pallets (reference).
-* ``v2``: version 2 with full information, mixed contours with up to two pallets: without
-  pallets, with the maximum of version 0, and upward until three numbers in a row do
+* ``v0x``: base heuristic with exclusive contours, 0 to 44 pallets (reference).
+* ``v2``: heuristic with improvement with full information, mixed contours with up to two pallets: without
+  pallets, with the maximum of the base heuristic, and upward until three numbers in a row do
   not fit.
 
 Usage (from uld_planner/):
@@ -38,7 +38,7 @@ def flight_runs(cid: str) -> list:
     runs += [rf.one(cid, n, "v0x") for n in range(rf.MAX_PALLETS + 1)]
     feasible = [r["pallets"] for r in runs if r["algorithm"] == "v0" and r["feasible"]]
     runs.append(rf.one(cid, 0, "v2"))
-    if feasible:                       # the flowers alone fit with version 0
+    if feasible:                       # the flowers alone fit with the base heuristic
         best0 = max(feasible)
         if best0:
             runs.append(rf.one(cid, best0, "v2"))

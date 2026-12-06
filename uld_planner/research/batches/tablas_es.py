@@ -52,9 +52,9 @@ def tabla(head, rows) -> str:
 
 def main() -> int:
     tr = rp.load("resultados_trucks*.json")
-    for k, v in rp.load("resultados_manifest*.json").items():   # versión 2 con el manifiesto, mismos órdenes
+    for k, v in rp.load("resultados_manifest*.json").items():   # heurístico con mejora y manifiesto, mismos órdenes
         tr[k]["v2m"] = v["v2m"]
-    ALG = {"v0": "versión 0", "v2": "versión 2", "v2m": "versión 2 con el manifiesto"}
+    ALG = {"v0": "heurístico base", "v2": "heurístico con mejora", "v2m": "heurístico con mejora y manifiesto"}
 
     def algs(ks):
         return [a for a in ALG if ks and all(a in tr[k] for k in ks)]
@@ -80,14 +80,14 @@ def main() -> int:
         rows = []
         for cid in FLIGHTS:
             f, ks = tr[f"{cid}|full"], keys(cid, s)
-            rows.append([cid, "Información completa, versión 0", f["v0"]["contours"], f["v0"]["extra_loaded"], f["v0"]["cg_outside"], ""])
+            rows.append([cid, "Información completa, heurístico base", f["v0"]["contours"], f["v0"]["extra_loaded"], f["v0"]["cg_outside"], ""])
             for a in algs(ks):
                 lab = ALG[a]
                 r = [tr[k][a] for k in ks]
                 assert all(x["loaded"] == x["boxes"] for x in r)
                 rows.append([cid, f"Por camiones, {lab} ({len(r)} órdenes)", reparto_pag(x["contours"] for x in r), rango(x["extra_loaded"] for x in r),
                              es(st.mean(x["cg_outside"] for x in r), 2), max(x["open_between_trucks"] for x in r)])
-            rows.append([cid, "Información completa, versión 2", f["v2"]["contours"], f["v2"]["extra_loaded"], f["v2"]["cg_outside"], ""])
+            rows.append([cid, "Información completa, heurístico con mejora", f["v2"]["contours"], f["v2"]["extra_loaded"], f["v2"]["cg_outside"], ""])
         T[name] = tabla(["Vuelo", "Llegada y algoritmo", "PAG usadas", "Cajas extra que todavía entran", "PAG fuera de centro de gravedad (media)",
                          "PAG abiertas entre camiones (máximo)"], rows)
 
@@ -111,7 +111,7 @@ def main() -> int:
     T["T4m"] = apareada("v2m", "v2", ("one", "two"))
     T["T4m0"] = apareada("v2m", "v0", ("one", "two"))
 
-    # T3m: dos camiones por poscosecha, los órdenes en que también se corrió la versión 2 con el manifiesto
+    # T3m: dos camiones por poscosecha, los órdenes en que también se corrió el heurístico con mejora y manifiesto
     rows = []
     for cid in FLIGHTS:
         ks = [k for k in keys(cid, "two") if "v2m" in tr[k]]
@@ -139,13 +139,13 @@ def main() -> int:
             r = [tr[k][a] for k in keys(cid, s)]
             row.append(f"{sum(1 for x in r if x['contours'] <= lim)} de {len(r)}")
         rows.append(row)
-    T["T5"] = tabla(["Vuelo", "Posiciones equivalentes del vuelo real", "Límite (más una)", "Información completa, versión 0", "Información completa, versión 2"]
+    T["T5"] = tabla(["Vuelo", "Posiciones equivalentes del vuelo real", "Límite (más una)", "Información completa, heurístico base", "Información completa, heurístico con mejora"]
                     + [f"Por camiones, {ALG[a]}, {'uno' if s == 'one' else 'dos'} por poscosecha" for s, a in cols], rows)
 
     # T6: seguir el plan del manifiesto, sin límite
     rows = []
     for cid in FLIGHTS:
-        for a, lab in (("v0", "versión 0"), ("v2", "versión 2")):
+        for a, lab in (("v0", "heurístico base"), ("v2", "heurístico con mejora")):
             for s in ("one", "two"):
                 ks = [k for k in fo if k.startswith(f"{cid}|{a}|{s}|")]
                 rows.append([cid, lab, fo[f"{cid}|{a}|plan"]["contours"], REPARTO[s], len(ks), rango(fo[k]["none"]["in_progress_max"] for k in ks),
@@ -156,7 +156,7 @@ def main() -> int:
     # T7: seguir el plan con un límite de PAG en curso (un camión por poscosecha)
     rows = []
     for cid in FLIGHTS:
-        for a, lab in (("v0", "versión 0"), ("v2", "versión 2")):
+        for a, lab in (("v0", "heurístico base"), ("v2", "heurístico con mejora")):
             ks = [k for k in fo if k.startswith(f"{cid}|{a}|one|")]
             row = [cid, lab]
             for lim in ("none", "8", "6", "4", "3"):
@@ -224,7 +224,7 @@ def main() -> int:
                          f"{es(a['evaluations'])} / {es(b['evaluations'])}", f"{es(a['seconds'], 1)} / {es(b['seconds'], 1)}", "sí" if r["same_score"] else "no"])
         T["T12"] = tabla(["Corrida", "PAG usadas", "Cajas extra cargadas", "PAG fuera de centro de gravedad", "Reconstrucciones probadas", "Segundos", "Mismo puntaje final"], rows)
 
-    # TF y TFc: la comparación de la entrega final (sin heurístico, versión 0, versión 2)
+    # TF y TFc: la comparación de la entrega final (sin heurístico, heurístico base, heurístico con mejora)
     fc = rp.final_comparison(tr)
     if fc:
         def pct(x, d=1):
@@ -246,12 +246,12 @@ def main() -> int:
             sin_dato = f"sin dato ({re['positions']} posiciones; {es(re['equivalent_positions'], 2)} equivalentes por peso)"
             rows.append([cid, "Sin heurístico (vuelo real)", sin_dato, "0", es(re["boxes"]), pct(re["volume"]), pct(re["share"]), "0"])
             cortas.append([cid, "Sin heurístico (vuelo real)", "sin dato", "0", pct(re["volume"]), "0"])
-            for a, lab in (("v0", "Versión 0 (heurístico del D3), por camiones"), ("v2", "Versión 2 sin el manifiesto, por camiones"),
-                           ("v2m", "Versión 2 con el manifiesto, por camiones")):
+            for a, lab in (("v0", "Heurístico base (el del D3), por camiones"), ("v2", "Heurístico con mejora sin el manifiesto, por camiones"),
+                           ("v2m", "Heurístico con mejora y manifiesto, por camiones")):
                 rows.append(fila(cid, lab, f["trucks"][a], re["share"]))
-            cortas.append(fila(cid, "Versión 0 (heurístico del D3)", f["trucks"]["v0"], re["share"], corta=True))
-            cortas.append(fila(cid, "Versión 2", f["trucks"]["v2m"], re["share"], corta=True))
-            for a, lab in (("v0", "Referencia: versión 0 con información completa (resultado del D3)"), ("v2", "Referencia: versión 2 con información completa")):
+            cortas.append(fila(cid, "Heurístico base (el del D3)", f["trucks"]["v0"], re["share"], corta=True))
+            cortas.append(fila(cid, "Heurístico con mejora", f["trucks"]["v2m"], re["share"], corta=True))
+            for a, lab in (("v0", "Referencia: heurístico base con información completa (resultado del D3)"), ("v2", "Referencia: heurístico con mejora con información completa")):
                 r = f["full"][a]
                 rows.append([cid, lab, r["contours"], es(r["extra"]), es(re["boxes"] + r["extra"]), pct(r["volume"]), pct(re["share"] + r["gain"] / 100), es(r["gain"], 1)])
         T["TF"] = tabla(["Vuelo", "Alternativa", "PAG usadas para lo que voló", "Cajas extra que todavía entran", "Cajas en las 22 posiciones",

@@ -2,7 +2,7 @@
 
 ## T1. PAG combinadas, payload del D3 (52.480 kg)
 
-| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, versión 0 | FE de flor, versión 2 | Carga de cubierta principal, % de la meta CHW, versión 0 | Ídem, versión 2 | PAG fuera de la tolerancia de centro de gravedad, versión 0 | Ídem, versión 2 | Qué frena la carga |
+| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, heurístico base | FE de flor, heurístico con mejora | Carga de cubierta principal, % de la meta CHW, heurístico base | Ídem, heurístico con mejora | PAG fuera de la tolerancia de centro de gravedad, heurístico base | Ídem, heurístico con mejora | Qué frena la carga |
 |---|---|---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 0 | 0 | 2.570,6 | 2.570,6 | 98,2% | 98,2% | 1 | 0 | peso |
 | 5% | 8 | 4 | 2.343,1 | 2.343,2 | 96,6% | 96,6% | 1 | 0 | peso |
@@ -12,7 +12,7 @@
 
 ## T2. PAG combinadas, payload de 53.000 kg
 
-| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, versión 0 | FE de flor, versión 2 | Carga de cubierta principal, % de la meta CHW, versión 0 | Ídem, versión 2 | PAG fuera de la tolerancia de centro de gravedad, versión 0 | Ídem, versión 2 | Qué frena la carga |
+| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, heurístico base | FE de flor, heurístico con mejora | Carga de cubierta principal, % de la meta CHW, heurístico base | Ídem, heurístico con mejora | PAG fuera de la tolerancia de centro de gravedad, heurístico base | Ídem, heurístico con mejora | Qué frena la carga |
 |---|---|---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 0 | 0 | 2.606,9 | 2.606,9 | 99,6% | 99,6% | 1 | 0 | peso |
 | 5% | 8 | 4 | 2.379,4 | 2.379,4 | 98,0% | 98,0% | 1 | 0 | peso |
@@ -22,7 +22,7 @@
 
 ## T3. PAG combinadas, payload del D3: la última PAG en uso
 
-| Arándano (% del CHW del avión) | PAG en uso | Última PAG en uso | Cajas en la última PAG, versión 0 | Carga de la última PAG (m³), versión 0 | Cajas en la última PAG, versión 2 | Carga de la última PAG (m³), versión 2 | Carga mediana de una PAG (m³), versión 0 |
+| Arándano (% del CHW del avión) | PAG en uso | Última PAG en uso | Cajas en la última PAG, heurístico base | Carga de la última PAG (m³), heurístico base | Cajas en la última PAG, heurístico con mejora | Carga de la última PAG (m³), heurístico con mejora | Carga mediana de una PAG (m³), heurístico base |
 |---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 22 | PAG22 | 161 | 4,72 | 137 | 3,85 | 12,60 |
 | 5% | 22 | PAG22 | 169 | 5,64 | 137 | 4,53 | 12,60 |
@@ -32,7 +32,7 @@
 
 ## T4. PAG combinadas, sin tope de peso (diagnóstico)
 
-| Arándano (% del CHW del avión) | FE de flor, versión 0 | FE de flor, versión 2 | Diferencia (FE) | Diferencia (%) | Volumen usado, versión 0 | Volumen usado, versión 2 | Peso bruto del avión (kg), versión 0 | Ídem, versión 2 | Flor ofrecida que quedó sin cargar con la versión 2 (cajas por tipo) |
+| Arándano (% del CHW del avión) | FE de flor, heurístico base | FE de flor, heurístico con mejora | Diferencia (FE) | Diferencia (%) | Volumen usado, heurístico base | Volumen usado, heurístico con mejora | Peso bruto del avión (kg), heurístico base | Ídem, heurístico con mejora | Flor ofrecida que quedó sin cargar con el heurístico con mejora (cajas por tipo) |
 |---|---|---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 2.645,9 | 2.664,7 | 18,8 | 0,71% | 93,1% | 93,7% | 53.558 | 53.829 | Q 1.280, O 13 |
 | 5% | 2.409,5 | 2.426,9 | 17,4 | 0,72% | 89,3% | 89,9% | 53.431 | 53.680 | Q 1.280, O 11 |
@@ -42,7 +42,7 @@
 
 ## T5. PAG combinadas, corrida de control con otros dos payloads
 
-| Payload (kg) | Arándano (% del CHW del avión) | FE de flor, versión 0 | FE de flor, versión 2 | Diferencia (FE) | Qué frena la carga | PAG fuera de la tolerancia de centro de gravedad, versión 0 | Ídem, versión 2 |
+| Payload (kg) | Arándano (% del CHW del avión) | FE de flor, heurístico base | FE de flor, heurístico con mejora | Diferencia (FE) | Qué frena la carga | PAG fuera de la tolerancia de centro de gravedad, heurístico base | Ídem, heurístico con mejora |
 |---|---|---|---|---|---|---|---|
 | 53.977 | 0% (solo flor) | 2.645,9 | 2.664,7 | 18,8 | espacio | 0 | 0 |
 | 53.977 | 5% | 2.409,5 | 2.426,9 | 17,4 | espacio | 0 | 0 |
@@ -57,7 +57,7 @@
 
 ## T6. PAG exclusivas, payload del D3 (52.480 kg)
 
-| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, versión 0 | FE de flor, versión 2 | Carga de cubierta principal, % de la meta CHW, versión 0 | Ídem, versión 2 | PAG fuera de la tolerancia de centro de gravedad, versión 0 | Ídem, versión 2 | Qué frena la carga |
+| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, heurístico base | FE de flor, heurístico con mejora | Carga de cubierta principal, % de la meta CHW, heurístico base | Ídem, heurístico con mejora | PAG fuera de la tolerancia de centro de gravedad, heurístico base | Ídem, heurístico con mejora | Qué frena la carga |
 |---|---|---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 0 | 0 | 2.570,6 | 2.570,6 | 98,2% | 98,2% | 1 | 0 | peso |
 | 5% | 8 | 4 | 2.165,6 | 2.180,0 | 89,8% | 90,4% | 1 | 1 | espacio |
@@ -67,7 +67,7 @@
 
 ## T7. Tiempos y fase de mejora, payload del D3
 
-| Escenario | Segundos, versión 0 | Segundos, versión 2 | Reconstrucciones probadas | Cambios aceptados | PAG con cada regla al final (r_0 / r_1 / r_2) |
+| Escenario | Segundos, heurístico base | Segundos, heurístico con mejora | Reconstrucciones probadas | Cambios aceptados | PAG con cada regla al final (r_0 / r_1 / r_2) |
 |---|---|---|---|---|---|
 | 0% solo flor | 0,1 | 8,1 | 138 | 11 | 16 / 0 / 6 |
 | 5% combinadas | 0,1 | 11,6 | 221 | 2 | 0 / 22 / 0 |

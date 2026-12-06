@@ -12,14 +12,14 @@ for each one: with all the flowers that flew on board (run R1 of the calibration
   are placed first, in the first contours.
 * A number of pallets n is feasible when the n pallets and every flower box of the
   flight are loaded, within the payload of the 22 positions of the calibration.
-* Builders: version 0 (``columns.build``) and version 2 with full information
+* Builders: base heuristic (``columns.build``) and heuristic with improvement with full information
   (``rebuild.build_v2``, one batch with everything).
 
-Version 0 is run for every n from 0 to 44 (two pallets in each of the 22 contours).
-Version 2 is run for n = 0, for the largest n feasible with version 0, and upward from
+Base heuristic is run for every n from 0 to 44 (two pallets in each of the 22 contours).
+Heuristic with improvement is run for n = 0, for the largest n feasible with the base heuristic, and upward from
 there until three numbers in a row are not feasible.
 
-As a reference, version 0 is also run with exclusive contours (``v0x``: a contour holds
+As a reference, base heuristic is also run with exclusive contours (``v0x``: a contour holds
 pallets or flowers, as in the exclusive mode of Delivery 3), for every n from 0 to 44.
 
 Usage (from uld_planner/):
@@ -49,7 +49,7 @@ OUT = HERE / "resultados_vuelos.json"
 CG = "center of gravity outside the tolerance"
 CHW_AIRCRAFT_KG = 64707.0   # chargeable weight target of the aircraft (scripts/calibration.py)
 MAX_PALLETS = 44
-STOP_AFTER = 3              # version 2: numbers in a row that are not feasible before stopping
+STOP_AFTER = 3              # heuristic with improvement: numbers in a row that are not feasible before stopping
 
 
 def _load(name: str, path: Path):
@@ -84,7 +84,7 @@ def build(cid: str, n: int, algorithm: str):
         types[PALLET.id] = PALLET
         dem[PALLET.id] = n
     t0 = time.perf_counter()
-    if algorithm in ("v0", "v0x", "v0c1"):   # v0c1: version 0 with one pallet per contour (sensitivity)
+    if algorithm in ("v0", "v0x", "v0c1"):   # v0c1: base heuristic with one pallet per contour (sensitivity)
         r = rules(n, exclusive=algorithm == "v0x", core=1 if algorithm == "v0c1" else 0)
         plan, report = columns.build(types, dem, r, bt.slots(), payload_kg=payload), None
     else:

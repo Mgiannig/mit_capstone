@@ -1329,11 +1329,11 @@
   "v2m_last": 110
  },
  "checks": [
-  "Version 0: 19080 runs (1740 cases: every position of the blueberry truck and 30 arrival orders of the flower trucks, with 1 to the full information maximum plus one pallets; and the flowers alone). In every case the numbers of pallets that fit run from 1 to the largest, with no gaps, and one pallet more than the full information maximum does not fit.",
-  "Without pallets, version 0 truck by truck is the run of research/batches (contours in use equal resultados_final.json; every flower box loaded).",
+  "Base heuristic: 19080 runs (1740 cases: every position of the blueberry truck and 30 arrival orders of the flower trucks, with 1 to the full information maximum plus one pallets; and the flowers alone). In every case the numbers of pallets that fit run from 1 to the largest, with no gaps, and one pallet more than the full information maximum does not fit.",
+  "Without pallets, base heuristic truck by truck is the run of research/batches (contours in use equal resultados_final.json; every flower box loaded).",
   "With the blueberry truck before every flower truck (position 0) the runs equal those of real_flights_trucks.py (450 runs compared with resultados_camiones.json: same result, same flower boxes left, same contours in use).",
   "In every run: no flower box stands on a pallet or above it; at most two pallets per contour, at least 25 cm from the edges of the base; the gross weight stays within the payload of the 22 positions; the pallets loaded never exceed two per contour that was empty when the blueberry truck arrived (asserted in the runs).",
-  "Version 2 with the manifest, positions drawn: 150 runs, 10 cases per flight. In every case the largest number that fits was found by going up or down from the largest of version 0: it fits, one more does not, and every smaller number that was run fits. The number that fits in the 10 cases was run in the 10 cases.",
-  "Version 2 with the manifest, blueberry truck last: 110 runs, 10 cases per flight. In every case the largest number that fits was found by going up or down from the largest of version 0: it fits, one more does not, and every smaller number that was run fits. The number that fits in the 10 cases was run in the 10 cases."
+  "Heuristic with improvement and manifest, positions drawn: 150 runs, 10 cases per flight. In every case the largest number that fits was found by going up or down from the largest of the base heuristic: it fits, one more does not, and every smaller number that was run fits. The number that fits in the 10 cases was run in the 10 cases.",
+  "Heuristic with improvement and manifest, blueberry truck last: 110 runs, 10 cases per flight. In every case the largest number that fits was found by going up or down from the largest of the base heuristic: it fits, one more does not, and every smaller number that was run fits. The number that fits in the 10 cases was run in the 10 cases."
  ]
 }

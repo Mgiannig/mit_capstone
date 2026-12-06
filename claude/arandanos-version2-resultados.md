@@ -1,24 +1,26 @@
-# Arándanos con la versión 2: los escenarios del D3 con información completa
+# Arándanos con el heurístico con mejora: los escenarios del D3 con información completa
 
 Corrido el 1-dic-2026. Original: `claude/arandanos-version2-resultados.md` en la carpeta del proyecto. Copia: doc `claude/arandanos-version2-resultados.md` del Project.
 
-**Qué es.** Los escenarios de arándanos de la sección 5.4 del D3, corridos de nuevo con la versión 2 del heurístico e información completa, al lado de la versión 0 (el heurístico del D3). Lo pidió Mariano el 1-dic (`DECISIONES.md` 35). El caso principal son las PAG combinadas, con los arándanos en el centro de la PAG, que es el modo que se va a usar (`DECISIONES.md` 36).
+**Qué es.** Los escenarios de arándanos de la sección 5.4 del D3, corridos de nuevo con el heurístico con mejora e información completa, al lado del heurístico base (el del D3). Lo pidió Mariano el 1-dic (`DECISIONES.md` 35). El caso principal son las PAG combinadas, con los arándanos en el centro de la PAG, que es el modo que se va a usar (`DECISIONES.md` 36).
 
 **De dónde sale cada número.** De `uld_planner/research/blueberries/resultados.json`, que escribe `run.py`. Las tablas las arma `report.py` (quedan en `tablas_es.md`) y los números del texto están en `resumen.json`. Cómo repetirlo: sección 9. Son resultados preliminares sobre las cajas supuestas del set de prueba; no son ahorros.
 
 **Vocabulario.** FE = full box equivalents. CHW = chargeable weight. Payload = peso bruto que puede llevar el avión. "PAG combinada" es el modo "mixed" del D3 y "NUC" del set de prueba. "PAG exclusiva" es el modo "exclusive" del D3 y "SEG" del set de prueba.
 
+**Nombres (6-dic-2026).** "Heurístico base" es el heurístico del D3 y "heurístico con mejora" es el que le suma la fase de mejora (destruir y reconstruir). Hasta el 6-dic se llamaban "versión 0" y "versión 2" (`DECISIONES.md` 52); el código y los nombres de archivos conservan `v0` y `v2`.
+
 ## 0. Resumen
 
-1. **Qué se corrió.** Nueve escenarios: flor sola, y arándano al 5, 10, 20 y 30% del CHW del avión, en PAG combinadas y en PAG exclusivas. Cada uno con la versión 0 y con la versión 2, y con tres payloads: 52.480 kg (el del D3), 53.000 kg y sin tope de peso. Son 54 corridas, más una corrida de control de 20 con otros dos payloads. Los escenarios no se tocaron: solo cambia el heurístico.
+1. **Qué se corrió.** Nueve escenarios: flor sola, y arándano al 5, 10, 20 y 30% del CHW del avión, en PAG combinadas y en PAG exclusivas. Cada uno con el heurístico base y con el heurístico con mejora, y con tres payloads: 52.480 kg (el del D3), 53.000 kg y sin tope de peso. Son 54 corridas, más una corrida de control de 20 con otros dos payloads. Los escenarios no se tocaron: solo cambia el heurístico.
 2. **El modo combinado del código es el que describió Mariano.** Hasta dos pallets de arándano en el centro de la PAG, a 25 cm o más de los bordes de la base, con flor alrededor y nada encima de los pallets (1.2).
-3. **Antes de comparar, la versión 0 reproduce el D3:** 243 campos comparados contra los archivos de salida del D3, 0 diferencias (sección 2).
-4. **Resultado principal: con PAG combinadas, la versión 2 carga la misma flor que la versión 0.** Con el payload del D3 la diferencia es de 0,1 FE o menos en cada escenario (tabla 1). Con 53.000 kg pasa lo mismo (tabla 2).
-5. **El motivo es el peso.** En estos escenarios, con PAG combinadas, lo que frena la carga es el payload y no el espacio: el avión llega al tope de peso con las dos versiones. La versión 2 acomoda mejor las cajas, pero no quedan kilos para usar (sección 4).
-6. **Lo que sí cambia es el balance.** Con el payload del D3, la versión 0 deja una PAG fuera de la tolerancia de centro de gravedad en flor sola y en 5, 10 y 20%. La versión 2 no deja ninguna (tabla 1). Con 53.000 kg pasa lo mismo (tabla 2). No es una garantía: en la corrida de control hay dos casos en los que queda una PAG fuera con las dos versiones (tabla 5).
-7. **Si el peso no frenara,** la versión 2 cargaría entre 12,7 y 17,4 FE más que la versión 0 con arándanos (entre 0,72% y 0,93% más) y 18,8 FE más con flor sola (tabla 4). Es un diagnóstico, no un plan: esos planes pesan más que el payload del D3.
-8. **Qué payload se tome decide si la versión 2 suma flor.** Con las cifras de payload más altas que hoy conviven, en varios escenarios deja de frenar el peso y aparece esa diferencia (tabla 5).
-9. **Con PAG exclusivas frena el espacio,** y ahí la versión 2 carga 14,4 FE más al 5% y 12,2 FE más al 10% (tabla 6). No es el modo que se va a usar.
+3. **Antes de comparar, el heurístico base reproduce el D3:** 243 campos comparados contra los archivos de salida del D3, 0 diferencias (sección 2).
+4. **Resultado principal: con PAG combinadas, el heurístico con mejora carga la misma flor que el heurístico base.** Con el payload del D3 la diferencia es de 0,1 FE o menos en cada escenario (tabla 1). Con 53.000 kg pasa lo mismo (tabla 2).
+5. **El motivo es el peso.** En estos escenarios, con PAG combinadas, lo que frena la carga es el payload y no el espacio: el avión llega al tope de peso con los dos heurísticos. El heurístico con mejora acomoda mejor las cajas, pero no quedan kilos para usar (sección 4).
+6. **Lo que sí cambia es el balance.** Con el payload del D3, el heurístico base deja una PAG fuera de la tolerancia de centro de gravedad en flor sola y en 5, 10 y 20%. El heurístico con mejora no deja ninguna (tabla 1). Con 53.000 kg pasa lo mismo (tabla 2). No es una garantía: en la corrida de control hay dos casos en los que queda una PAG fuera con los dos heurísticos (tabla 5).
+7. **Si el peso no frenara,** el heurístico con mejora cargaría entre 12,7 y 17,4 FE más que el heurístico base con arándanos (entre 0,72% y 0,93% más) y 18,8 FE más con flor sola (tabla 4). Es un diagnóstico, no un plan: esos planes pesan más que el payload del D3.
+8. **Qué payload se tome decide si el heurístico con mejora suma flor.** Con las cifras de payload más altas que hoy conviven, en varios escenarios deja de frenar el peso y aparece esa diferencia (tabla 5).
+9. **Con PAG exclusivas frena el espacio,** y ahí el heurístico con mejora carga 14,4 FE más al 5% y 12,2 FE más al 10% (tabla 6). No es el modo que se va a usar.
 10. **Lo que estos escenarios no contestan** es qué pasa en un vuelo real. En los vuelos reales de la calibración del D3 frenaba el espacio, no el peso. Con arándanos, cuál de los dos frena depende del peso real de la carga y del payload que se tome, que sigue sin definirse (secciones 7 y 8).
 
 ## 1. Qué se corrió
@@ -56,28 +58,28 @@ Cada una de estas condiciones se comprobó en las 24 corridas con PAG combinadas
 ### 1.3 Payload
 
 - **52.480 kg.** Es el del set de prueba y el del D3.
-- **53.000 kg.** Ya se había corrido para el D3 con la versión 0. Es una de las tres cifras de payload que hoy conviven (`PENDIENTES.md`, sección 1, punto 1).
+- **53.000 kg.** Ya se había corrido para el D3 con el heurístico base. Es una de las tres cifras de payload que hoy conviven (`PENDIENTES.md`, sección 1, punto 1).
 - **Sin tope de peso.** No es un plan de carga. Sirve para ver qué entra por espacio y saber si lo que frena a cada heurístico es el peso o el espacio.
 - **53.977 kg y 54.884 kg, solo en la corrida de control.** Son la cifra más baja y la más alta de las de Boeing que figuran en `PENDIENTES.md`. Se corrieron solo para flor sola y PAG combinadas, para comprobar la lectura de la sección 4.
 
 ### 1.4 Heurísticos
 
-- **Versión 0:** `columns.build`, el heurístico del D3.
-- **Versión 2:** `rebuild.build_v2`, con información completa: toda la carga en un solo bache. Usa las tres reglas y los dos vecindarios descritos en `claude/heuristicos-pseudocodigos.md`, sección 3. Con información completa no queda nada por llegar, así que no hay un final que proyectar: cada reconstrucción se juzga por el plan tal como queda.
-- **Con arándanos,** la versión 2 coloca los pallets igual que la versión 0 y no los mueve. La fase de mejora solo rearma la flor.
+- **Heurístico base:** `columns.build`, el heurístico del D3.
+- **Heurístico con mejora:** `rebuild.build_v2`, con información completa: toda la carga en un solo bache. Usa las tres reglas y los dos vecindarios descritos en `claude/heuristicos-pseudocodigos.md`, sección 3. Con información completa no queda nada por llegar, así que no hay un final que proyectar: cada reconstrucción se juzga por el plan tal como queda.
+- **Con arándanos,** el heurístico con mejora coloca los pallets igual que el heurístico base y no los mueve. La fase de mejora solo rearma la flor.
 
 ## 2. Verificación
 
 Antes de comparar:
 
-- **La versión 0 reproduce el D3.** Con el payload del set da la tabla de la sección 5.4 del D3 en sus ocho escenarios (pallets, PAG con arándanos, FE de flor y factor que limita) y los cinco porcentajes de la meta que el D3 cita junto a su Figura 5.1.
+- **El heurístico base reproduce el D3.** Con el payload del set da la tabla de la sección 5.4 del D3 en sus ocho escenarios (pallets, PAG con arándanos, FE de flor y factor que limita) y los cinco porcentajes de la meta que el D3 cita junto a su Figura 5.1.
 - **Contra los archivos de salida del D3** (`uld_planner/outputs/scenarios/summary_size.json` y `uld_planner/outputs/d3_calibration/scenario_5pct.json`, traídos de la compu de Mariano): 243 campos en los 9 escenarios, 0 diferencias.
 
 En cada corrida (`run.py` corta si alguna falla, y `report.py` las vuelve a leer):
 
-- La versión 2 sin su fase de mejora arma el plan de la versión 0, caja por caja.
-- La versión 2 carga los mismos pallets que la versión 0 y los deja en el mismo lugar.
-- La versión 2 no carga menos FE de flor que la versión 0.
+- El heurístico con mejora sin su fase de mejora arma el plan del heurístico base, caja por caja.
+- El heurístico con mejora carga los mismos pallets que el heurístico base y los deja en el mismo lugar.
+- El heurístico con mejora no carga menos FE de flor que el heurístico base.
 - Todos los pallets de arándano quedan cargados.
 - Ninguna caja de flor queda apoyada sobre un pallet ni encima de él.
 - El peso bruto del avión no pasa el payload (en las corridas con payload).
@@ -91,7 +93,7 @@ Hay tres tests nuevos en `uld_planner/tests/test_blueberries.py`. La suite compl
 
 **Tabla 1. PAG combinadas, payload del D3 (52.480 kg).** La meta CHW de la cubierta principal es 45.804 kg.
 
-| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, versión 0 | FE de flor, versión 2 | Carga de cubierta principal, % de la meta CHW, versión 0 | Ídem, versión 2 | PAG fuera de la tolerancia de centro de gravedad, versión 0 | Ídem, versión 2 | Qué frena la carga |
+| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, heurístico base | FE de flor, heurístico con mejora | Carga de cubierta principal, % de la meta CHW, heurístico base | Ídem, heurístico con mejora | PAG fuera de la tolerancia de centro de gravedad, heurístico base | Ídem, heurístico con mejora | Qué frena la carga |
 |---|---|---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 0 | 0 | 2.570,6 | 2.570,6 | 98,2% | 98,2% | 1 | 0 | peso |
 | 5% | 8 | 4 | 2.343,1 | 2.343,2 | 96,6% | 96,6% | 1 | 0 | peso |
@@ -101,16 +103,16 @@ Hay tres tests nuevos en `uld_planner/tests/test_blueberries.py`. La suite compl
 
 Cómo leerla:
 
-- **Flor cargada.** La versión 2 carga 0,1 FE más que la versión 0 en cada escenario con arándanos, y exactamente los mismos FE con flor sola. En cajas son entre 7 y 23 más con arándanos (5 más con flor sola): para aprovechar los últimos kilos, la versión 2 carga más cajas quarter y menos cajas half o third. En FE es casi lo mismo.
-- **Porcentaje de la meta.** Igual en las dos versiones, y son los números del D3: de 96,6% al 5% a 88,9% al 30%.
-- **PAG con arándanos.** Las mismas en las dos versiones, porque los pallets no se mueven: 4, 8, 15 y 22.
-- **Flor alrededor de los pallets.** En las PAG que llevan pallets la versión 2 pone más cajas de flor: 296 contra 284 al 5%, 628 contra 610 al 10%, 1.152 contra 1.107 al 20% y 1.758 contra 1.746 al 30%. No se traduce en más carga total porque el peso se acaba antes.
-- **Centro de gravedad.** La tolerancia es 10% del largo y del ancho de la base. Con la versión 0 queda fuera la PAG 22, la última, en flor sola y en 5, 10 y 20%. Con la versión 2 no queda ninguna. El mayor desvío del plan baja de entre 10,8% y 13,0% a entre 8,4% y 9,5%. Al 30% las dos versiones quedan dentro de la tolerancia; ahí el mayor desvío sube de 6,3% a 8,2%.
+- **Flor cargada.** El heurístico con mejora carga 0,1 FE más que el heurístico base en cada escenario con arándanos, y exactamente los mismos FE con flor sola. En cajas son entre 7 y 23 más con arándanos (5 más con flor sola): para aprovechar los últimos kilos, el heurístico con mejora carga más cajas quarter y menos cajas half o third. En FE es casi lo mismo.
+- **Porcentaje de la meta.** Igual en los dos heurísticos, y son los números del D3: de 96,6% al 5% a 88,9% al 30%.
+- **PAG con arándanos.** Las mismas en los dos heurísticos, porque los pallets no se mueven: 4, 8, 15 y 22.
+- **Flor alrededor de los pallets.** En las PAG que llevan pallets el heurístico con mejora pone más cajas de flor: 296 contra 284 al 5%, 628 contra 610 al 10%, 1.152 contra 1.107 al 20% y 1.758 contra 1.746 al 30%. No se traduce en más carga total porque el peso se acaba antes.
+- **Centro de gravedad.** La tolerancia es 10% del largo y del ancho de la base. Con el heurístico base queda fuera la PAG 22, la última, en flor sola y en 5, 10 y 20%. Con el heurístico con mejora no queda ninguna. El mayor desvío del plan baja de entre 10,8% y 13,0% a entre 8,4% y 9,5%. Al 30% los dos heurísticos quedan dentro de la tolerancia; ahí el mayor desvío sube de 6,3% a 8,2%.
 - **Qué frena la carga.** El peso, en todos los casos (sección 4).
 
 **Tabla 2. PAG combinadas, payload de 53.000 kg.**
 
-| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, versión 0 | FE de flor, versión 2 | Carga de cubierta principal, % de la meta CHW, versión 0 | Ídem, versión 2 | PAG fuera de la tolerancia de centro de gravedad, versión 0 | Ídem, versión 2 | Qué frena la carga |
+| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, heurístico base | FE de flor, heurístico con mejora | Carga de cubierta principal, % de la meta CHW, heurístico base | Ídem, heurístico con mejora | PAG fuera de la tolerancia de centro de gravedad, heurístico base | Ídem, heurístico con mejora | Qué frena la carga |
 |---|---|---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 0 | 0 | 2.606,9 | 2.606,9 | 99,6% | 99,6% | 1 | 0 | peso |
 | 5% | 8 | 4 | 2.379,4 | 2.379,4 | 98,0% | 98,0% | 1 | 0 | peso |
@@ -118,11 +120,11 @@ Cómo leerla:
 | 20% | 29 | 15 | 1.704,9 | 1.704,9 | 93,4% | 93,4% | 1 | 0 | peso |
 | 30% | 43 | 22 | 1.254,5 | 1.254,6 | 90,3% | 90,3% | 1 | 0 | peso |
 
-Con 520 kg más de payload entra más flor en las dos versiones, pero la comparación no cambia: la diferencia entre versiones es de 0,1 FE o menos y sigue frenando el peso. Con la versión 0 queda una PAG fuera de la tolerancia en los cinco escenarios (la 22, y la 21 al 30%). Con la versión 2, ninguna.
+Con 520 kg más de payload entra más flor en los dos heurísticos, pero la comparación no cambia: la diferencia entre heurísticos es de 0,1 FE o menos y sigue frenando el peso. Con el heurístico base queda una PAG fuera de la tolerancia en los cinco escenarios (la 22, y la 21 al 30%). Con el heurístico con mejora, ninguna.
 
 **Tabla 3. PAG combinadas, payload del D3: la última PAG en uso.**
 
-| Arándano (% del CHW del avión) | PAG en uso | Última PAG en uso | Cajas en la última PAG, versión 0 | Carga de la última PAG (m³), versión 0 | Cajas en la última PAG, versión 2 | Carga de la última PAG (m³), versión 2 | Carga mediana de una PAG (m³), versión 0 |
+| Arándano (% del CHW del avión) | PAG en uso | Última PAG en uso | Cajas en la última PAG, heurístico base | Carga de la última PAG (m³), heurístico base | Cajas en la última PAG, heurístico con mejora | Carga de la última PAG (m³), heurístico con mejora | Carga mediana de una PAG (m³), heurístico base |
 |---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 22 | PAG22 | 161 | 4,72 | 137 | 3,85 | 12,60 |
 | 5% | 22 | PAG22 | 169 | 5,64 | 137 | 4,53 | 12,60 |
@@ -130,21 +132,21 @@ Con 520 kg más de payload entra más flor en las dos versiones, pero la compara
 | 20% | 22 | PAG22 | 25 | 1,27 | 3 | 0,10 | 10,15 |
 | 30% | 22 | PAG22 | 1 | 1,77 | 1 | 1,77 | 10,15 |
 
-Las dos versiones usan las 22 PAG. Como el peso se acaba antes que el espacio, la última PAG queda a medio llenar: al 20% lleva 25 cajas con la versión 0 y 3 con la versión 2. Al 30% lleva solo el pallet parcial de arándano, en las dos.
+Los dos heurísticos usan las 22 PAG. Como el peso se acaba antes que el espacio, la última PAG queda a medio llenar: al 20% lleva 25 cajas con el heurístico base y 3 con el heurístico con mejora. Al 30% lleva solo el pallet parcial de arándano, en los dos.
 
-Una PAG con 3 cajas no es práctica. La versión 2 no tiene una regla que evite abrir una PAG para pocas cajas: su criterio prefiere cargar más producto antes que usar menos PAG (`claude/heuristicos-pseudocodigos.md`, función BETTER). El orden de ese criterio está pendiente de los advisors (`PENDIENTES.md`, sección 4, punto 6).
+Una PAG con 3 cajas no es práctica. El heurístico con mejora no tiene una regla que evite abrir una PAG para pocas cajas: su criterio prefiere cargar más producto antes que usar menos PAG (`claude/heuristicos-pseudocodigos.md`, función BETTER). El orden de ese criterio está pendiente de los advisors (`PENDIENTES.md`, sección 4, punto 6).
 
-## 4. Por qué la versión 2 no suma flor: el peso
+## 4. Por qué el heurístico con mejora no suma flor: el peso
 
-Con el payload del D3, a la versión 0 le quedan sin usar entre 0,7 y 1,6 kg en los escenarios con arándanos, y a la versión 2 entre 0,1 y 0,3 kg. La caja de flor más liviana pesa 1,794 kg: no entra ni una más. Y flor para cargar quedaba: entre 1.382 y 1.639 cajas ofrecidas sin cargar con la versión 0. El D3 ya decía que en las PAG combinadas el factor que limita es el peso.
+Con el payload del D3, al heurístico base le quedan sin usar entre 0,7 y 1,6 kg en los escenarios con arándanos, y al heurístico con mejora entre 0,1 y 0,3 kg. La caja de flor más liviana pesa 1,794 kg: no entra ni una más. Y flor para cargar quedaba: entre 1.382 y 1.639 cajas ofrecidas sin cargar con el heurístico base. El D3 ya decía que en las PAG combinadas el factor que limita es el peso.
 
-La versión 2 mejora cómo se usa el espacio. Si lo que se acaba es el peso, no tiene de dónde sacar más carga.
+El heurístico con mejora usa mejor el espacio. Si lo que se acaba es el peso, no tiene de dónde sacar más carga.
 
 Para ver cuánto lugar libera, se corrió lo mismo sin tope de peso:
 
 **Tabla 4. PAG combinadas, sin tope de peso (diagnóstico, no es un plan de carga).**
 
-| Arándano (% del CHW del avión) | FE de flor, versión 0 | FE de flor, versión 2 | Diferencia (FE) | Diferencia (%) | Volumen usado, versión 0 | Volumen usado, versión 2 | Peso bruto del avión (kg), versión 0 | Ídem, versión 2 | Flor ofrecida que quedó sin cargar con la versión 2 (cajas por tipo) |
+| Arándano (% del CHW del avión) | FE de flor, heurístico base | FE de flor, heurístico con mejora | Diferencia (FE) | Diferencia (%) | Volumen usado, heurístico base | Volumen usado, heurístico con mejora | Peso bruto del avión (kg), heurístico base | Ídem, heurístico con mejora | Flor ofrecida que quedó sin cargar con el heurístico con mejora (cajas por tipo) |
 |---|---|---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 2.645,9 | 2.664,7 | 18,8 | 0,71% | 93,1% | 93,7% | 53.558 | 53.829 | Q 1.280, O 13 |
 | 5% | 2.409,5 | 2.426,9 | 17,4 | 0,72% | 89,3% | 89,9% | 53.431 | 53.680 | Q 1.280, O 11 |
@@ -154,15 +156,15 @@ Para ver cuánto lugar libera, se corrió lo mismo sin tope de peso:
 
 Cómo leerla:
 
-- **Por espacio, la versión 2 cargaría más:** entre 12,7 y 17,4 FE más con arándanos y 18,8 FE más con flor sola. Es entre 0,71% y 0,93% más flor.
-- **Esos planes no vuelan con el payload del D3.** Con arándanos pesan entre 53.431 y 54.569 kg con la versión 0 y entre 53.680 y 54.751 kg con la versión 2. Es entre 951 y 2.271 kg por encima de 52.480 kg.
-- **La flor que queda es chica.** En estas corridas las dos versiones cargan todas las cajas full y half que ofrece el set. Lo que queda sin cargar son cajas quarter, third y eighth, así que la diferencia entre versiones está hecha de cajas chicas. Con otra mezcla de flor ofrecida el número sería otro.
+- **Por espacio, el heurístico con mejora cargaría más:** entre 12,7 y 17,4 FE más con arándanos y 18,8 FE más con flor sola. Es entre 0,71% y 0,93% más flor.
+- **Esos planes no vuelan con el payload del D3.** Con arándanos pesan entre 53.431 y 54.569 kg con el heurístico base y entre 53.680 y 54.751 kg con el heurístico con mejora. Es entre 951 y 2.271 kg por encima de 52.480 kg.
+- **La flor que queda es chica.** En estas corridas los dos heurísticos cargan todas las cajas full y half que ofrece el set. Lo que queda sin cargar son cajas quarter, third y eighth, así que la diferencia entre heurísticos está hecha de cajas chicas. Con otra mezcla de flor ofrecida el número sería otro.
 
-**Qué payload se tome decide si la versión 2 suma flor.** Si el payload es mayor que el peso del plan armado sin tope, el peso deja de frenar y el plan es el de la tabla 4. Para comprobarlo se corrieron, como control, la cifra más baja y la más alta de las de Boeing que figuran en `PENDIENTES.md` (sección 1, punto 1):
+**Qué payload se tome decide si el heurístico con mejora suma flor.** Si el payload es mayor que el peso del plan armado sin tope, el peso deja de frenar y el plan es el de la tabla 4. Para comprobarlo se corrieron, como control, la cifra más baja y la más alta de las de Boeing que figuran en `PENDIENTES.md` (sección 1, punto 1):
 
 **Tabla 5. PAG combinadas, corrida de control con otros dos payloads.**
 
-| Payload (kg) | Arándano (% del CHW del avión) | FE de flor, versión 0 | FE de flor, versión 2 | Diferencia (FE) | Qué frena la carga | PAG fuera de la tolerancia de centro de gravedad, versión 0 | Ídem, versión 2 |
+| Payload (kg) | Arándano (% del CHW del avión) | FE de flor, heurístico base | FE de flor, heurístico con mejora | Diferencia (FE) | Qué frena la carga | PAG fuera de la tolerancia de centro de gravedad, heurístico base | Ídem, heurístico con mejora |
 |---|---|---|---|---|---|---|---|
 | 53.977 | 0% (solo flor) | 2.645,9 | 2.664,7 | 18,8 | espacio | 0 | 0 |
 | 53.977 | 5% | 2.409,5 | 2.426,9 | 17,4 | espacio | 0 | 0 |
@@ -177,10 +179,10 @@ Cómo leerla:
 
 Cómo leerla:
 
-- **Con 54.884 kg frena el espacio en los cinco escenarios.** Ningún plan de la tabla 4 llega a ese peso, así que los planes son los mismos y la versión 2 carga entre 12,7 y 18,8 FE más.
+- **Con 54.884 kg frena el espacio en los cinco escenarios.** Ningún plan de la tabla 4 llega a ese peso, así que los planes son los mismos y el heurístico con mejora carga entre 12,7 y 18,8 FE más.
 - **Con 53.977 kg depende del escenario.** En flor sola, 5% y 10% frena el espacio y aparece la misma diferencia. En 20% y 30% frena el peso y la diferencia vuelve a ser de 0,1 FE o menos.
 - **Con 52.480 kg y con 53.000 kg** frena el peso en los cinco (tablas 1 y 2).
-- **Centro de gravedad.** Con 53.977 kg, al 20% y al 30% queda la PAG 22 fuera de la tolerancia con las dos versiones. La versión 2 reduce esos casos en las tablas 1 y 2, pero no los evita siempre.
+- **Centro de gravedad.** Con 53.977 kg, al 20% y al 30% queda la PAG 22 fuera de la tolerancia con los dos heurísticos. El heurístico con mejora reduce esos casos en las tablas 1 y 2, pero no los evita siempre.
 
 ## 5. PAG exclusivas
 
@@ -188,7 +190,7 @@ No es el modo que se va a usar. Queda como referencia porque el D3 lo reporta.
 
 **Tabla 6. PAG exclusivas, payload del D3 (52.480 kg).**
 
-| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, versión 0 | FE de flor, versión 2 | Carga de cubierta principal, % de la meta CHW, versión 0 | Ídem, versión 2 | PAG fuera de la tolerancia de centro de gravedad, versión 0 | Ídem, versión 2 | Qué frena la carga |
+| Arándano (% del CHW del avión) | Pallets de arándano | PAG con arándanos | FE de flor, heurístico base | FE de flor, heurístico con mejora | Carga de cubierta principal, % de la meta CHW, heurístico base | Ídem, heurístico con mejora | PAG fuera de la tolerancia de centro de gravedad, heurístico base | Ídem, heurístico con mejora | Qué frena la carga |
 |---|---|---|---|---|---|---|---|---|---|
 | 0% (solo flor) | 0 | 0 | 2.570,6 | 2.570,6 | 98,2% | 98,2% | 1 | 0 | peso |
 | 5% | 8 | 4 | 2.165,6 | 2.180,0 | 89,8% | 90,4% | 1 | 1 | espacio |
@@ -197,16 +199,16 @@ No es el modo que se va a usar. Queda como referencia porque el D3 lo reporta.
 | 30% | 43 | 22 | 0,0 | 0,0 | 42,4% | 42,4% | 0 | 0 | el escenario no ofrece flor |
 
 - **Acá frena el espacio.** Las PAG con arándanos no llevan flor, y el payload no se alcanza. Por eso el resultado es el mismo con 53.000 kg y sin tope de peso.
-- **La versión 2 carga más flor al 5% y al 10%:** 14,4 y 12,2 FE más. Es flor en las PAG que no llevan arándanos.
-- **Al 20% no hay diferencia** porque la flor ofrecida se acaba: las dos versiones cargan las 1.817 cajas. El D3 lo aclara en una nota de su tabla. **Al 30%** los pallets ocupan las 22 PAG y el escenario no ofrece flor.
-- **Centro de gravedad.** La PAG 1 queda fuera de la tolerancia en 5, 10 y 20% con las dos versiones, y al 20% también la 22. La versión 2 no lo corrige porque en la PAG 1 solo hay pallets y los pallets no se mueven.
-- **Un detalle del D3.** La nota de la tabla del D3 dice que cada ULD lleva hasta dos pallets de arándano. En PAG exclusivas, la PAG 1 lleva tres en 5, 10 y 20%: dos completos y el parcial. Viene de la versión 0 y de las corridas del D3; no cambió ahora. En PAG combinadas son dos como máximo.
+- **El heurístico con mejora carga más flor al 5% y al 10%:** 14,4 y 12,2 FE más. Es flor en las PAG que no llevan arándanos.
+- **Al 20% no hay diferencia** porque la flor ofrecida se acaba: los dos heurísticos cargan las 1.817 cajas. El D3 lo aclara en una nota de su tabla. **Al 30%** los pallets ocupan las 22 PAG y el escenario no ofrece flor.
+- **Centro de gravedad.** La PAG 1 queda fuera de la tolerancia en 5, 10 y 20% con los dos heurísticos, y al 20% también la 22. El heurístico con mejora no lo corrige porque en la PAG 1 solo hay pallets y los pallets no se mueven.
+- **Un detalle del D3.** La nota de la tabla del D3 dice que cada ULD lleva hasta dos pallets de arándano. En PAG exclusivas, la PAG 1 lleva tres en 5, 10 y 20%: dos completos y el parcial. Viene del heurístico base y de las corridas del D3; no cambió ahora. En PAG combinadas son dos como máximo.
 
 ## 6. Tiempos
 
 **Tabla 7. Tiempos y fase de mejora, payload del D3.**
 
-| Escenario | Segundos, versión 0 | Segundos, versión 2 | Reconstrucciones probadas | Cambios aceptados | PAG con cada regla al final (r_0 / r_1 / r_2) |
+| Escenario | Segundos, heurístico base | Segundos, heurístico con mejora | Reconstrucciones probadas | Cambios aceptados | PAG con cada regla al final (r_0 / r_1 / r_2) |
 |---|---|---|---|---|---|
 | 0% solo flor | 0,1 | 8,1 | 138 | 11 | 16 / 0 / 6 |
 | 5% combinadas | 0,1 | 11,6 | 221 | 2 | 0 / 22 / 0 |
@@ -218,18 +220,18 @@ No es el modo que se va a usar. Queda como referencia porque el D3 lo reporta.
 | 20% exclusivas | 0,1 | 16,3 | 328 | 10 | 0 / 5 / 17 |
 | 30% exclusivas | 0,0 | 0,2 | 88 | 0 | 22 / 0 / 0 |
 
-- La versión 0 tarda 0,1 segundos o menos por escenario. Con el payload del D3, la versión 2 tarda entre 5,4 y 16,3 segundos en los escenarios con flor. En el total de las 54 corridas, la que más tardó llevó 20,3 segundos.
+- El heurístico base tarda 0,1 segundos o menos por escenario. Con el payload del D3, el heurístico con mejora tarda entre 5,4 y 16,3 segundos en los escenarios con flor. En el total de las 54 corridas, la que más tardó llevó 20,3 segundos.
 - Son tiempos de una sola corrida, en la sesión donde se corrió. Cambian de una corrida a otra y de una máquina a otra.
-- Las reglas son las de `claude/heuristicos-pseudocodigos.md`, sección 3: r_0 es la de la versión 0, r_1 arma pilas lado a lado y r_2 además ordena por base. En PAG combinadas la regla que más queda es r_1: 63 de las 88 PAG de los cuatro escenarios.
+- Las reglas son las de `claude/heuristicos-pseudocodigos.md`, sección 3: r_0 es la del heurístico base, r_1 arma pilas lado a lado y r_2 además ordena por base. En PAG combinadas la regla que más queda es r_1: 63 de las 88 PAG de los cuatro escenarios.
 
 ## 7. Qué no dice este resultado
 
 1. **No es un vuelo real.** Los escenarios usan las cajas supuestas del set de prueba, con 14,35 kg por FE. En los vuelos reales de la calibración del D3 (C1 a C4) lo que frenaba era el espacio: quedaban cajas y payload sin usar (D3, sección 5.2). Si en un vuelo real con arándanos frena el peso o el espacio, estos escenarios no lo contestan.
-2. **No es la versión 2 de la entrega final.** Acá corre con información completa. La de la entrega final trabaja por camiones y con el manifiesto (`DECISIONES.md` 32 a 34). No hay ningún dato de cómo llegan los arándanos al aeropuerto.
+2. **No es el heurístico con mejora de la entrega final.** Acá corre con información completa. El de la entrega final trabaja por camiones y con el manifiesto (`DECISIONES.md` 32 a 34). No hay ningún dato de cómo llegan los arándanos al aeropuerto.
 3. **El payload sigue sin definirse** (`PENDIENTES.md`, sección 1, punto 1), y con PAG combinadas decide el resultado (sección 4, tabla 5).
 4. **Solo etapa uno.** No se asignan las PAG a posiciones del avión ni se revisa el balance del avión.
 5. **El escenario de 5% es derivado.** No está en el set de prueba: se arma con sus fórmulas, como en el D3.
-6. **Una corrida por caso.** Ninguna de las dos versiones tiene sorteos: la misma entrada da siempre el mismo plan.
+6. **Una corrida por caso.** Ninguno de los dos heurísticos tiene sorteos: la misma entrada da siempre el mismo plan.
 7. **Son resultados preliminares.** Comparan dos heurísticos sobre los mismos escenarios supuestos. No miden ahorros.
 
 ## 8. Qué queda por decidir
@@ -237,7 +239,7 @@ No es el modo que se va a usar. Queda como referencia porque el D3 lo reporta.
 1. **Si se corren arándanos sobre los vuelos reales de la calibración.** Resuelto el 2-dic: se corrieron, y los resultados están en `claude/arandanos-vuelos-reales.md`. Ahí frena el espacio y entran entre 5 y 16 pallets con toda la flor del vuelo a bordo.
 2. **Si se corren por camiones.** Falta saber cómo llegan los arándanos al aeropuerto (`PENDIENTES.md`, sección 3).
 3. **Qué payload se usa.** Con PAG combinadas cambia la conclusión (tabla 5).
-4. **Qué hacer con una última PAG casi vacía** (tabla 3). Va junto con la pregunta a los advisors sobre el orden del criterio de la versión 2.
+4. **Qué hacer con una última PAG casi vacía** (tabla 3). Va junto con la pregunta a los advisors sobre el orden del criterio del heurístico con mejora.
 
 ## 9. Cómo repetirlo
 
@@ -252,7 +254,7 @@ PYTHONPATH=src python -m pytest tests/test_blueberries.py
 
 | Archivo | Qué tiene |
 |---|---|
-| `uld_planner/research/blueberries/run.py` | Arma los nueve escenarios y corre las dos versiones con los tres payloads |
+| `uld_planner/research/blueberries/run.py` | Arma los nueve escenarios y corre los dos heurísticos con los tres payloads |
 | `uld_planner/research/blueberries/report.py` | Chequeos contra el D3 y tablas |
 | `uld_planner/research/blueberries/resultados.json` | Todos los indicadores de las 54 corridas |
 | `uld_planner/research/blueberries/resultados_control.json` | Lo mismo para las 20 corridas de control |

@@ -468,9 +468,9 @@
   }
  },
  "checks": [
-  "Version 0 with the workbook's payload reproduces the table of section 5.4 of Delivery 3 (8 scenarios: pallets, contours with blueberries, flower FE, limiting factor) and the five shares of the main deck target quoted under its Figure 5.1.",
-  "Version 0 equals the output files of Delivery 3 in uld_planner/outputs/ (243 fields in 9 scenarios, 0 differences).",
-  "In the 54 runs: every blueberry pallet is loaded; no flower box stands on a pallet or above it; the gross weight of the aircraft stays within the payload (runs with a payload); the only thing the validator flags is the center of gravity tolerance. In the 27 runs of version 2: without the improvement it builds the plan of version 0 box by box; the pallets stay where version 0 put them; it loads no fewer flower FE than version 0.",
+  "Base heuristic with the workbook's payload reproduces the table of section 5.4 of Delivery 3 (8 scenarios: pallets, contours with blueberries, flower FE, limiting factor) and the five shares of the main deck target quoted under its Figure 5.1.",
+  "Base heuristic equals the output files of Delivery 3 in uld_planner/outputs/ (243 fields in 9 scenarios, 0 differences).",
+  "In the 54 runs: every blueberry pallet is loaded; no flower box stands on a pallet or above it; the gross weight of the aircraft stays within the payload (runs with a payload); the only thing the validator flags is the center of gravity tolerance. In the 27 runs of the heuristic with improvement: without the improvement it builds the plan of the base heuristic box by box; the pallets stay where the base heuristic put them; it loads no fewer flower FE than the base heuristic.",
   "In the 24 runs with mixed contours: at most two pallets per contour, at least 25 cm from the edges of the base (31.5 cm), the block of pallets centered on the base.",
   "Control run with 53,977 kg and 54,884 kg (mixed contours and flowers only, 20 runs): where the plan built without a payload limit weighs less than the payload, the plan is that one and space stops the load (54,884 kg: the five scenarios; 53,977 kg: flowers only, 5% and 10%); otherwise weight stops it (53,977 kg: 20% and 30%)."
  ]

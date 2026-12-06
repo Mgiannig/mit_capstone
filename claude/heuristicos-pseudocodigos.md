@@ -1,13 +1,15 @@
-# Heurísticos: pseudocódigos de la versión 0 y de la versión 2
+# Heurísticos: pseudocódigos del heurístico base y del heurístico con mejora
 
 **Qué es.** Los dos heurísticos de la etapa uno, explicados y en pseudocódigo:
 
-- **Versión 0** (sección 2): el heurístico del D3, Algoritmo 1 del manuscrito. El algoritmo es el mismo; lo que cambia es cómo está explicado, para responder a las críticas del feedback del D3.
-- **Versión 2** (sección 3): construir, destruir y reconstruir, con la carga llegando por camiones y usando el manifiesto (`DECISIONES.md` 29, 31 y 34).
+- **Heurístico base** (sección 2): el heurístico del D3, Algoritmo 1 del manuscrito. El algoritmo es el mismo; lo que cambia es cómo está explicado, para responder a las críticas del feedback del D3.
+- **Heurístico con mejora** (sección 3): construir, destruir y reconstruir, con la carga llegando por camiones y usando el manifiesto (`DECISIONES.md` 29, 31 y 34).
 
 Los pseudocódigos están presentados con el estilo de los papers de `papers heuristics/`; qué se tomó de cada uno está en la sección 4.
 
-**Fuentes.** D3 = `deliverables/D3_analysis/Third deliverable 15 nov.docx`. Feedback = `FEEDBACK Third deliverable 15 nov_D3.docx` (comentarios de Mauricio Gamez; los números son los del archivo). M23 = `meetings/23-11-2026.txt`. Código = `uld_planner/src/uld_planner/packing/columns.py` (versión 0) y `rebuild.py` (versión 2). El código no cambió.
+**Fuentes.** D3 = `deliverables/D3_analysis/Third deliverable 15 nov.docx`. Feedback = `FEEDBACK Third deliverable 15 nov_D3.docx` (comentarios de Mauricio Gamez; los números son los del archivo). M23 = `meetings/23-11-2026.txt`. Código = `uld_planner/src/uld_planner/packing/columns.py` (heurístico base) y `rebuild.py` (heurístico con mejora). El código no cambió.
+
+**Nombres (6-dic-2026).** "Heurístico base" es el heurístico del D3 y "heurístico con mejora" es el que le suma la fase de mejora (destruir y reconstruir). Hasta el 6-dic se llamaban "versión 0" y "versión 2" (`DECISIONES.md` 52); el código y los nombres de archivos conservan `v0` y `v2`.
 
 ---
 
@@ -77,7 +79,7 @@ Notas sobre estas definiciones:
 
 ---
 
-## 2. Versión 0: el heurístico del D3 (Algoritmo 1)
+## 2. Heurístico base: el del D3 (Algoritmo 1)
 
 | Crítica | Dónde consta | Qué cambia en esta versión |
 |---|---|---|
@@ -97,7 +99,7 @@ En el Algoritmo 1 del D3 había además dos cosas que complicaban la lectura y q
 
 ### 2.2 Qué hace
 
-La versión 0 es un heurístico constructivo y goloso: arma el plan caja por caja, cada caja va al primer lugar donde entra y no se vuelve atrás. Chris la identificó como First Fit Decreasing (M23). Busca cargar la mayor cantidad posible del producto pedido, respetando la forma de cada contorno y los límites de peso.
+El heurístico base es un heurístico constructivo y goloso: arma el plan caja por caja, cada caja va al primer lugar donde entra y no se vuelve atrás. Chris lo identificó como First Fit Decreasing (M23). Busca cargar la mayor cantidad posible del producto pedido, respetando la forma de cada contorno y los límites de peso.
 
 Opera en tres fases:
 
@@ -142,10 +144,10 @@ Por ejemplo, una columna que ocupa los primeros 50 cm del ancho puede llegar a 2
 
 ### 2.3 Pseudocode
 
-El Algoritmo 1 da el pseudocódigo de la versión 0. Llama a FILL, que llena un contorno. FILL llama a FILL-COLUMN, que apila una columna. Las dos usan las funciones FITS-ON-FLOOR y FITS-ON-COLUMN, que dicen si una caja entra (las tres pruebas de 1.3).
+El Algoritmo 1 da el pseudocódigo del heurístico base. Llama a FILL, que llena un contorno. FILL llama a FILL-COLUMN, que apila una columna. Las dos usan las funciones FITS-ON-FLOOR y FITS-ON-COLUMN, que dicen si una caja entra (las tres pruebas de 1.3).
 
 ```
-Algorithm 1 Greedy columns (stage one heuristic, version 0)
+Algorithm 1 Greedy columns (stage one base heuristic)
 Require: box types T with the quantities q_t to load; contours C = (c_1, ..., c_n) in loading order;
          payload P
 Ensure:  plan S; quantities q_t left unloaded
@@ -241,7 +243,7 @@ Ensure:  True if one box of u can go on top of k
 10: return True
 ```
 
-La versión 0 es simple y rápida: tarda menos de un segundo por vuelo (`claude/baches-camiones-resultados.md`, 7.3). No garantiza el mejor plan posible. No mejora el plan después de armarlo y no dirige el centro de gravedad más allá del centrado. La validación de cada contorno (dentro del contorno, sin solapamiento, apoyo, peso y centro de gravedad) es un paso aparte, `validate.py`.
+El heurístico base es simple y rápido: tarda menos de un segundo por vuelo (`claude/baches-camiones-resultados.md`, 7.3). No garantiza el mejor plan posible. No mejora el plan después de armarlo y no dirige el centro de gravedad más allá del centrado. La validación de cada contorno (dentro del contorno, sin solapamiento, apoyo, peso y centro de gravedad) es un paso aparte, `validate.py`.
 
 ### 2.4 Cómo leerlo
 
@@ -322,7 +324,7 @@ Cinco diferencias entre el pseudocódigo y el código, que no cambian el resulta
 
 - En el código, FILL-COLUMN, FITS-ON-FLOOR y FITS-ON-COLUMN no son funciones con ese nombre. El apilado está dentro de `_fill`, y las tres pruebas están repartidas entre las funciones de la tabla, con el peso primero.
 - El código puede abrir contornos adicionales cuando quedan cajas, si se le pide (líneas 437 a 443). Con las 22 posiciones fijas no se usa.
-- El código tiene un segundo modo, orden de llegada al azar (líneas 444 a 458), que no es la versión 0.
+- El código tiene un segundo modo, orden de llegada al azar (líneas 444 a 458), que no es el heurístico base.
 - El código acepta contornos que llegan ya armados o cerrados. En las corridas llegan vacíos.
 - El código tiene tres límites opcionales que las corridas no usan: un tope de altura de pila, límites de peso por grupo de posiciones y un tope de volumen total. Además, cuenta la tara de los contornos en uso contra el payload, y en las corridas la tara está en cero. Revisado en los tres lugares desde donde se corre: los escenarios del D3 (`src/uld_planner/scenarios.py`, líneas 35 y 39), los vuelos reales (`research/v2_design/checks.py`, línea 63) y los camiones (`research/batches/run.py`, líneas 73 y 143).
 
@@ -341,24 +343,24 @@ Son propuestas; la Sección 3 es de Mariano.
 
 ---
 
-## 3. Versión 2: construir, destruir y reconstruir (Algoritmo 2)
+## 3. Heurístico con mejora: construir, destruir y reconstruir (Algoritmo 2)
 
-Es la versión 2 como quedó definida el 1-dic. Es el mismo algoritmo de `claude/heuristico-v2-diseno.md` (sección 4), con dos cambios de presentación: el manifiesto es una entrada fija y se agrega el recorrido de los camiones. No incluye seguir un plan armado de antemano (Algoritmo 3 del diseño), que quedó fuera de la comparación de la entrega final.
+Es el heurístico con mejora como quedó definido el 1-dic. Es el mismo algoritmo de `claude/heuristico-v2-diseno.md` (sección 4), con dos cambios de presentación: el manifiesto es una entrada fija y se agrega el recorrido de los camiones. No incluye seguir un plan armado de antemano (Algoritmo 3 del diseño), que quedó fuera de la comparación de la entrega final.
 
 ### 3.1 Qué hace
 
-La versión 2 toma la versión 0 y le agrega una fase de mejora. Trabaja camión por camión: lo que armaron los camiones anteriores no se mueve. Antes del primer camión conoce el manifiesto, que dice cuántas cajas de cada tipo trae el vuelo; no sabe cuándo llega cada camión ni qué trae cada uno. Usa el manifiesto para no acomodar un camión de una forma que le quite lugar a lo que falta llegar. Busca lo mismo que la versión 0, cargar la mayor cantidad posible del producto pedido, y además usar menos contornos.
+El heurístico con mejora toma el heurístico base y le agrega una fase de mejora. Trabaja camión por camión: lo que armaron los camiones anteriores no se mueve. Antes del primer camión conoce el manifiesto, que dice cuántas cajas de cada tipo trae el vuelo; no sabe cuándo llega cada camión ni qué trae cada uno. Usa el manifiesto para no acomodar un camión de una forma que le quite lugar a lo que falta llegar. Busca lo mismo que el heurístico base, cargar la mayor cantidad posible del producto pedido, y además usar menos contornos.
 
 Para cada camión que llega, opera en dos fases:
 
-1. **Construction phase.** Las cajas del camión se arman con la versión 0 sobre lo que ya está armado.
+1. **Construction phase.** Las cajas del camión se arman con el heurístico base sobre lo que ya está armado.
 2. **Improvement phase (destroy and rebuild).** Para cada contorno, en orden, se prueba rearmarlo con otra regla: las cajas de ese camión que están en ese contorno y en los siguientes vuelven al stock y se arman de nuevo. Cada prueba se juzga por cómo terminaría el vuelo: sobre el plan de prueba se arma todo lo que, según el manifiesto, falta llegar, como si viniera en un último camión, y se compara ese final proyectado y no el plan a medio hacer. Si la prueba es mejor, reemplaza al plan; si no, se descarta. Se repite hasta que ninguna prueba mejora.
 
 Cuando termina la fase de mejora, el plan del camión queda fijo y se espera el siguiente. La proyección solo sirve para comparar: lo que falta llegar se vuelve a planificar cuando llega de verdad.
 
 Las tres reglas:
 
-- r_0 (version 0, Algorithm 1): types by product priority, then decreasing volume; one stack per column.
+- r_0 (base heuristic, Algorithm 1): types by product priority, then decreasing volume; one stack per column.
 - r_1: same order; a box smaller than the surface it stands on leaves the rest of that surface free for more stacks.
 - r_2: types by product priority, then decreasing base area, then decreasing height; stacks as in r_1.
 
@@ -369,10 +371,10 @@ Los dos vecindarios:
 
 ### 3.2 Pseudocode
 
-El Algoritmo 2 da el pseudocódigo de la versión 2. Recorre los camiones y llama a PLAN-TRUCK para cada uno. PLAN-TRUCK arma el camión con CONSTRUCT (fase de construcción), prueba las reconstrucciones y las compara con BETTER (fase de mejora). CONSTRUCT llena cada contorno con FILL-EXT, que es FILL del Algoritmo 1 con dos agregados. FITS-ON-FLOOR y FITS-ON-COLUMN son las de 2.3.
+El Algoritmo 2 da el pseudocódigo del heurístico con mejora. Recorre los camiones y llama a PLAN-TRUCK para cada uno. PLAN-TRUCK arma el camión con CONSTRUCT (fase de construcción), prueba las reconstrucciones y las compara con BETTER (fase de mejora). CONSTRUCT llena cada contorno con FILL-EXT, que es FILL del Algoritmo 1 con dos agregados. FITS-ON-FLOOR y FITS-ON-COLUMN son las de 2.3.
 
 ```
-Algorithm 2 Destroy and rebuild for a flight that arrives by trucks (stage one heuristic, version 2)
+Algorithm 2 Destroy and rebuild for a flight that arrives by trucks (stage one heuristic with improvement)
 Require: manifest M; initial plan S_0; contours C = (c_1, ..., c_n) in loading order; payload P;
          rules R = (r_0, r_1, r_2); trucks b = 1, ..., m with quantities q^b,
          each known only when it arrives
@@ -390,7 +392,7 @@ Function PLAN-TRUCK(S, q, f)
 Require: plan S already built (its boxes are fixed); quantities q of the truck; boxes f still to arrive
 Ensure:  plan with the boxes of the truck built on top of S
  1: Initialize a <- (r_0, ..., r_0)                   # one rule per contour
- 2: S* <- CONSTRUCT(S, q, a, f)                       # construction phase: version 0 on what is already built
+ 2: S* <- CONSTRUCT(S, q, a, f)                       # construction phase: base heuristic on what is already built
  3: improved <- True
  4: while improved = True do                          # improvement phase: destroy and rebuild
  5:    improved <- False
@@ -496,7 +498,7 @@ En las líneas 2 y 3 de BETTER, CONSTRUCT recibe el plan de prueba como estado i
 
 FILL-EXT hace lo mismo que FILL del Algoritmo 1 y agrega dos cosas: retoma las columnas que dejaron los camiones anteriores (línea 2) y, con las reglas r_1 y r_2, arma pilas lado a lado (líneas 10 a 12). Con la regla r_0 y sin camiones anteriores arma lo mismo que FILL, caja por caja (hay un test).
 
-La versión 2 nunca devuelve, para un camión, un plan peor que el de su fase de construcción, según BETTER. Con el manifiesto tarda, en promedio, entre 22 y 39 segundos por vuelo (`claude/baches-camiones-resultados.md`, 7.3, tabla 13). No garantiza el mejor plan posible: llega a un óptimo local, y el final proyectado es una estimación (3.5).
+El heurístico con mejora nunca devuelve, para un camión, un plan peor que el de su fase de construcción, según BETTER. Con el manifiesto tarda, en promedio, entre 22 y 39 segundos por vuelo (`claude/baches-camiones-resultados.md`, 7.3, tabla 13). No garantiza el mejor plan posible: llega a un óptimo local, y el final proyectado es una estimación (3.5).
 
 ### 3.3 Notas para leerlo contra el código
 
@@ -508,8 +510,8 @@ La versión 2 nunca devuelve, para un camión, un plan peor que el de su fase de
 - **Línea 10 de FILL-EXT.** No se divide una columna cuyas cajas limitan el peso que aceptan encima.
 - **BETTER, líneas 1 a 7.** La proyección no cambia el plan: solo sirve para puntuarlo. El código la hace una vez por plan, al construirlo, y guarda el puntaje; no la repite en cada comparación.
 - **BETTER, líneas 8 a 16.** El código guarda los cinco criterios como una lista de números por plan y compara las dos listas de izquierda a derecha.
-- **Con arándanos.** Los pallets van primero, colocados por la versión 0; las líneas 3 a 5 de CONSTRUCT cargan después las flores. La mejora no mueve los pallets (hay un test).
-- **Validación.** Como en la versión 0, cada contorno se valida al informar el plan (`validate.py`).
+- **Con arándanos.** Los pallets van primero, colocados por el heurístico base; las líneas 3 a 5 de CONSTRUCT cargan después las flores. La mejora no mueve los pallets (hay un test).
+- **Validación.** Como en el heurístico base, cada contorno se valida al informar el plan (`validate.py`).
 
 ### 3.4 Pseudocódigo contra código
 
@@ -552,7 +554,7 @@ Cómo se usa en el código: `Planner(..., manifest=M)` y después `add_batch(q, 
 
 **Garantiza** (cada punto tiene un test en `uld_planner/tests/test_rebuild.py`):
 
-- Con un solo camión y la regla r_0 en todos los contornos, el plan es el de la versión 0, caja por caja.
+- Con un solo camión y la regla r_0 en todos los contornos, el plan es el del heurístico base, caja por caja.
 - Para cada camión, el plan final nunca es peor que el de la fase de construcción, según el criterio de BETTER (es decir, según el final proyectado).
 - Las cajas de camiones anteriores quedan en el mismo lugar.
 - Toda caja queda cargada o informada como no cargada; los camiones suman el total.
@@ -588,7 +590,7 @@ Zanchetta, R., *3D Bin Packing: A New Heuristic Approach for Real-Case Scenarios
 | Página 33 | Cada `for` y cada `if` cierra con su `end for` o `end if` | Todas las cajas |
 | Página 33 | Una bandera con nombre guarda si el ítem se pudo colocar, y de ella depende el paso siguiente | `finished`, `opened` y `full` (2.3); `improved` y `finished` (3.2) |
 | Página 33 | Después de la caja, un párrafo dice qué da el heurístico y que no garantiza el óptimo | Último párrafo de 2.3 y de 3.2 |
-| Página 51, Algoritmo 9, y página 55, Algoritmo 10 | La construcción y la mejora van en cajas separadas, con `Input` y `Output`. La mejora usa una bandera `improved`, una función aparte que dice si una solución es mejor que otra, y vuelve al primer vecindario cuando encuentra una mejora | PLAN-TRUCK y BETTER (3.2). La versión 2 ya funcionaba así; ahora está escrita de la misma manera |
+| Página 51, Algoritmo 9, y página 55, Algoritmo 10 | La construcción y la mejora van en cajas separadas, con `Input` y `Output`. La mejora usa una bandera `improved`, una función aparte que dice si una solución es mejor que otra, y vuelve al primer vecindario cuando encuentra una mejora | PLAN-TRUCK y BETTER (3.2). El heurístico con mejora ya funcionaba así; ahora está escrito de la misma manera |
 
 ### 4.2 De Zuo, Liu y Chan
 
@@ -609,7 +611,7 @@ Krisadee, S. y Jindaluang, W., *An Improvement of a Heuristic Algorithm for 3D B
 
 ### 4.4 Qué no se tomó y qué queda distinto
 
-- El Algoritmo 10 de la tesis acepta al azar, con cierta probabilidad, soluciones que no mejoran. La versión 2 no tiene sorteos.
+- El Algoritmo 10 de la tesis acepta al azar, con cierta probabilidad, soluciones que no mejoran. El heurístico con mejora no tiene sorteos.
 - Las cajas de este archivo van en bloques de código, que no admiten negrita. En el manuscrito las palabras clave irían en negrita, como en la tesis.
 - Solo las dos cajas principales se llaman "Algorithm" (1 y 2), para no cambiar la numeración que ya usan el D3 y los otros docs. Las demás son funciones, con los nombres en mayúsculas que ya usaba `claude/heuristico-v2-diseno.md`. En el manuscrito se pueden numerar todas seguidas, como hace la tesis.
 
@@ -621,8 +623,8 @@ Krisadee, S. y Jindaluang, W., *An Improvement of a Heuristic Algorithm for 3D B
 |---|---|
 | Algoritmo 1 como se entregó en el D3, con su explicación | D3, sección 3.5 |
 | Papers que sirvieron de modelo para el estilo | `papers heuristics/`; qué se tomó de cada uno, sección 4 |
-| Por qué la versión 2 es así, qué se tomó de los papers para el algoritmo, referencias para citar | `claude/heuristico-v2-diseno.md`, secciones 1, 2 y 9 |
+| Por qué el heurístico con mejora es así, qué se tomó de los papers para el algoritmo, referencias para citar | `claude/heuristico-v2-diseno.md`, secciones 1, 2 y 9 |
 | Resultados por camiones y comparación de la entrega final | `claude/baches-camiones-resultados.md`, secciones 0 y 5.3 |
 | Seguir un plan armado con el manifiesto (fuera de la entrega final) | `claude/heuristico-v2-diseno.md`, Algoritmo 3; `claude/baches-camiones-resultados.md`, sección 6 |
-| Ejemplo de la versión 0 | `uld_planner/research/pseudocode/ejemplo_v0.py` |
-| Tests | `uld_planner/tests/test_columns.py` (versión 0), `test_rebuild.py` y `test_batches.py` (versión 2) |
+| Ejemplo del heurístico base | `uld_planner/research/pseudocode/ejemplo_v0.py` |
+| Tests | `uld_planner/tests/test_columns.py` (heurístico base), `test_rebuild.py` y `test_batches.py` (heurístico con mejora) |

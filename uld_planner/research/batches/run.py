@@ -1,4 +1,4 @@
-"""Truck batches: version 0 and version 2 on the calibration flights.
+"""Truck batches: base heuristic and heuristic with improvement on the calibration flights.
 
 The cargo of a flight arrives in trucks (``scripts/trucks.py``). The order in which they
 arrive is not known, so every run draws it: ``--seeds N`` arrival orders per flight, the
@@ -7,15 +7,15 @@ same ones for every algorithm (paired comparison).
 Sections:
 
 * ``trucks``: every truck is planned when it arrives, on top of what is already built,
-  with version 0 and with version 2. Also the full information case (one batch).
-* ``manifest``: the same with version 2 knowing the manifest of the flight: every rebuild
+  with the base heuristic and with the heuristic with improvement. Also the full information case (one batch).
+* ``manifest``: the same with the heuristic with improvement knowing the manifest of the flight: every rebuild
   is judged by the projected end of the flight.
 * ``follow``: the plan is computed once from the manifest (the full information plan) and
   the boxes of every truck go to the places the plan keeps for their type
   (``uld_planner/packing/follow.py``).
 * ``blocks``: waiting. The trucks are planned in blocks of consecutive arrivals.
 * ``final``: the comparison of the final deliverable. One truck per postharvest site,
-  the same arrival orders, with version 0, version 2 and version 2 with the manifest,
+  the same arrival orders, with the base heuristic, heuristic with improvement and heuristic with improvement and manifest,
   and the full information case. Same numbers as ``trucks`` and ``manifest``; it also
   keeps the volume and the chargeable weight loaded with the extra boxes, which are the
   measures of the calibration of Delivery 3 (volume used and gain against the real flight).
@@ -135,9 +135,9 @@ def open_between_trucks(touched: List[List[int]]) -> int:
 
 
 def run_sequence(cid: str, seq: List[Dict[str, int]], improve: bool, with_extra: bool = True, manifest: bool = False) -> dict:
-    """Plan the batches of ``seq`` in that order. ``improve=False`` is version 0 building
-    on what is already there; ``improve=True`` adds destroy and rebuild (version 2).
-    ``manifest=True``: version 2 knows the manifest of the flight (the boxes that flew,
+    """Plan the batches of ``seq`` in that order. ``improve=False`` is the base heuristic building
+    on what is already there; ``improve=True`` adds destroy and rebuild (heuristic with improvement).
+    ``manifest=True``: heuristic with improvement knows the manifest of the flight (the boxes that flew,
     by type) and judges every rebuild by the projected end of the flight."""
     types, demand, payload, xtypes, extra = flight(cid)
     planner = rb.Planner(types, PackingRules(), slots(), payload_kg=payload, improve=improve,
@@ -268,7 +268,7 @@ def section_blocks(flights: List[str], sizes: List[int], seeds: int, out: Path, 
 
 
 def section_manifest(flights: List[str], scenarios: List[str], seeds: int, out: Path) -> None:
-    """Version 2 truck by truck with the manifest, on the same arrival orders as ``trucks``."""
+    """Heuristic with improvement truck by truck with the manifest, on the same arrival orders as ``trucks``."""
     data = json.loads(out.read_text(encoding="utf8")) if out.exists() else {}
     for cid in flights:
         for sc in scenarios:
@@ -287,7 +287,7 @@ def section_manifest(flights: List[str], scenarios: List[str], seeds: int, out: 
 
 def section_final(flights: List[str], seeds: int, out: Path, scenario: str = "one") -> None:
     """The comparison of the final deliverable: full information and truck by truck (one
-    truck per postharvest site) with version 0, version 2 and version 2 with the manifest."""
+    truck per postharvest site) with the base heuristic, heuristic with improvement and heuristic with improvement and manifest."""
     data = json.loads(out.read_text(encoding="utf8")) if out.exists() else {}
     for cid in flights:
         _, demand, _, _, _ = flight(cid)

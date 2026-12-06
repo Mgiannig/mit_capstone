@@ -25,9 +25,9 @@ Flights C1 to C4 of the calibration, run R1 (the boxes that flew, share of the 2
 | C4 | 4,692 | at most 500 boxes per truck | 17 | 445 | 264 | 1 |
 | C4 | 4,692 | at most 250 boxes per truck | 24 | 242 | 232 | 1 |
 
-## 2. Truck by truck: version 0, version 2 and version 2 with the manifest
+## 2. Truck by truck: base heuristic, heuristic with improvement and heuristic with improvement and manifest
 
-Every truck is planned when it arrives, on top of what is already built. `full` is full information (one batch). `v2 with the manifest`: version 2 knows how many boxes of each type the flight brings and judges every rebuild by the projected end of the flight.
+Every truck is planned when it arrives, on top of what is already built. `full` is full information (one batch). `v2 with the manifest`: heuristic with improvement knows how many boxes of each type the flight brings and judges every rebuild by the projected end of the flight.
 Extra boxes: after the last truck, the optional extra boxes of run R2 of Delivery 3 are offered; the column says how many still fit.
 Open between trucks: contours that already have boxes when a truck is done and receive more from a later truck (largest number at any time).
 
@@ -175,7 +175,7 @@ Criterion 2: every box that flew is loaded. Criterion 3: contours used no more t
 | C4 | 18.99 | at most 250 boxes per truck | v0 | 10 | 10 | 0 |
 | C4 | 18.99 | at most 250 boxes per truck | v2 | 10 | 10 | 0 |
 
-## 5. What the improvement phase did (version 2, truck by truck)
+## 5. What the improvement phase did (heuristic with improvement, truck by truck)
 
 Accepted rebuilds per flight (mean over the arrival orders) by neighborhood and rule, and share of the contours left with each rule.
 
@@ -289,33 +289,33 @@ The plan is the full information plan (`packing/follow.py`). Every arrival order
 | C4 | v2 | 18 | two trucks per site | 30 | 4 | 4 | 656.9 ± 246.5 (143 to 1,019) | 0 |
 | C4 | v2 | 18 | two trucks per site | 30 | 3 | 3 | 1,245.3 ± 185.6 (935 to 1,627) | 0 |
 
-## 7. Final comparison: no heuristic, version 0 (Delivery 3) and version 2, truck by truck
+## 7. Final comparison: no heuristic, base heuristic (Delivery 3) and heuristic with improvement, truck by truck
 
 One truck per site, the same arrival orders for every algorithm (`run.py final`). No heuristic is the real flight: the boxes that flew in the 22 positions; the records do not say how many contours were built. Extra boxes: optional boxes of run R2 of Delivery 3 that still fit after the last truck. Volume used: volume of the boxes in the 22 positions over the volume of the 22 positions, with the extra boxes. Gain: chargeable weight of the extra boxes in points of the aircraft target (criterion 4 of the calibration). Cells with several numbers: mean (smallest to largest) over the arrival orders.
 
 | Flight | Alternative | Orders | Contours used for what flew | Extra boxes that still fit | Volume used in the 22 positions | Share of the aircraft target | Gain over the real flight (points) |
 |---|---|---|---|---|---|---|---|
 | C1 | No heuristic (real flight) | | no record (22 positions; 20.41 equivalent by weight) | 0 | 85.5% | 92.8% | 0 |
-| C1 | Version 0 (Delivery 3), truck by truck | 30 | 21: 30 | 153.2 (135 to 176) | 90.2% (89.9% to 90.6%) | 96.4% | 3.66 (3.39 to 3.94) |
-| C1 | Version 2, truck by truck | 30 | 21: 30 | 193.4 (174 to 207) | 91.0% (90.5% to 91.2%) | 97.0% | 4.24 (3.90 to 4.42) |
-| C1 | Version 2 with the manifest, truck by truck | 30 | 21: 30 | 197.8 (181 to 209) | 91.1% (90.9% to 91.2%) | 97.1% | 4.32 (4.16 to 4.45) |
-| C1 | Reference: version 0, full information (Delivery 3) | 1 | 21 | 195 | 91.0% | 97.0% | 4.26 |
-| C1 | Reference: version 2, full information | 1 | 21 | 208 | 91.2% | 97.2% | 4.39 |
+| C1 | Base heuristic (Delivery 3), truck by truck | 30 | 21: 30 | 153.2 (135 to 176) | 90.2% (89.9% to 90.6%) | 96.4% | 3.66 (3.39 to 3.94) |
+| C1 | Heuristic with improvement, truck by truck | 30 | 21: 30 | 193.4 (174 to 207) | 91.0% (90.5% to 91.2%) | 97.0% | 4.24 (3.90 to 4.42) |
+| C1 | Heuristic with improvement and manifest, truck by truck | 30 | 21: 30 | 197.8 (181 to 209) | 91.1% (90.9% to 91.2%) | 97.1% | 4.32 (4.16 to 4.45) |
+| C1 | Reference: base heuristic, full information (Delivery 3) | 1 | 21 | 195 | 91.0% | 97.0% | 4.26 |
+| C1 | Reference: heuristic with improvement, full information | 1 | 21 | 208 | 91.2% | 97.2% | 4.39 |
 | C2 | No heuristic (real flight) | | no record (22 positions; 20.25 equivalent by weight) | 0 | 84.8% | 92.0% | 0 |
-| C2 | Version 0 (Delivery 3), truck by truck | 30 | 21: 30 | 304.8 (283 to 335) | 92.5% (92.1% to 93.0%) | 97.9% | 5.90 (5.65 to 6.28) |
-| C2 | Version 2, truck by truck | 30 | 20: 2, 21: 28 | 345.6 (321 to 366) | 93.2% (92.7% to 93.5%) | 98.5% | 6.45 (6.10 to 6.71) |
-| C2 | Version 2 with the manifest, truck by truck | 30 | 20: 17, 21: 13 | 356.1 (340 to 369) | 93.4% (93.2% to 93.6%) | 98.7% | 6.64 (6.44 to 6.77) |
-| C2 | Reference: version 0, full information (Delivery 3) | 1 | 20 | 341 | 93.2% | 98.5% | 6.50 |
-| C2 | Reference: version 2, full information | 1 | 20 | 359 | 93.5% | 98.7% | 6.70 |
+| C2 | Base heuristic (Delivery 3), truck by truck | 30 | 21: 30 | 304.8 (283 to 335) | 92.5% (92.1% to 93.0%) | 97.9% | 5.90 (5.65 to 6.28) |
+| C2 | Heuristic with improvement, truck by truck | 30 | 20: 2, 21: 28 | 345.6 (321 to 366) | 93.2% (92.7% to 93.5%) | 98.5% | 6.45 (6.10 to 6.71) |
+| C2 | Heuristic with improvement and manifest, truck by truck | 30 | 20: 17, 21: 13 | 356.1 (340 to 369) | 93.4% (93.2% to 93.6%) | 98.7% | 6.64 (6.44 to 6.77) |
+| C2 | Reference: base heuristic, full information (Delivery 3) | 1 | 20 | 341 | 93.2% | 98.5% | 6.50 |
+| C2 | Reference: heuristic with improvement, full information | 1 | 20 | 359 | 93.5% | 98.7% | 6.70 |
 | C3 | No heuristic (real flight) | | no record (22 positions; 18.78 equivalent by weight) | 0 | 78.6% | 85.3% | 0 |
-| C3 | Version 0 (Delivery 3), truck by truck | 30 | 20: 30 | 414.5 (395 to 438) | 90.7% (90.4% to 91.0%) | 94.6% | 9.29 (9.07 to 9.52) |
-| C3 | Version 2, truck by truck | 30 | 19: 29, 20: 1 | 497.2 (466 to 525) | 91.8% (91.3% to 92.2%) | 95.5% | 10.14 (9.80 to 10.44) |
-| C3 | Version 2 with the manifest, truck by truck | 30 | 19: 30 | 523.7 (466 to 547) | 92.3% (91.4% to 92.5%) | 95.8% | 10.49 (9.80 to 10.70) |
-| C3 | Reference: version 0, full information (Delivery 3) | 1 | 19 | 472 | 91.7% | 95.4% | 10.04 |
-| C3 | Reference: version 2, full information | 1 | 19 | 531 | 92.4% | 96.0% | 10.61 |
+| C3 | Base heuristic (Delivery 3), truck by truck | 30 | 20: 30 | 414.5 (395 to 438) | 90.7% (90.4% to 91.0%) | 94.6% | 9.29 (9.07 to 9.52) |
+| C3 | Heuristic with improvement, truck by truck | 30 | 19: 29, 20: 1 | 497.2 (466 to 525) | 91.8% (91.3% to 92.2%) | 95.5% | 10.14 (9.80 to 10.44) |
+| C3 | Heuristic with improvement and manifest, truck by truck | 30 | 19: 30 | 523.7 (466 to 547) | 92.3% (91.4% to 92.5%) | 95.8% | 10.49 (9.80 to 10.70) |
+| C3 | Reference: base heuristic, full information (Delivery 3) | 1 | 19 | 472 | 91.7% | 95.4% | 10.04 |
+| C3 | Reference: heuristic with improvement, full information | 1 | 19 | 531 | 92.4% | 96.0% | 10.61 |
 | C4 | No heuristic (real flight) | | no record (22 positions; 17.99 equivalent by weight) | 0 | 75.3% | 81.8% | 0 |
-| C4 | Version 0 (Delivery 3), truck by truck | 30 | 19: 30 | 628.2 (610 to 652) | 90.9% (90.6% to 91.3%) | 93.8% | 11.97 (11.74 to 12.29) |
-| C4 | Version 2, truck by truck | 30 | 19: 30 | 693.7 (666 to 715) | 91.9% (91.4% to 92.2%) | 94.5% | 12.71 (12.36 to 12.97) |
-| C4 | Version 2 with the manifest, truck by truck | 30 | 18: 17, 19: 13 | 715.7 (692 to 729) | 92.2% (91.9% to 92.4%) | 94.8% | 12.99 (12.71 to 13.12) |
-| C4 | Reference: version 0, full information (Delivery 3) | 1 | 19 | 680 | 92.0% | 94.6% | 12.79 |
-| C4 | Reference: version 2, full information | 1 | 18 | 722 | 92.3% | 94.9% | 13.06 |
+| C4 | Base heuristic (Delivery 3), truck by truck | 30 | 19: 30 | 628.2 (610 to 652) | 90.9% (90.6% to 91.3%) | 93.8% | 11.97 (11.74 to 12.29) |
+| C4 | Heuristic with improvement, truck by truck | 30 | 19: 30 | 693.7 (666 to 715) | 91.9% (91.4% to 92.2%) | 94.5% | 12.71 (12.36 to 12.97) |
+| C4 | Heuristic with improvement and manifest, truck by truck | 30 | 18: 17, 19: 13 | 715.7 (692 to 729) | 92.2% (91.9% to 92.4%) | 94.8% | 12.99 (12.71 to 13.12) |
+| C4 | Reference: base heuristic, full information (Delivery 3) | 1 | 19 | 680 | 92.0% | 94.6% | 12.79 |
+| C4 | Reference: heuristic with improvement, full information | 1 | 18 | 722 | 92.3% | 94.9% | 13.06 |

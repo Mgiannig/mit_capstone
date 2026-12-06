@@ -8,14 +8,14 @@ Assumption: the blueberry pallets are at the airport before the first truck of
 flowers. They are planned first, as one batch, and go to the first contours; every
 truck of flowers is then planned on top of what is already built.
 
-* ``v0``: version 0 truck by truck (``Planner(improve=False)``).
-* ``v2m``: version 2 with the manifest (pallets and flowers), truck by truck.
+* ``v0``: base heuristic truck by truck (``Planner(improve=False)``).
+* ``v2m``: heuristic with improvement and manifest (pallets and flowers), truck by truck.
 
 A number of pallets n fits in an arrival order when, after the last truck, the n pallets
 and every flower box of the flight are loaded. For each flight the run starts at the
 largest n that fits with full information (``resultados_vuelos.json``) plus one and goes
 down until n fits in every arrival order tried. Arrival orders: the first ``--orders-v0``
-seeds for version 0 and the first ``--orders-v2`` for version 2 (same seeds as
+seeds for the base heuristic and the first ``--orders-v2`` for the heuristic with improvement (same seeds as
 ``research/batches``).
 
 Usage (from uld_planner/):

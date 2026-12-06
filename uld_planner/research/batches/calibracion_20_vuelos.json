@@ -774,6 +774,6 @@
  },
  "checks": [
   "Flights F01, F02, F09 and F11 give the stored calibration of C1 to C4 (calibration/resultados_v0_completa.json): 168 fields compared, no difference.",
-  "Run R2 of each of the 20 flights gives the extra boxes, the volume and the chargeable weight of the full-information run of version 0 of final20.py, and run R1 the same contours."
+  "Run R2 of each of the 20 flights gives the extra boxes, the volume and the chargeable weight of the full-information run of the base heuristic of final20.py, and run R1 the same contours."
  ]
 }

@@ -312,8 +312,8 @@
   "v2m": 41.1
  },
  "checks": [
-  "Without pallets, version 0 truck by truck is the run of research/batches in the 30 arrival orders of each flight (contours in use and boxes loaded equal resultados_final.json), and every flower box is loaded.",
-  "For each flight and builder the run goes down from the full information maximum plus one until a number of pallets fits in every arrival order tried (30 orders for version 0, 10 for version 2 with the manifest). One pallet more than the full information maximum fits in no arrival order.",
+  "Without pallets, base heuristic truck by truck is the run of research/batches in the 30 arrival orders of each flight (contours in use and boxes loaded equal resultados_final.json), and every flower box is loaded.",
+  "For each flight and builder the run goes down from the full information maximum plus one until a number of pallets fits in every arrival order tried (30 orders for the base heuristic, 10 for the heuristic with improvement and manifest). One pallet more than the full information maximum fits in no arrival order.",
   "In the 700 runs: no flower box stands on a pallet or above it; at most two pallets per contour; the gross weight stays within the payload of the 22 positions; the only thing the validator flags is the center of gravity tolerance."
  ]
 }

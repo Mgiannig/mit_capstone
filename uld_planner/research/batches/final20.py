@@ -1,7 +1,7 @@
 """The comparison of the final deliverable on the 20 candidate flights of Delivery 3.
 
 ``run.py final`` compares, on the four calibration flights, the real flight (no
-heuristic), version 0 and version 2 with the manifest, with the load arriving by
+heuristic), base heuristic and heuristic with improvement and manifest, with the load arriving by
 trucks. This script runs the same comparison, with the same code, on the 20 candidate
 flights of Delivery 3: the four calibration flights and the 16 that were eligible and
 were not selected. They are flights F01 to F20 of ``research/blueberries/flights20.py``
@@ -10,14 +10,14 @@ calibration.
 
 * Trucks: one truck per postharvest site, built by ``scripts/trucks.py`` from the same
   records (``calibration/cajas_por_guia.csv`` and ``data/flight_list.xlsx``).
-* Runs per flight: full information (version 0 and version 2) and 30 arrival orders
-  truck by truck (version 0 and version 2 with the manifest), with the measures of
+* Runs per flight: full information (base heuristic and heuristic with improvement) and 30 arrival orders
+  truck by truck (base heuristic and heuristic with improvement and manifest), with the measures of
   ``run.py``: contours used by what flew, optional extra boxes of run R2 that still
   fit, volume and chargeable weight with them.
 * The four calibration flights are not run again: their records are those of
   ``resultados_final.json`` (C1 to C4). ``check`` runs some of them again as F01, F02,
   F09 and F11 and compares.
-* Version 2 without the manifest is not run here: version 2 of the final deliverable
+* Heuristic with improvement without the manifest is not run here: heuristic with improvement of the final deliverable
   uses the manifest.
 
 It can be stopped and started again: every run is appended to
@@ -109,7 +109,7 @@ def one(task) -> dict:
 
 
 def tasks(flights) -> list:
-    """Short runs first; then version 2 with the manifest order by order, so that an
+    """Short runs first; then heuristic with improvement and manifest order by order, so that an
     interrupted run leaves the same orders done in every flight."""
     out = [(c, "trucks", s, "v0") for c in flights for s in range(ORDERS)]
     out += [(c, "full", None, a) for a in ("v0", "v2") for c in flights]

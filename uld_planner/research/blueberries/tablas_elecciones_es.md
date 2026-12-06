@@ -2,7 +2,7 @@
 
 ## Z1. Máximo de pallets con cada alternativa, en los 20 vuelos
 
-| Vuelo | Base: pallets en el centro, nada encima, pallets primero | Pallets contra un costado (sin la regla del centro) | Flor primero y pallets en las PAG que queden vacías | Flor encima permitida, apilando como la versión 0 | Regla SPLIT, nada encima | Regla SPLIT, flor encima permitida |
+| Vuelo | Base: pallets en el centro, nada encima, pallets primero | Pallets contra un costado (sin la regla del centro) | Flor primero y pallets en las PAG que queden vacías | Flor encima permitida, apilando como el heurístico base | Regla SPLIT, nada encima | Regla SPLIT, flor encima permitida |
 |---|---|---|---|---|---|---|
 | F01 (C1) | 5 | 4 | 2 | 6 | 5 | 7 |
 | F02 (C2) | 8 | 6 | 4 | 9 | 8 | 10 |
@@ -32,24 +32,24 @@
 | C1 | Base: pallets en el centro, nada encima, pallets primero | 5 | 3 | 1 | 0 | 0,0 | 0,0 | 0,96 |
 | C1 | Pallets contra un costado (sin la regla del centro) | 4 | 2 | 1 | 0 | 0,0 | 0,0 | 1,25 |
 | C1 | Flor primero y pallets en las PAG que queden vacías | 2 | 1 | 1 | 0 | 0,0 | 0,0 | 0,96 |
-| C1 | Flor encima permitida, apilando como la versión 0 | 6 | 3 | 1 | 30 | 66,1 | 66,1 | 0,96 |
+| C1 | Flor encima permitida, apilando como el heurístico base | 6 | 3 | 1 | 30 | 66,1 | 66,1 | 0,96 |
 | C1 | Regla SPLIT, nada encima | 5 | 3 | 1 | 0 | 0,0 | 0,0 | 0,96 |
 | C1 | Regla SPLIT, flor encima permitida | 7 | 4 | 1 | 98 | 96,7 | 97,3 | 0,96 |
 | C2 | Base: pallets en el centro, nada encima, pallets primero | 8 | 4 | 1 | 0 | 0,0 | 0,0 | 0,96 |
 | C2 | Pallets contra un costado (sin la regla del centro) | 6 | 3 | 1 | 0 | 0,0 | 0,0 | 1,25 |
 | C2 | Flor primero y pallets en las PAG que queden vacías | 4 | 2 | 0 | 0 | 0,0 | 0,0 | 0,96 |
-| C2 | Flor encima permitida, apilando como la versión 0 | 9 | 5 | 1 | 36 | 60,4 | 60,4 | 0,96 |
+| C2 | Flor encima permitida, apilando como el heurístico base | 9 | 5 | 1 | 36 | 60,4 | 60,4 | 0,96 |
 | C2 | Regla SPLIT, nada encima | 8 | 4 | 1 | 0 | 0,0 | 0,0 | 0,96 |
 | C2 | Regla SPLIT, flor encima permitida | 10 | 5 | 1 | 120 | 88,6 | 88,6 | 0,96 |
 | C3 | Base: pallets en el centro, nada encima, pallets primero | 12 | 6 | 1 | 0 | 0,0 | 0,0 | 0,96 |
 | C3 | Pallets contra un costado (sin la regla del centro) | 10 | 5 | 1 | 0 | 0,0 | 0,0 | 1,25 |
 | C3 | Flor primero y pallets en las PAG que queden vacías | 6 | 3 | 1 | 0 | 0,0 | 0,0 | 0,96 |
-| C3 | Flor encima permitida, apilando como la versión 0 | 15 | 8 | 0 | 75 | 68,1 | 68,1 | 0,96 |
+| C3 | Flor encima permitida, apilando como el heurístico base | 15 | 8 | 0 | 75 | 68,1 | 68,1 | 0,96 |
 | C3 | Regla SPLIT, nada encima | 12 | 6 | 1 | 0 | 0,0 | 0,0 | 0,96 |
 | C3 | Regla SPLIT, flor encima permitida | 16 | 8 | 1 | 134 | 85,8 | 93,6 | 0,96 |
 | C4 | Base: pallets en el centro, nada encima, pallets primero | 16 | 8 | 1 | 0 | 0,0 | 0,0 | 0,96 |
 | C4 | Pallets contra un costado (sin la regla del centro) | 12 | 6 | 1 | 0 | 0,0 | 0,0 | 1,25 |
 | C4 | Flor primero y pallets en las PAG que queden vacías | 6 | 3 | 0 | 0 | 0,0 | 0,0 | 0,96 |
-| C4 | Flor encima permitida, apilando como la versión 0 | 18 | 9 | 1 | 90 | 60,9 | 60,9 | 0,96 |
+| C4 | Flor encima permitida, apilando como el heurístico base | 18 | 9 | 1 | 90 | 60,9 | 60,9 | 0,96 |
 | C4 | Regla SPLIT, nada encima | 16 | 8 | 1 | 0 | 0,0 | 0,0 | 0,96 |
 | C4 | Regla SPLIT, flor encima permitida | 20 | 10 | 1 | 201 | 82,0 | 89,0 | 0,96 |

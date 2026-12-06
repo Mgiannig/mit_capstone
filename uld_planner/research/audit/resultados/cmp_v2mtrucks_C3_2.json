@@ -1,0 +1,1 @@
+[{"mode": "v2mtrucks", "flight": "C3", "seed": 2, "trucks": 13, "contours_code": 19, "contours_indep": 19, "mismatched": [], "worst_cm": 4e-06, "unplaced_code": {}, "unplaced_indep": {}, "moves_code": 12, "moves_indep": 12, "evals_code": 828, "constructions_indep": 3069, "sec_code": 45.2, "sec_indep": 30.8}]

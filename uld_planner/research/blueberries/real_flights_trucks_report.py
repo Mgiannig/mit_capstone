@@ -16,8 +16,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PKG = HERE.parents[1]
 FLIGHTS = ["C1", "C2", "C3", "C4"]
-NAME_ES = {"v0": "Versión 0, camión por camión", "v2m": "Versión 2 con el manifiesto, camión por camión"}
-NAME_EN = {"v0": "Version 0, truck by truck", "v2m": "Version 2 with the manifest, truck by truck"}
+NAME_ES = {"v0": "Heurístico base, camión por camión", "v2m": "Heurístico con mejora y manifiesto, camión por camión"}
+NAME_EN = {"v0": "Base heuristic, truck by truck", "v2m": "Heuristic with improvement and manifest, truck by truck"}
 
 
 def es(x, nd: int = 1) -> str:
@@ -56,10 +56,10 @@ def check(d, G):
             tried = sorted(n for (c, x, n) in G if c == cid and x == a and n > 0)
             assert tried == list(range(b, top + 1)) and all(len(G[(cid, a, n)]) == orders for n in tried), (cid, a, tried)
             assert not any(r["feasible"] for r in G[(cid, a, top)]), (cid, a, "one more than the full information maximum fits in some order")
-    notes.append(f"Without pallets, version 0 truck by truck is the run of research/batches in the {d['orders_v0']} arrival orders of each flight "
+    notes.append(f"Without pallets, base heuristic truck by truck is the run of research/batches in the {d['orders_v0']} arrival orders of each flight "
                  "(contours in use and boxes loaded equal resultados_final.json), and every flower box is loaded.")
     notes.append(f"For each flight and builder the run goes down from the full information maximum plus one until a number of pallets fits in every arrival order "
-                 f"tried ({d['orders_v0']} orders for version 0, {d['orders_v2']} for version 2 with the manifest). One pallet more than the full information maximum "
+                 f"tried ({d['orders_v0']} orders for the base heuristic, {d['orders_v2']} for the heuristic with improvement and manifest). One pallet more than the full information maximum "
                  "fits in no arrival order.")
     for rows in G.values():
         for r in rows:
@@ -71,10 +71,10 @@ def check(d, G):
 
 
 def table_main(d, G, lang):
-    head = (["Vuelo", "Máximo con información completa, versión 0", "Ídem, versión 2", "Por camiones, versión 0: pallets que entran en todos los órdenes",
-             "Por camiones, versión 2 con el manifiesto: pallets que entran en todos los órdenes"] if lang == "es" else
-            ["Flight", "Maximum with full information, version 0", "Same, version 2", "By trucks, version 0: pallets that fit in every arrival order",
-             "By trucks, version 2 with the manifest: pallets that fit in every arrival order"])
+    head = (["Vuelo", "Máximo con información completa, heurístico base", "Ídem, heurístico con mejora", "Por camiones, heurístico base: pallets que entran en todos los órdenes",
+             "Por camiones, heurístico con mejora y manifiesto: pallets que entran en todos los órdenes"] if lang == "es" else
+            ["Flight", "Maximum with full information, base heuristic", "Same, heuristic with improvement", "By trucks, base heuristic: pallets that fit in every arrival order",
+             "By trucks, heuristic with improvement and manifest: pallets that fit in every arrival order"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for cid in FLIGHTS:
         out.append("| " + " | ".join([cid, str(d["full_information_max"][f"{cid}|v0"]), str(d["full_information_max"][f"{cid}|v2"]),

@@ -21,13 +21,13 @@ flowers arrive.
 
 Two runs:
 
-* ``grid`` (version 0 truck by truck): every position from 0 to T, the 30 arrival
+* ``grid`` (base heuristic truck by truck): every position from 0 to T, the 30 arrival
   orders, and every number of pallets from 1 to the full information maximum of
-  version 0 plus one. Written to ``resultados_camiones_juntos_v0.csv``.
-* ``v2m`` (version 2 with the manifest, truck by truck): the first 10 arrival orders.
+  base heuristic plus one. Written to ``resultados_camiones_juntos_v0.csv``.
+* ``v2m`` (heuristic with improvement and manifest, truck by truck): the first 10 arrival orders.
   ``--case drawn``: each order with one position drawn for it (``drawn``).
   ``--case last``: the blueberry truck arrives after the last truck of flowers. For
-  each order the search starts at the largest number that fits with version 0 in that
+  each order the search starts at the largest number that fits with the base heuristic in that
   order and position, goes up while it fits and down while it does not. Then the
   largest number that fits in the 10 cases is confirmed in every one of them. Written
   to ``resultados_camiones_juntos_v2m.json`` and ``resultados_camiones_juntos_v2m_ultimo.json``.
@@ -122,7 +122,7 @@ def grid(flights) -> None:
 
 
 def grid_max() -> dict:
-    """(flight, seed, position) -> largest number of pallets that fits with version 0."""
+    """(flight, seed, position) -> largest number of pallets that fits with the base heuristic."""
     out = {}
     with GRID.open(encoding="utf8") as f:
         for r in csv.DictReader(f):
@@ -158,7 +158,7 @@ def v2m(flights, case: str) -> None:
                     runs.append(r)
                 out.write_text(json.dumps({"orders": ORDERS_V2, "case": case, "runs": runs}, indent=1), encoding="utf8")
 
-            # First the largest number that fits with version 0 in each case, then up or down from it.
+            # First the largest number that fits with the base heuristic in each case, then up or down from it.
             todo = {(s, p): start.get((cid, s, p), 0) for s, p in cases}
             best = {}
             while todo:

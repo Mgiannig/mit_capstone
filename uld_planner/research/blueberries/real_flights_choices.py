@@ -4,7 +4,7 @@ The runs of ``real_flights.py`` and ``real_flights_20.py`` build mixed contours 
 way: up to two blueberry pallets in the middle of a contour, nothing on them, and the
 pallets placed before the flowers. This script compares each of those three choices
 with its alternative, on the 20 candidate flights, with full information and the engine
-of version 0. The question is the same: with every flower box of the flight on board,
+of the base heuristic. The question is the same: with every flower box of the flight on board,
 how many full pallets fit?
 
 * ``side``: no core. The pallets are placed as ordinary boxes, on the floor from the
@@ -15,13 +15,13 @@ how many full pallets fit?
   (pallets first).
 * ``top_v0`` and ``top_split``: flowers may stand on the pallets, with no weight limit
   (the most favorable case; nothing says how much weight a pallet takes). ``top_v0``
-  stacks as version 0 does (one stack on each pallet) and ``top_split`` lets several
-  stacks share the top of a pallet (rule SPLIT of version 2). Against ``v0`` and
+  stacks as the base heuristic does (one stack on each pallet) and ``top_split`` lets several
+  stacks share the top of a pallet (rule SPLIT of the heuristic with improvement). Against ``v0`` and
   against ``base_split`` (rule SPLIT with nothing on the pallets).
 
-``top_*`` and ``base_split`` use a builder written here, because version 0 never puts a
+``top_*`` and ``base_split`` use a builder written here, because the base heuristic never puts a
 box on a blueberry core: it is the loop of ``columns.build`` with the fill of
-``rebuild.py``. With the rule of version 0 and nothing on the pallets it gives the plan
+``rebuild.py``. With the rule of the base heuristic and nothing on the pallets it gives the plan
 of ``columns.build`` box by box (checked in ``check_builder``). ``columns.py`` and
 ``rebuild.py`` are not modified.
 
@@ -126,7 +126,7 @@ def one(args) -> dict:
 
 
 def check_builder(cid: str = "F01", ns=(0, 3, 5, 6)) -> None:
-    """The builder of this script with the rule of version 0 and nothing on the pallets
+    """The builder of this script with the rule of the base heuristic and nothing on the pallets
     is ``columns.build``: same boxes in the same places."""
     for n in ns:
         a, _, _, types, _, _ = rf.build(cid, n, "v0")

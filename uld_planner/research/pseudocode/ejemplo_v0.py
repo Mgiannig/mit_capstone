@@ -1,4 +1,4 @@
-"""Small example for the pseudocode of version 0 (claude/heuristicos-pseudocodigos.md).
+"""Small example for the pseudocode of the base heuristic (claude/heuristicos-pseudocodigos.md).
 
 One PAG contour and a handful of boxes of three types of Table 4.1 of Delivery 3
 (catalog dimensions, not the calibrated ones). Prints, column by column, what

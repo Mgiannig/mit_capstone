@@ -5,6 +5,8 @@ Original: `papers heuristics/RESUMEN_VNS_ALNS.md`. Copia: doc `claude/papers-vns
 
 Los advisors los nombraron el 23-nov (`meetings/23-11-2026.txt`): Chris mencionó Variable Neighborhood Search (VNS) y Adaptive Large Neighborhood Search (ALNS) como fuentes de ideas, y Mauricio pidió revisarlos sin profundizar tanto que retrase el trabajo.
 
+**Nombres (6-dic-2026).** "Heurístico base" es el heurístico del D3 y "heurístico con mejora" es el que le suma la fase de mejora (destruir y reconstruir). Hasta el 6-dic se llamaban "versión 0" y "versión 2" (`DECISIONES.md` 52); el código y los nombres de archivos conservan `v0` y `v2`.
+
 ## 0. Qué pude leer y cómo
 
 **Aviso sobre el método de lectura.** Estos textos no están en la carpeta. Los leí con la herramienta de lectura web, que abre el PDF y me devuelve un informe técnico según las preguntas que le hago (algoritmos, fórmulas, secciones). No es lo mismo que tener el PDF abierto: antes de citar un detalle en el manuscrito conviene que alguien del equipo lo confirme contra el original. Los links están abajo para bajarlos a esta carpeta; yo no puedo descargarlos desde acá.
@@ -50,11 +52,11 @@ Fuentes: resumen de Mladenović y Hansen (1997) y revisión de Brimberg y otros 
 - **Primera mejora o mejor mejora.** Primera mejora acepta el primer vecino mejor que encuentra; mejor mejora mira todo el vecindario y elige el mejor. La revisión dice que la primera suele ser más rápida y a menudo mejor cuando se parte de soluciones al azar, y cita un estudio de Hansen y Mladenović (2006) que sugiere lo contrario cuando la solución de partida ya es buena.
 - **Menos es más.** La revisión propone medir también la simpleza: cuántos ingredientes usa un método. Un método con menos ingredientes que da resultados igual de buenos e igual de rápido se considera mejor.
 
-## 3. Qué tomamos para la versión 2
+## 3. Qué tomamos para el heurístico con mejora
 
-| Idea del paper | Cómo queda en la versión 2 |
+| Idea del paper | Cómo queda en el heurístico con mejora |
 |---|---|
-| Destruir una parte y reparar con una heurística golosa que ya existe (LNS) | Destruir: las cajas del camión que acaba de llegar que están en una PAG y en las que siguen vuelven al stock. Reparar: la versión 0 del D3, con otra regla en esa PAG |
+| Destruir una parte y reparar con una heurística golosa que ya existe (LNS) | Destruir: las cajas del camión que acaba de llegar que están en una PAG y en las que siguen vuelven al stock. Reparar: el heurístico base del D3, con otra regla en esa PAG |
 | Aceptar solo mejoras (regla más simple de LNS) | Igual. Es lo que pidió Mauricio: si la solución nueva es peor, se conserva la anterior. Además deja el método determinista |
 | Grado de destrucción | Lo fija la PAG elegida: desde "solo la última PAG" hasta "todo lo que trajo el camión" |
 | Varios métodos que compiten y cuyo desempeño se registra (ALNS) | Tres reglas (V0, SPLIT, AREA). Se registra cuántas reconstrucciones aceptadas dio cada una y con qué regla quedó cada PAG. Es el informe por operador que pidió Mauricio |
@@ -63,9 +65,9 @@ Fuentes: resumen de Mladenović y Hansen (1997) y revisión de Brimberg y otros 
 | Sacudida al azar para escapar de óptimos locales (VNS) | **No se toma.** El método queda como un descenso (VND): no hay sorteos y no hace falta repetir corridas |
 | Primera mejora o mejor mejora | Usamos primera mejora. Como partimos de una solución buena, probé también mejor mejora: da el mismo resultado en seis de las ocho corridas de calibración y cuesta más (`claude/baches-camiones-resultados.md`, sección 8) |
 | Menos es más | Dos reglas nuevas y dos vecindarios, y se mide qué aporta cada pieza por separado (`claude/heuristico-v2-diseno.md`, 6.3, y el informe por operador de `claude/baches-camiones-resultados.md`, 5.4) |
-| El último subproblema queda mal resuelto cuando se llenan de a uno (LNS) | Es lo que le pasa a la versión 0 con la última PAG. El criterio "mejor" de la versión 2 incluye usar menos PAG y vaciar la última |
+| El último subproblema queda mal resuelto cuando se llenan de a uno (LNS) | Es lo que le pasa al heurístico base con la última PAG. El criterio "mejor" del heurístico con mejora incluye usar menos PAG y vaciar la última |
 
-**Cómo nombrar el método.** La versión 2 es una búsqueda por destrucción y reconstrucción (la familia de LNS y de "ruin and recreate") en la que los movimientos se recorren de forma sistemática, como en un descenso por vecindarios variables (VND). No es ALNS, porque no elige operadores por ruleta ni ajusta pesos, y no es VNS completo, porque no tiene sacudida.
+**Cómo nombrar el método.** El heurístico con mejora es una búsqueda por destrucción y reconstrucción (la familia de LNS y de "ruin and recreate") en la que los movimientos se recorren de forma sistemática, como en un descenso por vecindarios variables (VND). No es ALNS, porque no elige operadores por ruleta ni ajusta pesos, y no es VNS completo, porque no tiene sacudida.
 
 ## 4. Referencias
 

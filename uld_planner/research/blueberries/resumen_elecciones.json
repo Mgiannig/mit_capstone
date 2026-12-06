@@ -415,7 +415,7 @@
  },
  "runs": 4500,
  "checks": [
-  "The builder written for the runs with flowers on the pallets, used with the rule of version 0 and nothing on the pallets, gives the plan of columns.build box by box (checked on F01 with 0, 3, 5 and 6 pallets).",
+  "The builder written for the runs with flowers on the pallets, used with the rule of the base heuristic and nothing on the pallets, gives the plan of columns.build box by box (checked on F01 with 0, 3, 5 and 6 pallets).",
   "In the 4500 runs: at most two pallets per contour; the gross weight stays within the payload of the 22 positions; the only thing the validator flags is the center of gravity tolerance; no flower box stands on a pallet except in the two alternatives that allow it. For every flight and alternative the numbers of pallets that fit run from 0 to the maximum, with no gaps.",
   "Flowers first gives, in the 20 flights, the maximum of the exclusive contours of resultados_20_vuelos.json: the pallets only get the contours the flowers leave empty."
  ]

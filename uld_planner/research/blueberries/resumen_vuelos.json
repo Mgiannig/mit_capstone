@@ -493,9 +493,9 @@
   "v0x": 180
  },
  "checks": [
-  "Version 0 without pallets is run R1 of the calibration in the four flights (boxes, contours in use, gross weight, volume used and payload equal calibration/resultados_v0_completa.json).",
-  "Version 0: 45 runs per flight (0 to 44 pallets); the feasible numbers are 0 to the maximum, without gaps. Version 2: feasible from the maximum of version 0 to its own maximum, and the three numbers after its maximum are not feasible.",
-  "Reference with exclusive contours (version 0, 45 runs per flight): the feasible numbers are 0 to the maximum, without gaps, and no contour with pallets holds flowers.",
+  "Base heuristic without pallets is run R1 of the calibration in the four flights (boxes, contours in use, gross weight, volume used and payload equal calibration/resultados_v0_completa.json).",
+  "Base heuristic: 45 runs per flight (0 to 44 pallets); the feasible numbers are 0 to the maximum, without gaps. Heuristic with improvement: feasible from the maximum of the base heuristic to its own maximum, and the three numbers after its maximum are not feasible.",
+  "Reference with exclusive contours (base heuristic, 45 runs per flight): the feasible numbers are 0 to the maximum, without gaps, and no contour with pallets holds flowers.",
   "In the 381 runs: no flower box stands on a pallet or above it; with mixed contours, at most two pallets per contour, at least 25 cm from the edges of the base; the gross weight stays within the payload of the 22 positions; the only thing the validator flags is the center of gravity tolerance. A number of pallets counts as feasible only when every pallet and every flower box of the flight is loaded."
  ]
 }
