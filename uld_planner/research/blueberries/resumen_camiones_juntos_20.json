@@ -1,0 +1,635 @@
+{
+ "orders": 30,
+ "flights": {
+  "F01": {
+   "calibration_id": "C1",
+   "trucks": 13,
+   "full_information": 5,
+   "v0_cases": 420,
+   "v0_cases_done": 420,
+   "v0": {
+    "always": 2,
+    "median": 4.0,
+    "max": 5,
+    "before": 4,
+    "share_before": 0.919047619047619,
+    "last": 2,
+    "runs": 1561
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 2,
+    "last_all_v0": 2,
+    "drawn_before": 28,
+    "drawn_before_v0": 28,
+    "more": 24,
+    "same": 34,
+    "fewer": 0,
+    "cases": 58,
+    "largest_difference": 1,
+    "seconds_per_run": 35.1,
+    "hours": 1.37
+   }
+  },
+  "F02": {
+   "calibration_id": "C2",
+   "trucks": 17,
+   "full_information": 8,
+   "v0_cases": 540,
+   "v0_cases_done": 540,
+   "v0": {
+    "always": 2,
+    "median": 6.0,
+    "max": 7,
+    "before": 6,
+    "share_before": 0.85,
+    "last": 2,
+    "runs": 2218
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 2,
+    "last_all_v0": 2,
+    "drawn_before": 27,
+    "drawn_before_v0": 26,
+    "more": 44,
+    "same": 16,
+    "fewer": 0,
+    "cases": 60,
+    "largest_difference": 2,
+    "seconds_per_run": 52.2,
+    "hours": 2.64
+   }
+  },
+  "F03": {
+   "calibration_id": null,
+   "trucks": 12,
+   "full_information": 6,
+   "v0_cases": 390,
+   "v0_cases_done": 390,
+   "v0": {
+    "always": 2,
+    "median": 5.0,
+    "max": 6,
+    "before": 5,
+    "share_before": 0.8435897435897436,
+    "last": 2,
+    "runs": 1452
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 2,
+    "last_all_v0": 2,
+    "drawn_before": 28,
+    "drawn_before_v0": 27,
+    "more": 24,
+    "same": 34,
+    "fewer": 0,
+    "cases": 58,
+    "largest_difference": 2,
+    "seconds_per_run": 36.6,
+    "hours": 1.43
+   }
+  },
+  "F04": {
+   "calibration_id": null,
+   "trucks": 15,
+   "full_information": 9,
+   "v0_cases": 480,
+   "v0_cases_done": 480,
+   "v0": {
+    "always": 4,
+    "median": 8.0,
+    "max": 8,
+    "before": 8,
+    "share_before": 0.8729166666666667,
+    "last": 4,
+    "runs": 1770
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 4,
+    "last_all_v0": 4,
+    "drawn_before": 29,
+    "drawn_before_v0": 29,
+    "more": 28,
+    "same": 31,
+    "fewer": 0,
+    "cases": 59,
+    "largest_difference": 2,
+    "seconds_per_run": 44.7,
+    "hours": 2.16
+   }
+  },
+  "F05": {
+   "calibration_id": null,
+   "trucks": 21,
+   "full_information": 9,
+   "v0_cases": 660,
+   "v0_cases_done": 660,
+   "v0": {
+    "always": 2,
+    "median": 8.0,
+    "max": 9,
+    "before": 7,
+    "share_before": 0.8651515151515151,
+    "last": 2,
+    "runs": 2479
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 4,
+    "last_all_v0": 2,
+    "drawn_before": 27,
+    "drawn_before_v0": 27,
+    "more": 27,
+    "same": 33,
+    "fewer": 0,
+    "cases": 60,
+    "largest_difference": 2,
+    "seconds_per_run": 52.5,
+    "hours": 2.35
+   }
+  },
+  "F06": {
+   "calibration_id": null,
+   "trucks": 12,
+   "full_information": 10,
+   "v0_cases": 390,
+   "v0_cases_done": 390,
+   "v0": {
+    "always": 4,
+    "median": 10.0,
+    "max": 10,
+    "before": 10,
+    "share_before": 0.8128205128205128,
+    "last": 4,
+    "runs": 1090
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 4,
+    "last_all_v0": 4,
+    "drawn_before": 26,
+    "drawn_before_v0": 26,
+    "more": 24,
+    "same": 34,
+    "fewer": 0,
+    "cases": 58,
+    "largest_difference": 2,
+    "seconds_per_run": 31.8,
+    "hours": 1.4
+   }
+  },
+  "F07": {
+   "calibration_id": null,
+   "trucks": 17,
+   "full_information": 12,
+   "v0_cases": 540,
+   "v0_cases_done": 540,
+   "v0": {
+    "always": 4,
+    "median": 10.0,
+    "max": 10,
+    "before": 10,
+    "share_before": 0.8296296296296296,
+    "last": 4,
+    "runs": 2348
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 4,
+    "last_all_v0": 4,
+    "drawn_before": 29,
+    "drawn_before_v0": 29,
+    "more": 29,
+    "same": 31,
+    "fewer": 0,
+    "cases": 60,
+    "largest_difference": 2,
+    "seconds_per_run": 48.4,
+    "hours": 2.2
+   }
+  },
+  "F08": {
+   "calibration_id": null,
+   "trucks": 18,
+   "full_information": 12,
+   "v0_cases": 570,
+   "v0_cases_done": 570,
+   "v0": {
+    "always": 4,
+    "median": 10.0,
+    "max": 11,
+    "before": 10,
+    "share_before": 0.7771929824561403,
+    "last": 4,
+    "runs": 2482
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 4,
+    "last_all_v0": 4,
+    "drawn_before": 28,
+    "drawn_before_v0": 25,
+    "more": 27,
+    "same": 33,
+    "fewer": 0,
+    "cases": 60,
+    "largest_difference": 2,
+    "seconds_per_run": 42.0,
+    "hours": 1.86
+   }
+  },
+  "F09": {
+   "calibration_id": "C3",
+   "trucks": 13,
+   "full_information": 12,
+   "v0_cases": 420,
+   "v0_cases_done": 420,
+   "v0": {
+    "always": 4,
+    "median": 11.0,
+    "max": 12,
+    "before": 10,
+    "share_before": 0.8095238095238095,
+    "last": 4,
+    "runs": 1392
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 6,
+    "last_all_v0": 4,
+    "drawn_before": 27,
+    "drawn_before_v0": 27,
+    "more": 47,
+    "same": 11,
+    "fewer": 0,
+    "cases": 58,
+    "largest_difference": 2,
+    "seconds_per_run": 31.3,
+    "hours": 1.71
+   }
+  },
+  "F10": {
+   "calibration_id": null,
+   "trucks": 17,
+   "full_information": 12,
+   "v0_cases": 540,
+   "v0_cases_done": 540,
+   "v0": {
+    "always": 4,
+    "median": 10.0,
+    "max": 12,
+    "before": 10,
+    "share_before": 0.8592592592592593,
+    "last": 4,
+    "runs": 2175
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 4,
+    "last_all_v0": 4,
+    "drawn_before": 29,
+    "drawn_before_v0": 27,
+    "more": 46,
+    "same": 14,
+    "fewer": 0,
+    "cases": 60,
+    "largest_difference": 2,
+    "seconds_per_run": 38.4,
+    "hours": 2.16
+   }
+  },
+  "F11": {
+   "calibration_id": "C4",
+   "trucks": 11,
+   "full_information": 16,
+   "v0_cases": 360,
+   "v0_cases_done": 360,
+   "v0": {
+    "always": 6,
+    "median": 14.0,
+    "max": 15,
+    "before": 14,
+    "share_before": 0.6861111111111111,
+    "last": 6,
+    "runs": 1354
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 6,
+    "last_all_v0": 6,
+    "drawn_before": 24,
+    "drawn_before_v0": 23,
+    "more": 30,
+    "same": 28,
+    "fewer": 0,
+    "cases": 58,
+    "largest_difference": 2,
+    "seconds_per_run": 30.1,
+    "hours": 1.34
+   }
+  },
+  "F12": {
+   "calibration_id": null,
+   "trucks": 12,
+   "full_information": 15,
+   "v0_cases": 390,
+   "v0_cases_done": 390,
+   "v0": {
+    "always": 6,
+    "median": 14.0,
+    "max": 15,
+    "before": 12,
+    "share_before": 0.8153846153846154,
+    "last": 6,
+    "runs": 1461
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 6,
+    "last_all_v0": 6,
+    "drawn_before": 28,
+    "drawn_before_v0": 28,
+    "more": 21,
+    "same": 37,
+    "fewer": 0,
+    "cases": 58,
+    "largest_difference": 2,
+    "seconds_per_run": 33.8,
+    "hours": 1.39
+   }
+  },
+  "F13": {
+   "calibration_id": null,
+   "trucks": 21,
+   "full_information": 16,
+   "v0_cases": 660,
+   "v0_cases_done": 660,
+   "v0": {
+    "always": 6,
+    "median": 14.0,
+    "max": 15,
+    "before": 14,
+    "share_before": 0.7515151515151515,
+    "last": 6,
+    "runs": 2665
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 6,
+    "last_all_v0": 6,
+    "drawn_before": 24,
+    "drawn_before_v0": 24,
+    "more": 31,
+    "same": 29,
+    "fewer": 0,
+    "cases": 60,
+    "largest_difference": 2,
+    "seconds_per_run": 42.7,
+    "hours": 2.05
+   }
+  },
+  "F14": {
+   "calibration_id": null,
+   "trucks": 19,
+   "full_information": 20,
+   "v0_cases": 600,
+   "v0_cases_done": 600,
+   "v0": {
+    "always": 8,
+    "median": 18.0,
+    "max": 20,
+    "before": 18,
+    "share_before": 0.675,
+    "last": 8,
+    "runs": 2127
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 8,
+    "last_all_v0": 8,
+    "drawn_before": 24,
+    "drawn_before_v0": 23,
+    "more": 45,
+    "same": 15,
+    "fewer": 0,
+    "cases": 60,
+    "largest_difference": 3,
+    "seconds_per_run": 33.2,
+    "hours": 1.83
+   }
+  },
+  "F15": {
+   "calibration_id": null,
+   "trucks": 22,
+   "full_information": 25,
+   "v0_cases": 690,
+   "v0_cases_done": 690,
+   "v0": {
+    "always": 10,
+    "median": 24.0,
+    "max": 24,
+    "before": 23,
+    "share_before": 0.6173913043478261,
+    "last": 10,
+    "runs": 2230
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 12,
+    "last_all_v0": 10,
+    "drawn_before": 21,
+    "drawn_before_v0": 20,
+    "more": 34,
+    "same": 26,
+    "fewer": 0,
+    "cases": 60,
+    "largest_difference": 2,
+    "seconds_per_run": 38.1,
+    "hours": 1.86
+   }
+  },
+  "F16": {
+   "calibration_id": null,
+   "trucks": 13,
+   "full_information": 26,
+   "v0_cases": 420,
+   "v0_cases_done": 420,
+   "v0": {
+    "always": 10,
+    "median": 21.0,
+    "max": 26,
+    "before": 22,
+    "share_before": 0.4857142857142857,
+    "last": 10,
+    "runs": 1734
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 12,
+    "last_all_v0": 10,
+    "drawn_before": 16,
+    "drawn_before_v0": 16,
+    "more": 8,
+    "same": 50,
+    "fewer": 0,
+    "cases": 58,
+    "largest_difference": 2,
+    "seconds_per_run": 12.9,
+    "hours": 0.46
+   }
+  },
+  "F17": {
+   "calibration_id": null,
+   "trucks": 2,
+   "full_information": 28,
+   "v0_cases": 90,
+   "v0_cases_done": 90,
+   "v0": {
+    "always": 12,
+    "median": 28.0,
+    "max": 28,
+    "before": 28,
+    "share_before": 0.5333333333333333,
+    "last": 12,
+    "runs": 228
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 12,
+    "last_all_v0": 12,
+    "drawn_before": 21,
+    "drawn_before_v0": 21,
+    "more": 1,
+    "same": 51,
+    "fewer": 0,
+    "cases": 52,
+    "largest_difference": 2,
+    "seconds_per_run": 7.8,
+    "hours": 0.23
+   }
+  },
+  "F18": {
+   "calibration_id": null,
+   "trucks": 15,
+   "full_information": 34,
+   "v0_cases": 480,
+   "v0_cases_done": 480,
+   "v0": {
+    "always": 16,
+    "median": 28.0,
+    "max": 32,
+    "before": 30,
+    "share_before": 0.4875,
+    "last": 16,
+    "runs": 1575
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 16,
+    "last_all_v0": 16,
+    "drawn_before": 17,
+    "drawn_before_v0": 17,
+    "more": 12,
+    "same": 47,
+    "fewer": 0,
+    "cases": 59,
+    "largest_difference": 2,
+    "seconds_per_run": 21.0,
+    "hours": 0.78
+   }
+  },
+  "F19": {
+   "calibration_id": null,
+   "trucks": 10,
+   "full_information": 39,
+   "v0_cases": 330,
+   "v0_cases_done": 330,
+   "v0": {
+    "always": 18,
+    "median": 32.0,
+    "max": 40,
+    "before": 38,
+    "share_before": 0.36666666666666664,
+    "last": 18,
+    "runs": 816
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 18,
+    "last_all_v0": 18,
+    "drawn_before": 11,
+    "drawn_before_v0": 11,
+    "more": 8,
+    "same": 50,
+    "fewer": 0,
+    "cases": 58,
+    "largest_difference": 2,
+    "seconds_per_run": 10.7,
+    "hours": 0.38
+   }
+  },
+  "F20": {
+   "calibration_id": null,
+   "trucks": 4,
+   "full_information": 44,
+   "v0_cases": 150,
+   "v0_cases_done": 150,
+   "v0": {
+    "always": 32,
+    "median": 38.0,
+    "max": 44,
+    "before": 44,
+    "share_before": 0.2,
+    "last": 32,
+    "runs": 300
+   },
+   "v2m": {
+    "last_orders": 30,
+    "drawn_orders": 30,
+    "last_all": 32,
+    "last_all_v0": 32,
+    "drawn_before": 7,
+    "drawn_before_v0": 7,
+    "more": 0,
+    "same": 57,
+    "fewer": 0,
+    "cases": 57,
+    "largest_difference": 0,
+    "seconds_per_run": 1.4,
+    "hours": 0.04
+   }
+  }
+ },
+ "totals": {
+  "flights_with_v0": 20,
+  "v0_cases": 9120,
+  "v0_runs": 33457,
+  "v2m_cases": 1171,
+  "v2m_more": 510,
+  "v2m_same": 661,
+  "v2m_fewer": 0,
+  "v2m_hours": 29.6
+ }
+}

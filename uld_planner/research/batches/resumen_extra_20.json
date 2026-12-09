@@ -1,0 +1,5959 @@
+{
+ "flights": {
+  "F01": {
+   "calibration_id": "C1",
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 40.13333333333333,
+    "cg_fewer": 11,
+    "cg_same": 19,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 4.466666666666667,
+    "cg_fewer": 11,
+    "cg_same": 14,
+    "cg_more": 5,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 44.6,
+    "cg_fewer": 17,
+    "cg_same": 13,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 153.23333333333332,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 193.36666666666667,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       26
+      ],
+      "contours": [
+       21,
+       22
+      ],
+      "contours_mean": 21.966666666666665,
+      "extra": 120.66666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       26
+      ],
+      "contours": [
+       21,
+       22
+      ],
+      "contours_mean": 21.033333333333335,
+      "extra": 149.5,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       26
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 188.1,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 148.2,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 193.9,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       23
+      ],
+      "contours": [
+       21,
+       22
+      ],
+      "contours_mean": 21.9,
+      "extra": 126,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       23
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 163.3,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 150.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 192.1,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       7
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 163.3,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       7
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 205.2,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 181.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 203.6,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 21,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       4,
+       5
+      ],
+      "waiting_max": 0,
+      "orders_without_waiting": 30
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       5
+      ],
+      "waiting_max": 0,
+      "orders_without_waiting": 30
+     }
+    },
+    "v2": {
+     "plan_contours": 21,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       6
+      ],
+      "waiting_max": 18,
+      "orders_without_waiting": 3
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       6
+      ],
+      "waiting_max": 18,
+      "orders_without_waiting": 1
+     }
+    }
+   }
+  },
+  "F02": {
+   "calibration_id": "C2",
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 2,
+    "same": 28,
+    "more": 0,
+    "extra": 40.833333333333336,
+    "cg_fewer": 25,
+    "cg_same": 5,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 15,
+    "same": 15,
+    "more": 0,
+    "extra": 10.466666666666667,
+    "cg_fewer": 3,
+    "cg_same": 26,
+    "cg_more": 1,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 17,
+    "same": 13,
+    "more": 0,
+    "extra": 51.3,
+    "cg_fewer": 26,
+    "cg_same": 4,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 304.76666666666665,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.933333333333334,
+      "extra": 345.6,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       34
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 264.3666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       34
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 322.6,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       34
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.7,
+      "extra": 352.3,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       22
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 281.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       22
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.9,
+      "extra": 346.2,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       32
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 231.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       32
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 304.3,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 306.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.9,
+      "extra": 347.4,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 312.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.5,
+      "extra": 358.5,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 327.2,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.2,
+      "extra": 367.8,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       7
+      ],
+      "waiting_max": 22,
+      "orders_without_waiting": 4
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       8
+      ],
+      "waiting_max": 21,
+      "orders_without_waiting": 1
+     }
+    },
+    "v2": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       7
+      ],
+      "waiting_max": 22,
+      "orders_without_waiting": 4
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       8
+      ],
+      "waiting_max": 21,
+      "orders_without_waiting": 1
+     }
+    }
+   }
+  },
+  "F03": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 25.1,
+    "cg_fewer": 0,
+    "cg_same": 17,
+    "cg_more": 13,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 5.5,
+    "cg_fewer": 2,
+    "cg_same": 28,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 30.6,
+    "cg_fewer": 0,
+    "cg_same": 19,
+    "cg_more": 11,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 167.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 192.7,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 147.03333333333333,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 169.56666666666666,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 198.9,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 168.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 189.4,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 159.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 173.4,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 167.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 197.6,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 182.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 202.5,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 188.2,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 203.2,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 21,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       8
+      ],
+      "waiting_max": 35,
+      "orders_without_waiting": 10
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       8
+      ],
+      "waiting_max": 19,
+      "orders_without_waiting": 0
+     }
+    },
+    "v2": {
+     "plan_contours": 21,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       11
+      ],
+      "waiting_max": 56,
+      "orders_without_waiting": 1
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       10
+      ],
+      "waiting_max": 32,
+      "orders_without_waiting": 0
+     }
+    }
+   }
+  },
+  "F04": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 64.13333333333334,
+    "cg_fewer": 11,
+    "cg_same": 18,
+    "cg_more": 1,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 14.5,
+    "cg_fewer": 8,
+    "cg_same": 17,
+    "cg_more": 5,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 78.63333333333334,
+    "cg_fewer": 14,
+    "cg_same": 15,
+    "cg_more": 1,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 275,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 339.1333333333333,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       30
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 247.03333333333333,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       30
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 306.8,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       30
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 346.9,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       19
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.2,
+      "extra": 265.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       19
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 329.2,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       28
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 241.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       28
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.1,
+      "extra": 292.7,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 272.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 339.6,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       8
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 278.8,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       8
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 362.4,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 285.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 377.6,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       11
+      ],
+      "waiting_max": 34,
+      "orders_without_waiting": 1
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       10
+      ],
+      "waiting_max": 29,
+      "orders_without_waiting": 1
+     }
+    },
+    "v2": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       11
+      ],
+      "waiting_max": 34,
+      "orders_without_waiting": 1
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       10
+      ],
+      "waiting_max": 30,
+      "orders_without_waiting": 1
+     }
+    }
+   }
+  },
+  "F05": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 3,
+    "same": 27,
+    "more": 0,
+    "extra": 59.2,
+    "cg_fewer": 4,
+    "cg_same": 22,
+    "cg_more": 4,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 12.833333333333334,
+    "cg_fewer": 6,
+    "cg_same": 21,
+    "cg_more": 3,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 3,
+    "same": 27,
+    "more": 0,
+    "extra": 72.03333333333333,
+    "cg_fewer": 8,
+    "cg_same": 17,
+    "cg_more": 5,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.1,
+      "extra": 261.43333333333334,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 320.6333333333333,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       42
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.966666666666665,
+      "extra": 228.06666666666666,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       42
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.2,
+      "extra": 262.6333333333333,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       42
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 305.6,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.5,
+      "extra": 244.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 310.6,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       32
+      ],
+      "contours": [
+       21,
+       21
+      ],
+      "contours_mean": 21,
+      "extra": 225.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       32
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.3,
+      "extra": 255.9,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       20,
+       21
+      ],
+      "contours_mean": 20.1,
+      "extra": 262,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 318.4,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 261.8,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 336.1,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 279.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 335.5,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       8,
+       11
+      ],
+      "waiting_max": 47,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       8,
+       11
+      ],
+      "waiting_max": 22,
+      "orders_without_waiting": 0
+     }
+    },
+    "v2": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       12
+      ],
+      "waiting_max": 68,
+      "orders_without_waiting": 5
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       12
+      ],
+      "waiting_max": 39,
+      "orders_without_waiting": 2
+     }
+    }
+   }
+  },
+  "F06": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 90.33333333333333,
+    "cg_fewer": 9,
+    "cg_same": 21,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": -5.9,
+    "cg_fewer": 12,
+    "cg_same": 17,
+    "cg_more": 1,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 84.43333333333334,
+    "cg_fewer": 20,
+    "cg_same": 10,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 325.23333333333335,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 415.56666666666666,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 298.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 374.3666666666667,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 384.8,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       14
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 317,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       14
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 419,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 290.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 366.5,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 323,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 417.1,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 326.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 419.8,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 332.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 428.4,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       8,
+       10
+      ],
+      "waiting_max": 53,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       8,
+       10
+      ],
+      "waiting_max": 37,
+      "orders_without_waiting": 0
+     }
+    },
+    "v2": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       12
+      ],
+      "waiting_max": 94,
+      "orders_without_waiting": 1
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       10
+      ],
+      "waiting_max": 69,
+      "orders_without_waiting": 0
+     }
+    }
+   }
+  },
+  "F07": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 83.33333333333333,
+    "cg_fewer": 18,
+    "cg_same": 10,
+    "cg_more": 2,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 3,
+    "same": 27,
+    "more": 0,
+    "extra": 15.533333333333333,
+    "cg_fewer": 8,
+    "cg_same": 22,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 3,
+    "same": 27,
+    "more": 0,
+    "extra": 98.86666666666666,
+    "cg_fewer": 24,
+    "cg_same": 6,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 441.3666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 524.7,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       34
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 382.6333333333333,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       34
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 472.8333333333333,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       34
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 515.8,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 419.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.9,
+      "extra": 527.9,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       30
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 384.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       30
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 465.1,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 442.8,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 524.7,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 459.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 540.9,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 489,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.5,
+      "extra": 549.2,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       9
+      ],
+      "waiting_max": 36,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       8
+      ],
+      "waiting_max": 20,
+      "orders_without_waiting": 0
+     }
+    },
+    "v2": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       9
+      ],
+      "waiting_max": 72,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       10
+      ],
+      "waiting_max": 48,
+      "orders_without_waiting": 0
+     }
+    }
+   }
+  },
+  "F08": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 56.03333333333333,
+    "cg_fewer": 4,
+    "cg_same": 20,
+    "cg_more": 6,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 22.366666666666667,
+    "cg_fewer": 18,
+    "cg_same": 12,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 78.4,
+    "cg_fewer": 16,
+    "cg_same": 14,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       18
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 336.8333333333333,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       18
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 392.8666666666667,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       36
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 289.96666666666664,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       36
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 338.4,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       36
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 413.5,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       20
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 326.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       20
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 381.5,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       25
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 314.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       25
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 363,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       18
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 335.3,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       18
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 387.9,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 357.8,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 414.5,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 372.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 420.9,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 20,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       8
+      ],
+      "waiting_max": 30,
+      "orders_without_waiting": 4
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       8
+      ],
+      "waiting_max": 30,
+      "orders_without_waiting": 0
+     }
+    },
+    "v2": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       12
+      ],
+      "waiting_max": 89,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       12
+      ],
+      "waiting_max": 91,
+      "orders_without_waiting": 0
+     }
+    }
+   }
+  },
+  "F09": {
+   "calibration_id": "C3",
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 29,
+    "same": 1,
+    "more": 0,
+    "extra": 82.76666666666667,
+    "cg_fewer": 1,
+    "cg_same": 11,
+    "cg_more": 18,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 1,
+    "same": 29,
+    "more": 0,
+    "extra": 26.5,
+    "cg_fewer": 2,
+    "cg_same": 25,
+    "cg_more": 3,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 30,
+    "same": 0,
+    "more": 0,
+    "extra": 109.26666666666667,
+    "cg_fewer": 0,
+    "cg_same": 12,
+    "cg_more": 18,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 414.46666666666664,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.033333333333335,
+      "extra": 497.23333333333335,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       26
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 370.3666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       26
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.6,
+      "extra": 456.6,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       26
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 525.8,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       18
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 391.2,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       18
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 493.9,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       25
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 376.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       25
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.4,
+      "extra": 463.4,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 417.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.1,
+      "extra": 501.7,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       7
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.8,
+      "extra": 422.8,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       7
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 513.8,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.5,
+      "extra": 443.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 529.9,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       14
+      ],
+      "waiting_max": 55,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       12
+      ],
+      "waiting_max": 48,
+      "orders_without_waiting": 0
+     }
+    },
+    "v2": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       13
+      ],
+      "waiting_max": 172,
+      "orders_without_waiting": 3
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       12
+      ],
+      "waiting_max": 148,
+      "orders_without_waiting": 2
+     }
+    }
+   }
+  },
+  "F10": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 5,
+    "same": 25,
+    "more": 0,
+    "extra": 92.6,
+    "cg_fewer": 18,
+    "cg_same": 10,
+    "cg_more": 2,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 8,
+    "same": 22,
+    "more": 0,
+    "extra": 12.1,
+    "cg_fewer": 6,
+    "cg_same": 22,
+    "cg_more": 2,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 13,
+    "same": 17,
+    "more": 0,
+    "extra": 104.7,
+    "cg_fewer": 20,
+    "cg_same": 10,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 398,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.833333333333332,
+      "extra": 490.6,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       34
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 353.3,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       34
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 428.53333333333336,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       34
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.3,
+      "extra": 487.4,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       19
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 380.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       19
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.7,
+      "extra": 468,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       25
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 358.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       25
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 452.7,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 399.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.8,
+      "extra": 484,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 404.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.5,
+      "extra": 501.6,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       20,
+       20
+      ],
+      "contours_mean": 20,
+      "extra": 417.3,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       19,
+       20
+      ],
+      "contours_mean": 19.2,
+      "extra": 504.6,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       9
+      ],
+      "waiting_max": 118,
+      "orders_without_waiting": 1
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       10
+      ],
+      "waiting_max": 75,
+      "orders_without_waiting": 2
+     }
+    },
+    "v2": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       13
+      ],
+      "waiting_max": 217,
+      "orders_without_waiting": 3
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       12
+      ],
+      "waiting_max": 171,
+      "orders_without_waiting": 2
+     }
+    }
+   }
+  },
+  "F11": {
+   "calibration_id": "C4",
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 65.5,
+    "cg_fewer": 22,
+    "cg_same": 8,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 17,
+    "same": 13,
+    "more": 0,
+    "extra": 21.966666666666665,
+    "cg_fewer": 1,
+    "cg_same": 29,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 17,
+    "same": 13,
+    "more": 0,
+    "extra": 87.46666666666667,
+    "cg_fewer": 23,
+    "cg_same": 7,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 628.2333333333333,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 693.7333333333333,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 583.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 654.9333333333333,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       18,
+       19
+      ],
+      "contours_mean": 18.5,
+      "extra": 711.3,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 595.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 690.7,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 572,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 641,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 633,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 700.3,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 648.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       18,
+       19
+      ],
+      "contours_mean": 18.5,
+      "extra": 707.8,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 662.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       18,
+       19
+      ],
+      "contours_mean": 18.1,
+      "extra": 717.8,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       7
+      ],
+      "waiting_max": 24,
+      "orders_without_waiting": 3
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       7
+      ],
+      "waiting_max": 21,
+      "orders_without_waiting": 5
+     }
+    },
+    "v2": {
+     "plan_contours": 18,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       8
+      ],
+      "waiting_max": 45,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       8
+      ],
+      "waiting_max": 38,
+      "orders_without_waiting": 0
+     }
+    }
+   }
+  },
+  "F12": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 82.53333333333333,
+    "cg_fewer": 7,
+    "cg_same": 19,
+    "cg_more": 4,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 16.066666666666666,
+    "cg_fewer": 17,
+    "cg_same": 12,
+    "cg_more": 1,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 98.6,
+    "cg_fewer": 20,
+    "cg_same": 8,
+    "cg_more": 2,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 642.3333333333334,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 724.8666666666667,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 590.8666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 656.3666666666667,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 724.6,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 629.2,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 709.6,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 598.2,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       24
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 668.4,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 649.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       12
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 735.9,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 666.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 738,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 672,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 731,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       12
+      ],
+      "waiting_max": 125,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       11
+      ],
+      "waiting_max": 75,
+      "orders_without_waiting": 0
+     }
+    },
+    "v2": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       12
+      ],
+      "waiting_max": 132,
+      "orders_without_waiting": 2
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       11
+      ],
+      "waiting_max": 73,
+      "orders_without_waiting": 3
+     }
+    }
+   }
+  },
+  "F13": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 42.1,
+    "cg_fewer": 7,
+    "cg_same": 20,
+    "cg_more": 3,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 26,
+    "same": 4,
+    "more": 0,
+    "extra": 40.166666666666664,
+    "cg_fewer": 22,
+    "cg_same": 8,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 26,
+    "same": 4,
+    "more": 0,
+    "extra": 82.26666666666667,
+    "cg_fewer": 26,
+    "cg_same": 4,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 481.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 523.5,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       42
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 460.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       42
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 496.2,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       42
+      ],
+      "contours": [
+       18,
+       19
+      ],
+      "contours_mean": 18.5,
+      "extra": 563.4,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       23
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 481.7,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       23
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 518.9,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       29
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 481.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       29
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 515,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 484.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 525.2,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 497.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       18,
+       19
+      ],
+      "contours_mean": 18.9,
+      "extra": 552.7,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       19,
+       19
+      ],
+      "contours_mean": 19,
+      "extra": 508.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       18,
+       19
+      ],
+      "contours_mean": 18.1,
+      "extra": 569.3,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 19,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       11
+      ],
+      "waiting_max": 13,
+      "orders_without_waiting": 2
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       9
+      ],
+      "waiting_max": 17,
+      "orders_without_waiting": 1
+     }
+    },
+    "v2": {
+     "plan_contours": 18,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       9
+      ],
+      "waiting_max": 23,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       9
+      ],
+      "waiting_max": 16,
+      "orders_without_waiting": 1
+     }
+    }
+   }
+  },
+  "F14": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 13,
+    "same": 17,
+    "more": 0,
+    "extra": 103.6,
+    "cg_fewer": 11,
+    "cg_same": 17,
+    "cg_more": 2,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 14,
+    "same": 16,
+    "more": 0,
+    "extra": 29.6,
+    "cg_fewer": 4,
+    "cg_same": 14,
+    "cg_more": 12,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 27,
+    "same": 3,
+    "more": 0,
+    "extra": 133.2,
+    "cg_fewer": 5,
+    "cg_same": 22,
+    "cg_more": 3,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       19
+      ],
+      "contours": [
+       18,
+       18
+      ],
+      "contours_mean": 18,
+      "extra": 690.2666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       19
+      ],
+      "contours": [
+       17,
+       18
+      ],
+      "contours_mean": 17.566666666666666,
+      "extra": 793.8666666666667,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       37
+      ],
+      "contours": [
+       18,
+       18
+      ],
+      "contours_mean": 18,
+      "extra": 657.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       37
+      ],
+      "contours": [
+       18,
+       18
+      ],
+      "contours_mean": 18,
+      "extra": 756.6,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       37
+      ],
+      "contours": [
+       17,
+       18
+      ],
+      "contours_mean": 17.1,
+      "extra": 826.8,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       18,
+       18
+      ],
+      "contours_mean": 18,
+      "extra": 682.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       21
+      ],
+      "contours": [
+       17,
+       18
+      ],
+      "contours_mean": 17.7,
+      "extra": 775.7,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       25
+      ],
+      "contours": [
+       18,
+       18
+      ],
+      "contours_mean": 18,
+      "extra": 665.8,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       25
+      ],
+      "contours": [
+       17,
+       18
+      ],
+      "contours_mean": 17.8,
+      "extra": 761.3,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       19
+      ],
+      "contours": [
+       18,
+       18
+      ],
+      "contours_mean": 18,
+      "extra": 687.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       19
+      ],
+      "contours": [
+       17,
+       18
+      ],
+      "contours_mean": 17.4,
+      "extra": 792.7,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       10
+      ],
+      "contours": [
+       18,
+       18
+      ],
+      "contours_mean": 18,
+      "extra": 689.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       10
+      ],
+      "contours": [
+       17,
+       18
+      ],
+      "contours_mean": 17.2,
+      "extra": 788.5,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       18,
+       18
+      ],
+      "contours_mean": 18,
+      "extra": 702,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       17,
+       17
+      ],
+      "contours_mean": 17,
+      "extra": 812.3,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 17,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       15
+      ],
+      "waiting_max": 104,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       14
+      ],
+      "waiting_max": 88,
+      "orders_without_waiting": 2
+     }
+    },
+    "v2": {
+     "plan_contours": 17,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       16
+      ],
+      "waiting_max": 205,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       15
+      ],
+      "waiting_max": 181,
+      "orders_without_waiting": 2
+     }
+    }
+   }
+  },
+  "F15": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 14,
+    "same": 16,
+    "more": 0,
+    "extra": 102.8,
+    "cg_fewer": 2,
+    "cg_same": 12,
+    "cg_more": 16,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 46.93333333333333,
+    "cg_fewer": 5,
+    "cg_same": 24,
+    "cg_more": 1,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 14,
+    "same": 16,
+    "more": 0,
+    "extra": 149.73333333333332,
+    "cg_fewer": 5,
+    "cg_same": 10,
+    "cg_more": 15,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       22
+      ],
+      "contours": [
+       16,
+       17
+      ],
+      "contours_mean": 16.466666666666665,
+      "extra": 1068.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       22
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1171.4,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       44
+      ],
+      "contours": [
+       17,
+       17
+      ],
+      "contours_mean": 17,
+      "extra": 989.4666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       44
+      ],
+      "contours": [
+       16,
+       17
+      ],
+      "contours_mean": 16.866666666666667,
+      "extra": 1049.0666666666666,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       44
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1196.1,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       23
+      ],
+      "contours": [
+       16,
+       17
+      ],
+      "contours_mean": 16.5,
+      "extra": 1061.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       23
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1164.1,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       27
+      ],
+      "contours": [
+       16,
+       17
+      ],
+      "contours_mean": 16.9,
+      "extra": 1031.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       27
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1114.2,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       22
+      ],
+      "contours": [
+       16,
+       17
+      ],
+      "contours_mean": 16.6,
+      "extra": 1065.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       22
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1174.8,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1091.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       11
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1205.8,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1114,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       6
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1240.6,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 16,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       10
+      ],
+      "waiting_max": 25,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       9
+      ],
+      "waiting_max": 31,
+      "orders_without_waiting": 2
+     }
+    },
+    "v2": {
+     "plan_contours": 16,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       10
+      ],
+      "waiting_max": 26,
+      "orders_without_waiting": 3
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       7,
+       10
+      ],
+      "waiting_max": 33,
+      "orders_without_waiting": 5
+     }
+    }
+   }
+  },
+  "F16": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 1,
+    "same": 29,
+    "more": 0,
+    "extra": 83.1,
+    "cg_fewer": 2,
+    "cg_same": 28,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 11.9,
+    "cg_fewer": 1,
+    "cg_same": 28,
+    "cg_more": 1,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 1,
+    "same": 29,
+    "more": 0,
+    "extra": 95,
+    "cg_fewer": 3,
+    "cg_same": 26,
+    "cg_more": 1,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       16,
+       17
+      ],
+      "contours_mean": 16.033333333333335,
+      "extra": 994.4666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1077.5666666666666,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       26
+      ],
+      "contours": [
+       16,
+       17
+      ],
+      "contours_mean": 16.033333333333335,
+      "extra": 972.1333333333333,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       26
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1053.3333333333333,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       26
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1072,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 986.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1061.8,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       22
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 976.3,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       22
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1062.5,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1000.8,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1085.6,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       7
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1001.2,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       7
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1085.2,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1001.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1090,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 16,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       16
+      ],
+      "waiting_max": 99,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       16
+      ],
+      "waiting_max": 96,
+      "orders_without_waiting": 0
+     }
+    },
+    "v2": {
+     "plan_contours": 16,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       16
+      ],
+      "waiting_max": 235,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       16
+      ],
+      "waiting_max": 221,
+      "orders_without_waiting": 0
+     }
+    }
+   }
+  },
+  "F17": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 90.6,
+    "cg_fewer": 12,
+    "cg_same": 18,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 0,
+    "cg_fewer": 0,
+    "cg_same": 30,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 90.6,
+    "cg_fewer": 12,
+    "cg_same": 18,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       2
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1368.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       2
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1459,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1357.1333333333334,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1454.1666666666667,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1456.1,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1320.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       9
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1454.3,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       16
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1288.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       16
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1455.7,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       2
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1368.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       2
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1459,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       1
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1368,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       1
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1459,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       1
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1368,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       1
+      ],
+      "contours": [
+       16,
+       16
+      ],
+      "contours_mean": 16,
+      "extra": 1459,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 16,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       1,
+       1
+      ],
+      "waiting_max": 8,
+      "orders_without_waiting": 18
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       4,
+       5
+      ],
+      "waiting_max": 8,
+      "orders_without_waiting": 10
+     }
+    },
+    "v2": {
+     "plan_contours": 16,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       1,
+       1
+      ],
+      "waiting_max": 16,
+      "orders_without_waiting": 18
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       5
+      ],
+      "waiting_max": 16,
+      "orders_without_waiting": 22
+     }
+    }
+   }
+  },
+  "F18": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 52.43333333333333,
+    "cg_fewer": 4,
+    "cg_same": 23,
+    "cg_more": 3,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 28.8,
+    "cg_fewer": 13,
+    "cg_same": 15,
+    "cg_more": 2,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 81.23333333333333,
+    "cg_fewer": 11,
+    "cg_same": 19,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1589.4666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1641.9,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       30
+      ],
+      "contours": [
+       15,
+       15
+      ],
+      "contours_mean": 15,
+      "extra": 1532.7666666666667,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       30
+      ],
+      "contours": [
+       14,
+       15
+      ],
+      "contours_mean": 14.066666666666666,
+      "extra": 1591.7,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       30
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1650.1,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       14,
+       15
+      ],
+      "contours_mean": 14.2,
+      "extra": 1563.6,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1638,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       23
+      ],
+      "contours": [
+       14,
+       15
+      ],
+      "contours_mean": 14.9,
+      "extra": 1538.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       23
+      ],
+      "contours": [
+       14,
+       15
+      ],
+      "contours_mean": 14.3,
+      "extra": 1583.3,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1588.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       15
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1642.5,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       8
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1618.1,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       8
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1662.8,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1644.8,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       14,
+       14
+      ],
+      "contours_mean": 14,
+      "extra": 1681,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 14,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       7
+      ],
+      "waiting_max": 31,
+      "orders_without_waiting": 14
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       8
+      ],
+      "waiting_max": 27,
+      "orders_without_waiting": 9
+     }
+    },
+    "v2": {
+     "plan_contours": 14,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       8
+      ],
+      "waiting_max": 30,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       6,
+       8
+      ],
+      "waiting_max": 27,
+      "orders_without_waiting": 0
+     }
+    }
+   }
+  },
+  "F19": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 52.766666666666666,
+    "cg_fewer": 21,
+    "cg_same": 7,
+    "cg_more": 2,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 18.6,
+    "cg_fewer": 4,
+    "cg_same": 26,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 71.36666666666666,
+    "cg_fewer": 23,
+    "cg_same": 7,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       10
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2016.9333333333334,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       10
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2069.7,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       20
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 1955.4333333333334,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       20
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2013.6666666666667,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       20
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2059.5,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 1972.9,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       13
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2061.7,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 1961.2,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       17
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2034.8,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       10
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2017.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       10
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2067.7,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2030.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2082.4,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       13,
+       13
+      ],
+      "contours_mean": 13,
+      "extra": 2044.8,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       3
+      ],
+      "contours": [
+       12,
+       13
+      ],
+      "contours_mean": 12.7,
+      "extra": 2114.5,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 13,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       6
+      ],
+      "waiting_max": 13,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       6
+      ],
+      "waiting_max": 13,
+      "orders_without_waiting": 2
+     }
+    },
+    "v2": {
+     "plan_contours": 13,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       6
+      ],
+      "waiting_max": 19,
+      "orders_without_waiting": 0
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       5,
+       6
+      ],
+      "waiting_max": 19,
+      "orders_without_waiting": 2
+     }
+    }
+   }
+  },
+  "F20": {
+   "calibration_id": null,
+   "improvement_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 15.866666666666667,
+    "cg_fewer": 0,
+    "cg_same": 27,
+    "cg_more": 3,
+    "left": 0
+   },
+   "manifest_vs_no_manifest": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 1.1666666666666667,
+    "cg_fewer": 3,
+    "cg_same": 27,
+    "cg_more": 0,
+    "left": 0
+   },
+   "manifest_vs_base": {
+    "orders": 30,
+    "fewer": 0,
+    "same": 30,
+    "more": 0,
+    "extra": 17.033333333333335,
+    "cg_fewer": 0,
+    "cg_same": 30,
+    "cg_more": 0,
+    "left": 0
+   },
+   "sizes": {
+    "one": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3759.6666666666665,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3775.5333333333333,
+      "left": 0
+     }
+    },
+    "two": {
+     "v0": {
+      "orders": 30,
+      "trucks": [
+       8
+      ],
+      "contours": [
+       6,
+       7
+      ],
+      "contours_mean": 6.3,
+      "extra": 3748.633333333333,
+      "left": 0
+     },
+     "v2": {
+      "orders": 30,
+      "trucks": [
+       8
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3771.9666666666667,
+      "left": 0
+     },
+     "v2m": {
+      "orders": 10,
+      "trucks": [
+       8
+      ],
+      "contours": [
+       6,
+       7
+      ],
+      "contours_mean": 6.1,
+      "extra": 3766,
+      "left": 0
+     }
+    },
+    "cap500": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       6,
+       7
+      ],
+      "contours_mean": 6.3,
+      "extra": 3752.4,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       5
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3777,
+      "left": 0
+     }
+    },
+    "cap250": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       7
+      ],
+      "contours": [
+       6,
+       7
+      ],
+      "contours_mean": 6.2,
+      "extra": 3750.5,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       7
+      ],
+      "contours": [
+       6,
+       7
+      ],
+      "contours_mean": 6.1,
+      "extra": 3765.3,
+      "left": 0
+     }
+    }
+   },
+   "waiting": {
+    "1": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3759.3,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       4
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3775,
+      "left": 0
+     }
+    },
+    "2": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       2
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3759,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       2
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3775.2,
+      "left": 0
+     }
+    },
+    "4": {
+     "v0": {
+      "orders": 10,
+      "trucks": [
+       1
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3753,
+      "left": 0
+     },
+     "v2": {
+      "orders": 10,
+      "trucks": [
+       1
+      ],
+      "contours": [
+       6,
+       6
+      ],
+      "contours_mean": 6,
+      "extra": 3769,
+      "left": 0
+     }
+    }
+   },
+   "follow": {
+    "v0": {
+     "plan_contours": 6,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       2,
+       5
+      ],
+      "waiting_max": 40,
+      "orders_without_waiting": 13
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       3,
+       5
+      ],
+      "waiting_max": 40,
+      "orders_without_waiting": 1
+     }
+    },
+    "v2": {
+     "plan_contours": 6,
+     "one": {
+      "orders": 30,
+      "in_progress": [
+       2,
+       5
+      ],
+      "waiting_max": 25,
+      "orders_without_waiting": 13
+     },
+     "two": {
+      "orders": 30,
+      "in_progress": [
+       3,
+       5
+      ],
+      "waiting_max": 25,
+      "orders_without_waiting": 10
+     }
+    }
+   }
+  }
+ },
+ "totals": {
+  "improvement_vs_base": {
+   "orders": 600,
+   "fewer": 67,
+   "same": 533,
+   "more": 0,
+   "cg_fewer": 189,
+   "cg_same": 332,
+   "cg_more": 79,
+   "left": 0
+  },
+  "manifest_vs_no_manifest": {
+   "orders": 600,
+   "fewer": 84,
+   "same": 516,
+   "more": 0,
+   "cg_fewer": 146,
+   "cg_same": 417,
+   "cg_more": 37,
+   "left": 0
+  },
+  "manifest_vs_base": {
+   "orders": 600,
+   "fewer": 151,
+   "same": 449,
+   "more": 0,
+   "cg_fewer": 273,
+   "cg_same": 271,
+   "cg_more": 56,
+   "left": 0
+  }
+ },
+ "times": {
+  "machine": {
+   "processor": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+   "processors_available": 4,
+   "system": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+   "python": "3.10.12",
+   "processes_used": 1
+  },
+  "groups": {
+   "full|v0": {
+    "runs": 20,
+    "flights": 20,
+    "seconds_median": 0.08,
+    "seconds_min": 0.03,
+    "seconds_max": 0.11,
+    "worst_truck_median": 0.08,
+    "worst_truck_max": 0.11,
+    "trucks": [
+     1,
+     1
+    ]
+   },
+   "trucks|v0": {
+    "runs": 60,
+    "flights": 20,
+    "seconds_median": 0.13,
+    "seconds_min": 0.02,
+    "seconds_max": 0.21,
+    "worst_truck_median": 0.03,
+    "worst_truck_max": 0.07,
+    "trucks": [
+     2,
+     22
+    ]
+   },
+   "full|v2": {
+    "runs": 20,
+    "flights": 20,
+    "seconds_median": 11.33,
+    "seconds_min": 1.19,
+    "seconds_max": 22.2,
+    "worst_truck_median": 11.33,
+    "worst_truck_max": 22.2,
+    "trucks": [
+     1,
+     1
+    ]
+   },
+   "trucks|v2m": {
+    "runs": 60,
+    "flights": 20,
+    "seconds_median": 46.54,
+    "seconds_min": 1.32,
+    "seconds_max": 85.32,
+    "worst_truck_median": 6.404999999999999,
+    "worst_truck_max": 16.17,
+    "trucks": [
+     2,
+     22
+    ]
+   }
+  }
+ }
+}
