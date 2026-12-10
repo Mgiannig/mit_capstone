@@ -1,0 +1,98 @@
+[
+ {
+  "flight": "C1",
+  "algorithm": "v0",
+  "boxes": 4450,
+  "lengthwise": 4450,
+  "row_starts_cm": {
+   "0.0": 1450,
+   "100.0": 1536,
+   "200.0": 1464
+  },
+  "volume_share": 0.9099192721818186
+ },
+ {
+  "flight": "C1",
+  "algorithm": "v2",
+  "boxes": 4470,
+  "lengthwise": 4470,
+  "row_starts_cm": {
+   "0.0": 1452,
+   "100.0": 1536,
+   "200.0": 1482
+  },
+  "volume_share": 0.9129691806883596
+ },
+ {
+  "flight": "C2",
+  "algorithm": "v0",
+  "boxes": 5704,
+  "lengthwise": 5704,
+  "row_starts_cm": {
+   "0.0": 1844,
+   "100.0": 1891,
+   "200.0": 1969
+  },
+  "volume_share": 0.9323862433257685
+ },
+ {
+  "flight": "C2",
+  "algorithm": "v2",
+  "boxes": 5734,
+  "lengthwise": 5734,
+  "row_starts_cm": {
+   "0.0": 1830,
+   "100.0": 1912,
+   "200.0": 1992
+  },
+  "volume_share": 0.9377007166323349
+ },
+ {
+  "flight": "C3",
+  "algorithm": "v0",
+  "boxes": 4757,
+  "lengthwise": 4757,
+  "row_starts_cm": {
+   "0.0": 1543,
+   "100.0": 1600,
+   "200.0": 1614
+  },
+  "volume_share": 0.916673493052557
+ },
+ {
+  "flight": "C3",
+  "algorithm": "v2",
+  "boxes": 4816,
+  "lengthwise": 4816,
+  "row_starts_cm": {
+   "0.0": 1542,
+   "100.0": 1672,
+   "200.0": 1602
+  },
+  "volume_share": 0.9240711994751107
+ },
+ {
+  "flight": "C4",
+  "algorithm": "v0",
+  "boxes": 5372,
+  "lengthwise": 5372,
+  "row_starts_cm": {
+   "0.0": 1758,
+   "100.0": 1775,
+   "200.0": 1839
+  },
+  "volume_share": 0.9196601341366331
+ },
+ {
+  "flight": "C4",
+  "algorithm": "v2",
+  "boxes": 5442,
+  "lengthwise": 5442,
+  "row_starts_cm": {
+   "0.0": 1760,
+   "100.0": 1829,
+   "200.0": 1853
+  },
+  "volume_share": 0.9252086245825064
+ }
+]

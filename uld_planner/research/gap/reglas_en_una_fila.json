@@ -1,0 +1,17 @@
+{
+ "samples": 390,
+ "improvement_equals_best_of_three_rules": 390,
+ "rules": [
+  "V0",
+  "SPLIT",
+  "AREA"
+ ],
+ "evaluations_per_sample": [
+  4,
+  6
+ ],
+ "accepted_rebuilds": {
+  "one:SPLIT": 201,
+  "one:AREA": 50
+ }
+}

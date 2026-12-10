@@ -1,0 +1,1925 @@
+{
+ "volume_22_positions_m3": 298.397,
+ "flights": {
+  "F01": {
+   "calibration_id": "C1",
+   "criterion1": true,
+   "k_vol": 1.06218901567026,
+   "t_share_of_boxes": 0.0015939430165371588,
+   "g_cm": 11.152984665,
+   "layers": 22,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 10,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 4,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 8,
+   "module_m3": 272.3558855193,
+   "t_gain_m3": 0.071379101856,
+   "offered_m3": 300.75584565779025,
+   "ceiling_m3": 272.427264621156,
+   "module_share": 0.9127299722158735,
+   "ceiling_share": 0.9129691807262003,
+   "runs": {
+    "real_flight": 0.8545555837588569,
+    "base_full": 0.9099,
+    "improvement_full": 0.9117,
+    "base_trucks_mean": 0.9021333333333333,
+    "base_trucks_min": 0.8987,
+    "base_trucks_max": 0.9058,
+    "improvement_manifest_trucks_mean": 0.91072,
+    "improvement_manifest_trucks_min": 0.9087,
+    "improvement_manifest_trucks_max": 0.9124
+   },
+   "of_ceiling": {
+    "real_flight": 0.9360179968825677,
+    "base_full": 0.996638242789577,
+    "improvement_full": 0.9986098317960845,
+    "base_trucks_mean": 0.9881312013355722,
+    "base_trucks_min": 0.9843705778601967,
+    "base_trucks_max": 0.9921474011636432,
+    "improvement_manifest_trucks_mean": 0.9975364111147638,
+    "improvement_manifest_trucks_min": 0.9953238501185719,
+    "improvement_manifest_trucks_max": 0.9993765608541708
+   },
+   "above_ceiling": []
+  },
+  "F02": {
+   "calibration_id": "C2",
+   "criterion1": true,
+   "k_vol": 1.0964119894630298,
+   "t_share_of_boxes": 0.04107226838062392,
+   "g_cm": 11.512325889,
+   "layers": 22,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 10,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 3,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 262,
+   "module_m3": 279.231464437695,
+   "t_gain_m3": 2.4129835063344,
+   "offered_m3": 300.91320341020037,
+   "ceiling_m3": 281.6444479440294,
+   "module_share": 0.9357716881794892,
+   "ceiling_share": 0.9438581753302796,
+   "runs": {
+    "real_flight": 0.8477501212475052,
+    "base_full": 0.9324,
+    "improvement_full": 0.9349,
+    "base_trucks_mean": 0.9245466666666666,
+    "base_trucks_min": 0.9212,
+    "base_trucks_max": 0.9295,
+    "improvement_manifest_trucks_mean": 0.9341466666666667,
+    "improvement_manifest_trucks_min": 0.9315,
+    "improvement_manifest_trucks_max": 0.9358
+   },
+   "of_ceiling": {
+    "real_flight": 0.8981753227394107,
+    "base_full": 0.9878602785569239,
+    "improvement_full": 0.9905089815775077,
+    "base_trucks_mean": 0.9795398194682634,
+    "base_trucks_min": 0.9759940890247087,
+    "base_trucks_max": 0.9847877830530468,
+    "improvement_manifest_trucks_mean": 0.9897108390673052,
+    "improvement_manifest_trucks_min": 0.9869067454695138,
+    "improvement_manifest_trucks_max": 0.9914625146649179
+   },
+   "above_ceiling": []
+  },
+  "F03": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 1.0625640365417317,
+   "t_share_of_boxes": 0.009945397815912636,
+   "g_cm": 11.156922384,
+   "layers": 22,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 10,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 4,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 51,
+   "module_m3": 272.45204461728,
+   "t_gain_m3": 0.45520243326719995,
+   "offered_m3": 300.8692837670384,
+   "ceiling_m3": 272.9072470505472,
+   "module_share": 0.9130522244435434,
+   "ceiling_share": 0.9145777171035473,
+   "runs": {
+    "real_flight": 0.8457454692261289,
+    "base_full": 0.9096,
+    "improvement_full": 0.914,
+    "base_trucks_mean": 0.9026133333333333,
+    "base_trucks_min": 0.8985,
+    "base_trucks_max": 0.905,
+    "improvement_manifest_trucks_mean": 0.9122066666666667,
+    "improvement_manifest_trucks_min": 0.9099,
+    "improvement_manifest_trucks_max": 0.9141
+   },
+   "of_ceiling": {
+    "real_flight": 0.9247387656727424,
+    "base_full": 0.9945573601778626,
+    "improvement_full": 0.9993683236615726,
+    "base_trucks_mean": 0.98691813331282,
+    "base_trucks_min": 0.9824206113894124,
+    "base_trucks_max": 0.9895277165358022,
+    "improvement_manifest_trucks_mean": 0.9974074915750302,
+    "improvement_manifest_trucks_min": 0.9948853804153883,
+    "improvement_manifest_trucks_max": 0.9994776637407479
+   },
+   "above_ceiling": []
+  },
+  "F04": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 1.0210944118281138,
+   "t_share_of_boxes": 0.014531277689172426,
+   "g_cm": 10.721491324,
+   "layers": 23,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 3,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 82,
+   "module_m3": 274.2021406113,
+   "t_gain_m3": 0.7033298308544,
+   "offered_m3": 301.29374096883475,
+   "ceiling_m3": 274.90547044215447,
+   "module_share": 0.9189172163637706,
+   "ceiling_share": 0.9212742435150302,
+   "runs": {
+    "real_flight": 0.8124395927291691,
+    "base_full": 0.9074,
+    "improvement_full": 0.9182,
+    "base_trucks_mean": 0.8993933333333334,
+    "base_trucks_min": 0.8958,
+    "base_trucks_max": 0.9032,
+    "improvement_manifest_trucks_mean": 0.9132366666666667,
+    "improvement_manifest_trucks_min": 0.9101,
+    "improvement_manifest_trucks_max": 0.9193
+   },
+   "of_ceiling": {
+    "real_flight": 0.8818650889765318,
+    "base_full": 0.9849401591190757,
+    "improvement_full": 0.9966630527916414,
+    "base_trucks_mean": 0.9762492978223158,
+    "base_trucks_min": 0.9723489029522461,
+    "base_trucks_max": 0.9803812560241891,
+    "improvement_manifest_trucks_mean": 0.9912755871501444,
+    "improvement_manifest_trucks_min": 0.9878708825372172,
+    "improvement_manifest_trucks_max": 0.9978570512212546
+   },
+   "above_ceiling": []
+  },
+  "F05": {
+   "calibration_id": null,
+   "criterion1": false,
+   "k_vol": 1.1134357745572925,
+   "t_share_of_boxes": 0.1149932157394844,
+   "g_cm": 11.691075633,
+   "layers": 21,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 10,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 3,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 4,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 678,
+   "module_m3": 271.99287460174503,
+   "t_gain_m3": 6.3412394233392,
+   "offered_m3": 301.39476070735026,
+   "ceiling_m3": 278.3341140250842,
+   "module_share": 0.9115134354626389,
+   "ceiling_share": 0.9327644514692983,
+   "runs": {
+    "real_flight": 0.8071918687670439,
+    "base_full": 0.904,
+    "improvement_full": 0.9095,
+    "base_trucks_mean": 0.8942233333333334,
+    "base_trucks_min": 0.8904,
+    "base_trucks_max": 0.9013,
+    "improvement_manifest_trucks_mean": 0.9045733333333333,
+    "improvement_manifest_trucks_min": 0.9005,
+    "improvement_manifest_trucks_max": 0.9082
+   },
+   "of_ceiling": {
+    "real_flight": 0.8653758915185378,
+    "base_full": 0.9691621486818154,
+    "improvement_full": 0.9750585998076449,
+    "base_trucks_mean": 0.9586807601048103,
+    "base_trucks_min": 0.9545818331706729,
+    "base_trucks_max": 0.9662675272200444,
+    "improvement_manifest_trucks_mean": 0.9697768090415988,
+    "improvement_manifest_trucks_min": 0.9654098616017419,
+    "improvement_manifest_trucks_max": 0.9736648931779034
+   },
+   "above_ceiling": []
+  },
+  "F06": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 1.0297707056256644,
+   "t_share_of_boxes": 0.002889576883384933,
+   "g_cm": 10.812592409,
+   "layers": 23,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 3,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 14,
+   "module_m3": 276.532050860175,
+   "t_gain_m3": 0.12110103498080002,
+   "offered_m3": 301.4950829567705,
+   "ceiling_m3": 276.6531518951558,
+   "module_share": 0.9267253050807314,
+   "ceiling_share": 0.9271311437285087,
+   "runs": {
+    "real_flight": 0.80243903098377,
+    "base_full": 0.9104,
+    "improvement_full": 0.9248,
+    "base_trucks_mean": 0.9070066666666666,
+    "base_trucks_min": 0.9038,
+    "base_trucks_max": 0.9102,
+    "improvement_manifest_trucks_mean": 0.9212766666666666,
+    "improvement_manifest_trucks_min": 0.9153,
+    "improvement_manifest_trucks_max": 0.9266
+   },
+   "of_ceiling": {
+    "real_flight": 0.8655075783094908,
+    "base_full": 0.9819538542721977,
+    "improvement_full": 0.9974856375559407,
+    "base_trucks_mean": 0.9782938183039452,
+    "base_trucks_min": 0.9748351202671489,
+    "base_trucks_max": 0.9817381350599235,
+    "improvement_manifest_trucks_mean": 0.9936853840997101,
+    "improvement_manifest_trucks_min": 0.9872389749729158,
+    "improvement_manifest_trucks_max": 0.9994271104664085
+   },
+   "above_ceiling": []
+  },
+  "F07": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 1.0314915697974254,
+   "t_share_of_boxes": 0.02556586875101775,
+   "g_cm": 10.830661483,
+   "layers": 23,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 10,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 157,
+   "module_m3": 275.20710828303,
+   "t_gain_m3": 1.3603310822647998,
+   "offered_m3": 301.61334404119475,
+   "ceiling_m3": 276.5674393652948,
+   "module_share": 0.9222851043510155,
+   "ceiling_share": 0.9268439004591024,
+   "runs": {
+    "real_flight": 0.7952358849392845,
+    "base_full": 0.9146,
+    "improvement_full": 0.9206,
+    "base_trucks_mean": 0.9032933333333334,
+    "base_trucks_min": 0.8999,
+    "base_trucks_max": 0.9086,
+    "improvement_manifest_trucks_mean": 0.9192866666666667,
+    "improvement_manifest_trucks_min": 0.9168,
+    "improvement_manifest_trucks_max": 0.9213
+   },
+   "of_ceiling": {
+    "real_flight": 0.8580041197286542,
+    "base_full": 0.9867896843761528,
+    "improvement_full": 0.9932632663860553,
+    "base_trucks_mean": 0.9745905787219364,
+    "base_trucks_min": 0.9709294084518915,
+    "base_trucks_max": 0.9803161023662501,
+    "improvement_manifest_trucks_mean": 0.9918462712127768,
+    "improvement_manifest_trucks_min": 0.989163331113117,
+    "improvement_manifest_trucks_max": 0.994018517620544
+   },
+   "above_ceiling": []
+  },
+  "F08": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 1.0635194671015946,
+   "t_share_of_boxes": 0.05686756092952957,
+   "g_cm": 11.166954405,
+   "layers": 22,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 10,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 4,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 301,
+   "module_m3": 272.69702657010004,
+   "t_gain_m3": 2.6890026207240005,
+   "offered_m3": 301.71212418890565,
+   "ceiling_m3": 275.38602919082405,
+   "module_share": 0.9138732177940798,
+   "ceiling_share": 0.9228847112766685,
+   "runs": {
+    "real_flight": 0.7908633378744055,
+    "base_full": 0.9121,
+    "improvement_full": 0.9175,
+    "base_trucks_mean": 0.90101,
+    "base_trucks_min": 0.8941,
+    "base_trucks_max": 0.9045,
+    "improvement_manifest_trucks_mean": 0.9136133333333333,
+    "improvement_manifest_trucks_min": 0.9103,
+    "improvement_manifest_trucks_max": 0.9159
+   },
+   "of_ceiling": {
+    "real_flight": 0.856947057645335,
+    "base_full": 0.9883141294412067,
+    "improvement_full": 0.9941653478371967,
+    "base_trucks_mean": 0.9762974605501826,
+    "base_trucks_min": 0.9688100681212399,
+    "base_trucks_max": 0.9800790813283318,
+    "improvement_manifest_trucks_mean": 0.9899539153373668,
+    "improvement_manifest_trucks_min": 0.98636372330921,
+    "improvement_manifest_trucks_max": 0.9924316534976442
+   },
+   "above_ceiling": []
+  },
+  "F09": {
+   "calibration_id": "C3",
+   "criterion1": true,
+   "k_vol": 0.9604095818359359,
+   "t_share_of_boxes": 0.03991291727140784,
+   "g_cm": 10.084300609,
+   "layers": 25,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 5,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 220,
+   "module_m3": 276.20899368051,
+   "t_gain_m3": 1.774836907184,
+   "offered_m3": 301.7323585301869,
+   "ceiling_m3": 277.983830587694,
+   "module_share": 0.9256426628971136,
+   "ceiling_share": 0.9315905675582998,
+   "runs": {
+    "real_flight": 0.7860460164189459,
+    "base_full": 0.9167,
+    "improvement_full": 0.9241,
+    "base_trucks_mean": 0.9068966666666667,
+    "base_trucks_min": 0.904,
+    "base_trucks_max": 0.9099,
+    "improvement_manifest_trucks_mean": 0.9225166666666667,
+    "improvement_manifest_trucks_min": 0.9136,
+    "improvement_manifest_trucks_max": 0.9253
+   },
+   "of_ceiling": {
+    "real_flight": 0.8437676848523419,
+    "base_full": 0.9840159743165626,
+    "improvement_full": 0.9919593780581821,
+    "base_trucks_mean": 0.9734927534138137,
+    "base_trucks_min": 0.9703833760032428,
+    "base_trucks_max": 0.9767166303377772,
+    "improvement_manifest_trucks_mean": 0.990259775906259,
+    "improvement_manifest_trucks_min": 0.9806883322085869,
+    "improvement_manifest_trucks_max": 0.9932474975838501
+   },
+   "above_ceiling": []
+  },
+  "F10": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 1.0172186612832583,
+   "t_share_of_boxes": 0.0004091653027823241,
+   "g_cm": 10.680795943,
+   "layers": 23,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 3,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 2,
+   "module_m3": 273.161356242225,
+   "t_gain_m3": 0.0170892735088,
+   "offered_m3": 301.8029786563734,
+   "ceiling_m3": 273.17844551573376,
+   "module_share": 0.9154292980231873,
+   "ceiling_share": 0.915486568282301,
+   "runs": {
+    "real_flight": 0.7784119928234227,
+    "base_full": 0.9024,
+    "improvement_full": 0.9151,
+    "base_trucks_mean": 0.8924233333333333,
+    "base_trucks_min": 0.8873,
+    "base_trucks_max": 0.8955,
+    "improvement_manifest_trucks_mean": 0.9072,
+    "improvement_manifest_trucks_min": 0.9046,
+    "improvement_manifest_trucks_max": 0.9107
+   },
+   "of_ceiling": {
+    "real_flight": 0.8502713418110905,
+    "base_full": 0.9857053410331788,
+    "improvement_full": 0.9995777455446164,
+    "base_trucks_mean": 0.9748076752319365,
+    "base_trucks_min": 0.9692113797636741,
+    "base_trucks_max": 0.9781683653537362,
+    "improvement_manifest_trucks_mean": 0.9909484545493127,
+    "improvement_manifest_trucks_min": 0.9881084347280734,
+    "improvement_manifest_trucks_max": 0.994771558154827
+   },
+   "above_ceiling": []
+  },
+  "F11": {
+   "calibration_id": "C4",
+   "criterion1": true,
+   "k_vol": 0.9809096666384066,
+   "t_share_of_boxes": 0.0554675118858954,
+   "g_cm": 10.2995515,
+   "layers": 24,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 350,
+   "module_m3": 275.307011595,
+   "t_gain_m3": 2.8838744199999997,
+   "offered_m3": 302.291836516291,
+   "ceiling_m3": 278.19088601500005,
+   "module_share": 0.9226199043388507,
+   "ceiling_share": 0.9322844600146786,
+   "runs": {
+    "real_flight": 0.7532917114361039,
+    "base_full": 0.9197,
+    "improvement_full": 0.9233,
+    "base_trucks_mean": 0.9090833333333334,
+    "base_trucks_min": 0.9061,
+    "base_trucks_max": 0.9131,
+    "improvement_manifest_trucks_mean": 0.92232,
+    "improvement_manifest_trucks_min": 0.9186,
+    "improvement_manifest_trucks_max": 0.9239
+   },
+   "of_ceiling": {
+    "real_flight": 0.8080062939419193,
+    "base_full": 0.9865014804446268,
+    "improvement_full": 0.990362962808007,
+    "base_trucks_mean": 0.9751136829192885,
+    "base_trucks_min": 0.9719136581829688,
+    "base_trucks_max": 0.9794220961117635,
+    "improvement_manifest_trucks_mean": 0.9893117814979758,
+    "improvement_manifest_trucks_min": 0.9853215830558163,
+    "improvement_manifest_trucks_max": 0.9910065432019037
+   },
+   "above_ceiling": []
+  },
+  "F12": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 1.013666674214565,
+   "t_share_of_boxes": 0.04534452154268194,
+   "g_cm": 10.643500079,
+   "layers": 23,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 3,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 281,
+   "module_m3": 272.20751452042504,
+   "t_gain_m3": 2.3926588177592,
+   "offered_m3": 302.2998823009655,
+   "ceiling_m3": 274.6001733381842,
+   "module_share": 0.9122327453708484,
+   "ceiling_share": 0.9202511196097287,
+   "runs": {
+    "real_flight": 0.7486675415251077,
+    "base_full": 0.9034,
+    "improvement_full": 0.91,
+    "base_trucks_mean": 0.89451,
+    "base_trucks_min": 0.8907,
+    "base_trucks_max": 0.8994,
+    "improvement_manifest_trucks_mean": 0.90943,
+    "improvement_manifest_trucks_min": 0.9072,
+    "improvement_manifest_trucks_max": 0.9111
+   },
+   "of_ceiling": {
+    "real_flight": 0.8135470042596762,
+    "base_full": 0.9816885638597482,
+    "improvement_full": 0.9888605192742649,
+    "base_trucks_mean": 0.9720281572483767,
+    "base_trucks_min": 0.9678879829863603,
+    "base_trucks_max": 0.9773419242145867,
+    "improvement_manifest_trucks_mean": 0.9882411231248294,
+    "improvement_manifest_trucks_min": 0.9858178715226518,
+    "improvement_manifest_trucks_max": 0.9900558451766843
+   },
+   "above_ceiling": []
+  },
+  "F13": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 0.974373604357147,
+   "t_share_of_boxes": 0.030543205103421612,
+   "g_cm": 10.230922846,
+   "layers": 24,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 158,
+   "module_m3": 273.47256767358,
+   "t_gain_m3": 1.2931886477344001,
+   "offered_m3": 302.414825305241,
+   "ceiling_m3": 274.76575632131437,
+   "module_share": 0.9164722422597412,
+   "ceiling_share": 0.920806027947045,
+   "runs": {
+    "real_flight": 0.7463797255846238,
+    "base_full": 0.9105,
+    "improvement_full": 0.9155,
+    "base_trucks_mean": 0.8994666666666666,
+    "base_trucks_min": 0.8961,
+    "base_trucks_max": 0.9028,
+    "improvement_manifest_trucks_mean": 0.91501,
+    "improvement_manifest_trucks_min": 0.9141,
+    "improvement_manifest_trucks_max": 0.9161
+   },
+   "of_ceiling": {
+    "real_flight": 0.8105721541036085,
+    "base_full": 0.9888076015640096,
+    "improvement_full": 0.9942376268334441,
+    "base_trucks_mean": 0.9768253458027909,
+    "base_trucks_min": 0.9731691287880385,
+    "base_trucks_max": 0.9804453626490807,
+    "improvement_manifest_trucks_mean": 0.9937054843570394,
+    "improvement_manifest_trucks_min": 0.9927172197580024,
+    "improvement_manifest_trucks_max": 0.9948892298657762
+   },
+   "above_ceiling": []
+  },
+  "F14": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 0.9468565440576393,
+   "t_share_of_boxes": 0.030966600309666,
+   "g_cm": 9.941993713,
+   "layers": 25,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 6,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 140,
+   "module_m3": 275.59206572436005,
+   "t_gain_m3": 1.113503295856,
+   "offered_m3": 303.0642798397728,
+   "ceiling_m3": 276.70556902021605,
+   "module_share": 0.9235751891753605,
+   "ceiling_share": 0.9273068061013215,
+   "runs": {
+    "real_flight": 0.6976557704881561,
+    "base_full": 0.9094,
+    "improvement_full": 0.9241,
+    "base_trucks_mean": 0.8977966666666667,
+    "base_trucks_min": 0.8919,
+    "base_trucks_max": 0.9017,
+    "improvement_manifest_trucks_mean": 0.91938,
+    "improvement_manifest_trucks_min": 0.9119,
+    "improvement_manifest_trucks_max": 0.9237
+   },
+   "of_ceiling": {
+    "real_flight": 0.752346220148337,
+    "base_full": 0.9806894482133619,
+    "improvement_full": 0.9965418067890562,
+    "base_trucks_mean": 0.9681765093920486,
+    "base_trucks_min": 0.9618175927661068,
+    "base_trucks_max": 0.9723858318165696,
+    "improvement_manifest_trucks_mean": 0.9914517977769965,
+    "improvement_manifest_trucks_min": 0.9833854275629699,
+    "improvement_manifest_trucks_max": 0.9961104500931189
+   },
+   "above_ceiling": []
+  },
+  "F15": {
+   "calibration_id": null,
+   "criterion1": false,
+   "k_vol": 1.1486849367509677,
+   "t_share_of_boxes": 0.06266711229946524,
+   "g_cm": 12.061191836,
+   "layers": 21,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 9,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 4,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 375,
+   "module_m3": 278.6135314116,
+   "t_gain_m3": 3.6183575508000003,
+   "offered_m3": 303.64050446840895,
+   "ceiling_m3": 282.23188896240003,
+   "module_share": 0.9337008462270062,
+   "ceiling_share": 0.9458268312429416,
+   "runs": {
+    "real_flight": 0.6599324825159552,
+    "base_full": 0.9236,
+    "improvement_full": 0.9303,
+    "base_trucks_mean": 0.9125366666666667,
+    "base_trucks_min": 0.9094,
+    "base_trucks_max": 0.9166,
+    "improvement_manifest_trucks_mean": 0.9281699999999999,
+    "improvement_manifest_trucks_min": 0.9238,
+    "improvement_manifest_trucks_max": 0.9297
+   },
+   "of_ceiling": {
+    "real_flight": 0.6977307692241259,
+    "base_full": 0.9765001049782732,
+    "improvement_full": 0.9835838541157292,
+    "base_trucks_mean": 0.9648031082682151,
+    "base_trucks_min": 0.9614867859108289,
+    "base_trucks_max": 0.9690991730436176,
+    "improvement_manifest_trucks_mean": 0.9813318562556126,
+    "improvement_manifest_trucks_min": 0.9767115601764061,
+    "improvement_manifest_trucks_max": 0.9829494885213302
+   },
+   "above_ceiling": []
+  },
+  "F16": {
+   "calibration_id": null,
+   "criterion1": false,
+   "k_vol": 0.8113279138611771,
+   "t_share_of_boxes": 0.02498975829578042,
+   "g_cm": 8.518943096,
+   "layers": 29,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 13,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 5,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 6,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 5,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 122,
+   "module_m3": 274.0969941138,
+   "t_gain_m3": 0.8314488461695999,
+   "offered_m3": 303.7757140024807,
+   "ceiling_m3": 274.9284429599696,
+   "module_share": 0.9185648452021972,
+   "ceiling_share": 0.9213512299385368,
+   "runs": {
+    "real_flight": 0.6451465605606019,
+    "base_full": 0.9081,
+    "improvement_full": 0.9185,
+    "base_trucks_mean": 0.9026533333333333,
+    "base_trucks_min": 0.8983,
+    "base_trucks_max": 0.9058,
+    "improvement_manifest_trucks_mean": 0.9133833333333333,
+    "improvement_manifest_trucks_min": 0.9091,
+    "improvement_manifest_trucks_max": 0.9177
+   },
+   "of_ceiling": {
+    "real_flight": 0.7002178318073549,
+    "base_full": 0.9856176130145061,
+    "improvement_full": 0.9969053821757778,
+    "base_trucks_mean": 0.9797060057037631,
+    "base_trucks_min": 0.9749810613048462,
+    "base_trucks_max": 0.9831212794499942,
+    "improvement_manifest_trucks_mean": 0.9913519444634213,
+    "improvement_manifest_trucks_min": 0.9867029754338592,
+    "improvement_manifest_trucks_max": 0.9960370922402954
+   },
+   "above_ceiling": []
+  },
+  "F17": {
+   "calibration_id": null,
+   "criterion1": false,
+   "k_vol": 0.815943254604029,
+   "t_share_of_boxes": 0.0003349522693016245,
+   "g_cm": 8.567404173,
+   "layers": 29,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 13,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 5,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 6,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 5,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 2,
+   "module_m3": 275.656229266275,
+   "t_gain_m3": 0.0137078466768,
+   "offered_m3": 304.09230046902906,
+   "ceiling_m3": 275.6699371129518,
+   "module_share": 0.9237902166116784,
+   "ceiling_share": 0.9238361548975084,
+   "runs": {
+    "real_flight": 0.6299876028970985,
+    "base_full": 0.9138,
+    "improvement_full": 0.9238,
+    "base_trucks_mean": 0.91388,
+    "base_trucks_min": 0.9138,
+    "base_trucks_max": 0.914,
+    "improvement_manifest_trucks_mean": 0.9238,
+    "improvement_manifest_trucks_min": 0.9238,
+    "improvement_manifest_trucks_max": 0.9238
+   },
+   "of_ceiling": {
+    "real_flight": 0.6819256851524611,
+    "base_full": 0.9891364341563122,
+    "improvement_full": 0.9999608643834551,
+    "base_trucks_mean": 0.9892230295981295,
+    "base_trucks_min": 0.9891364341563122,
+    "base_trucks_max": 0.9893529227608552,
+    "improvement_manifest_trucks_mean": 0.9999608643834551,
+    "improvement_manifest_trucks_min": 0.9999608643834551,
+    "improvement_manifest_trucks_max": 0.9999608643834551
+   },
+   "above_ceiling": []
+  },
+  "F18": {
+   "calibration_id": null,
+   "criterion1": false,
+   "k_vol": 1.0937882886319006,
+   "t_share_of_boxes": 0.12563927719058984,
+   "g_cm": 11.484777031,
+   "layers": 22,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 10,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 3,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 737,
+   "module_m3": 278.563266886905,
+   "t_gain_m3": 6.771424537477601,
+   "offered_m3": 304.87316833868096,
+   "ceiling_m3": 285.33469142438264,
+   "module_share": 0.9335323977349136,
+   "ceiling_share": 0.9562250673578576,
+   "runs": {
+    "real_flight": 0.5768060175151302,
+    "base_full": 0.9284,
+    "improvement_full": 0.9319,
+    "base_trucks_mean": 0.9198666666666666,
+    "base_trucks_min": 0.9174,
+    "base_trucks_max": 0.9253,
+    "improvement_manifest_trucks_mean": 0.9302333333333334,
+    "improvement_manifest_trucks_min": 0.9278,
+    "improvement_manifest_trucks_max": 0.9323
+   },
+   "of_ceiling": {
+    "real_flight": 0.6032115630569077,
+    "base_full": 0.970901131639708,
+    "improvement_full": 0.9745613577930244,
+    "base_trucks_mean": 0.9619771516849556,
+    "base_trucks_min": 0.959397563729285,
+    "base_trucks_max": 0.9676592170467706,
+    "improvement_manifest_trucks_mean": 0.9728183929581119,
+    "improvement_manifest_trucks_min": 0.9702736642991394,
+    "improvement_manifest_trucks_max": 0.9749796693534035
+   },
+   "above_ceiling": []
+  },
+  "F19": {
+   "calibration_id": null,
+   "criterion1": true,
+   "k_vol": 0.9968456637828151,
+   "t_share_of_boxes": 0.04795062509890805,
+   "g_cm": 10.46687947,
+   "layers": 24,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 3,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      11.5,
+      11.5,
+      11.5,
+      11.5
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 6,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ]
+    }
+   ],
+   "t_boxes_offered": 303,
+   "module_m3": 278.05265312055,
+   "t_gain_m3": 2.5371715835280004,
+   "offered_m3": 305.8673386159329,
+   "ceiling_m3": 280.589824704078,
+   "module_share": 0.9318212083920081,
+   "ceiling_share": 0.9403238796103112,
+   "runs": {
+    "real_flight": 0.5080468822392674,
+    "base_full": 0.9264,
+    "improvement_full": 0.9315,
+    "base_trucks_mean": 0.92106,
+    "base_trucks_min": 0.9187,
+    "base_trucks_max": 0.9244,
+    "improvement_manifest_trucks_mean": 0.9286733333333334,
+    "improvement_manifest_trucks_min": 0.9259,
+    "improvement_manifest_trucks_max": 0.9306
+   },
+   "of_ceiling": {
+    "real_flight": 0.5402892484766122,
+    "base_full": 0.985192464094306,
+    "improvement_full": 0.990616127270991,
+    "base_trucks_mean": 0.9795135697093065,
+    "base_trucks_min": 0.9770037961608796,
+    "base_trucks_max": 0.9830655373583511,
+    "improvement_manifest_trucks_mean": 0.9876100708175081,
+    "improvement_manifest_trucks_min": 0.9846607324103173,
+    "improvement_manifest_trucks_max": 0.9896590102398113
+   },
+   "above_ceiling": []
+  },
+  "F20": {
+   "calibration_id": null,
+   "criterion1": false,
+   "k_vol": 0.9911816926693677,
+   "t_share_of_boxes": 0.0015105740181268882,
+   "g_cm": 10.407407773,
+   "layers": 24,
+   "bands": [
+    {
+     "band_width": 210.0,
+     "layers": 11,
+     "module": 200.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 187.0,
+     "layers": 4,
+     "module": 175.0,
+     "t_gain": [
+      0.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+     ]
+    },
+    {
+     "band_width": 150.0,
+     "layers": 5,
+     "module": 150.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "band_width": 107.0,
+     "layers": 4,
+     "module": 100.0,
+     "t_gain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "t_boxes_offered": 9,
+   "module_m3": 278.19000977228995,
+   "t_gain_m3": 0.07493333596559999,
+   "offered_m3": 309.7473516224247,
+   "ceiling_m3": 278.2649431082555,
+   "module_share": 0.9322815235149481,
+   "ceiling_share": 0.9325326431172416,
+   "runs": {
+    "real_flight": 0.24995468636140797,
+    "base_full": 0.9291,
+    "improvement_full": 0.9315,
+    "base_trucks_mean": 0.92997,
+    "base_trucks_min": 0.9288,
+    "base_trucks_max": 0.9309,
+    "improvement_manifest_trucks_mean": 0.9321633333333333,
+    "improvement_manifest_trucks_min": 0.9298,
+    "improvement_manifest_trucks_max": 0.9325
+   },
+   "of_ceiling": {
+    "real_flight": 0.26803853806754374,
+    "base_full": 0.9963190102324279,
+    "improvement_full": 0.9988926466812039,
+    "base_trucks_mean": 0.9972519534451091,
+    "base_trucks_min": 0.9959973056763308,
+    "base_trucks_max": 0.9982492375690099,
+    "improvement_manifest_trucks_mean": 0.999603971199685,
+    "improvement_manifest_trucks_min": 0.9970696541966542,
+    "improvement_manifest_trucks_max": 0.9999649952015273
+   },
+   "above_ceiling": []
+  }
+ }
+}
