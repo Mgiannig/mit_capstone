@@ -1,6 +1,8 @@
-# Tablas en castellano de la calibración del D3 en los 20 vuelos (generadas por calibration20.py; no editar a mano)
+# Tablas en castellano de la calibración del D3 en los 19 vuelos (generadas por calibration20.py; no editar a mano)
 
-## K1. Resultados de la calibración (tabla 5.2 del D3) en los 20 vuelos
+Regla de carga mínima, agregada el 9-dic-2026 después de la primera corrida de los 20 vuelos candidatos del D3 (`claude/DECISIONES.md` 75; `claude/revision-f20.md`): entra a la comparación un vuelo con carga registrada de al menos el 50% del objetivo de CHW del avión. Queda fuera F20, que va aparte en la tabla K3.
+
+## K1. Resultados de la calibración (tabla 5.2 del D3) en los 19 vuelos
 
 | Vuelo | PAG usadas (R1) | Posiciones equivalentes al objetivo | Payload que queda en R1 (kg) | Cajas extra ofrecidas | Cajas extra cargadas (R2) | Volumen usado (R2) | Payload que queda en R2 (kg) | Ganancia (puntos) |
 |---|---|---|---|---|---|---|---|---|
@@ -23,11 +25,10 @@
 | F17 * | 16 | 15,0 | 13.176 | 2.280 | 1.368 | 91,4% | 639 | 21,8 |
 | F18 * | 14 | 13,8 | 18.254 | 2.555 | 1.654 | 92,8% | 3.487 | 27,0 |
 | F19 | 13 | 12,1 | 21.943 | 3.187 | 2.066 | 92,6% | 4.138 | 32,2 |
-| F20 * | 6 | 6,0 | 35.613 | 4.523 | 3.753 | 92,9% | 3.190 | 52,2 |
 
 \* Fuera del criterio 1 de la calibración del D3 (`k_vol` o `k_weight` fuera de 0,90 a 1,10).
 
-## K2. CHW por PAG (tabla 5.3 del D3) en los 20 vuelos
+## K2. CHW por PAG (tabla 5.3 del D3) en los 19 vuelos
 
 | Vuelo | PAG usadas para lo que voló (R1) | Llenado mediano de una PAG | CHW mediano de una PAG armada por el heurístico (kg) | % del objetivo de 2.082 kg | Promedio real por posición (kg) | % del objetivo |
 |---|---|---|---|---|---|---|
@@ -50,6 +51,17 @@
 | F17 * | 16 | 91,0% | 2.057 | 98,8% | 1.424 | 68,4% |
 | F18 * | 14 | 93,4% | 2.110 | 101,4% | 1.304 | 62,6% |
 | F19 | 13 | 93,2% | 2.106 | 101,2% | 1.148 | 55,2% |
+
+\* Fuera del criterio 1 de la calibración del D3 (`k_vol` o `k_weight` fuera de 0,90 a 1,10).
+
+## K3. Fuera de la comparación por la regla de carga mínima: F20
+
+| Vuelo | PAG usadas (R1) | Posiciones equivalentes al objetivo | Payload que queda en R1 (kg) | Cajas extra ofrecidas | Cajas extra cargadas (R2) | Volumen usado (R2) | Payload que queda en R2 (kg) | Ganancia (puntos) |
+|---|---|---|---|---|---|---|---|---|
+| F20 * | 6 | 6,0 | 35.613 | 4.523 | 3.753 | 92,9% | 3.190 | 52,2 |
+
+| Vuelo | PAG usadas para lo que voló (R1) | Llenado mediano de una PAG | CHW mediano de una PAG armada por el heurístico (kg) | % del objetivo de 2.082 kg | Promedio real por posición (kg) | % del objetivo |
+|---|---|---|---|---|---|---|
 | F20 * | 6 | 93,2% | 2.108 | 101,2% | 565 | 27,1% |
 
 \* Fuera del criterio 1 de la calibración del D3 (`k_vol` o `k_weight` fuera de 0,90 a 1,10).

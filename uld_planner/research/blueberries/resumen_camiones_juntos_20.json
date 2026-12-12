@@ -589,7 +589,9 @@
     "seconds_per_run": 10.7,
     "hours": 0.38
    }
-  },
+  }
+ },
+ "left_out": {
   "F20": {
    "calibration_id": null,
    "trucks": 4,
@@ -622,13 +624,19 @@
    }
   }
  },
+ "rule": {
+  "min_share": 0.5,
+  "left_out": [
+   "F20"
+  ]
+ },
  "totals": {
-  "flights_with_v0": 20,
-  "v0_cases": 9120,
-  "v0_runs": 33457,
-  "v2m_cases": 1171,
+  "flights_with_v0": 19,
+  "v0_cases": 8970,
+  "v0_runs": 33157,
+  "v2m_cases": 1114,
   "v2m_more": 510,
-  "v2m_same": 661,
+  "v2m_same": 604,
   "v2m_fewer": 0,
   "v2m_hours": 29.6
  }

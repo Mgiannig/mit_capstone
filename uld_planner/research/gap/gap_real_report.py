@@ -179,10 +179,15 @@ def tables(ds: list, flights: dict, check: list, bigm_table: str) -> dict:
             L.append(f"| {name} | {es(100 * d['t_share_of_boxes'], 1)}% | {es(100 * d['module_share'], 2)}% | {es(100 * d['ceiling_share'], 2)}% | {es(100 * d['runs']['real_flight'], 1)}% | "
                      + " | ".join(f"{es(100 * d['runs'][k], 2)}% ({es(100 * d['of_ceiling'][k], 1)}%)" for k in keys) + " |")
         rng = {k: [min(d["of_ceiling"][k] for d in fl.values()), st.mean(d["of_ceiling"][k] for d in fl.values()), max(d["of_ceiling"][k] for d in fl.values())] for k in keys}
-        L.append("| **Porcentaje del techo: mínimo, media y máximo de los 20 vuelos** | | | | | " + " | ".join(f"{es(100 * v[0], 1)}%, {es(100 * v[1], 1)}% y {es(100 * v[2], 1)}%" for v in rng.values()) + " |")
+        L.append(f"| **Porcentaje del techo: mínimo, media y máximo de los {len(fl)} vuelos** | | | | | " + " | ".join(f"{es(100 * v[0], 1)}%, {es(100 * v[1], 1)}% y {es(100 * v[2], 1)}%" for v in rng.values()) + " |")
         L += ["", "\\* Vuelo fuera del criterio 1 de la calibración del D3."]
+        for f, d in flights.get("left_out", {}).items():          # rule of minimum load (research/batches/flight_set.py)
+            labels = ("heurístico base con información completa", "heurístico con mejora con información completa", "heurístico base por camiones", "heurístico con mejora y manifiesto por camiones")
+            L += ["", f"Fuera de la comparación por la regla de carga mínima (`research/batches/flight_set.py`; `claude/DECISIONES.md` 75), {f}: techo {es(100 * d['ceiling_share'], 2)}%; "
+                      f"vuelo real {es(100 * d['runs']['real_flight'], 1)}%; "
+                      + "; ".join(f"{label} {es(100 * d['runs'][k], 2)}% ({es(100 * d['of_ceiling'][k], 1)}% del techo)" for k, label in zip(keys, labels)) + ". No entra en la fila de resumen."]
         few = [d for d in fl.values() if d["t_share_of_boxes"] < 0.02]
-        out["flights"] = {"of_ceiling_min_mean_max": rng, "above_ceiling": sum(len(d["above_ceiling"]) for d in fl.values()),
+        out["flights"] = {"flights": len(fl), "left_out": list(flights.get("left_out", {})), "of_ceiling_min_mean_max": rng, "above_ceiling": sum(len(d["above_ceiling"]) for d in fl.values()),
                           "ceiling_share_range": [min(d["ceiling_share"] for d in fl.values()), max(d["ceiling_share"] for d in fl.values())],
                           "flights_with_less_than_2pct_T": len(few),
                           "of_ceiling_min_when_less_than_2pct_T": {k: min(d["of_ceiling"][k] for d in few) for k in keys} if few else None,

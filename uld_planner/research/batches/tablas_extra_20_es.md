@@ -1,4 +1,4 @@
-Las corridas de `run.py` que tenían solo los cuatro vuelos de calibración, en los 20 vuelos (`extend20.py`). Mismos órdenes de llegada y mismo código. PAG usadas: para lo que voló. Cajas extra: las opcionales que todavía entran. Resultados preliminares.
+Las corridas de `run.py` que tenían solo los cuatro vuelos de calibración, en los 19 vuelos de la comparación (`extend20.py`). Regla de carga mínima, agregada el 9-dic-2026 después de la primera corrida de los 20 vuelos candidatos del D3 (`claude/DECISIONES.md` 75; `claude/revision-f20.md`): entra a la comparación un vuelo con carga registrada de al menos el 50% del objetivo de CHW del avión. Queda fuera F20, que va aparte en la tabla G. Mismos órdenes de llegada y mismo código. PAG usadas: para lo que voló. Cajas extra: las opcionales que todavía entran. Resultados preliminares.
 
 **Tabla A.** Heurístico con mejora sin el manifiesto contra el heurístico base, camión por camión, un camión por poscosecha.
 
@@ -23,8 +23,7 @@ Las corridas de `run.py` que tenían solo los cuatro vuelos de calibración, en 
 | F17 | 30 | 0 | 30 | 0 | 90,6 | 12 / 18 / 0 |
 | F18 | 30 | 0 | 30 | 0 | 52,4 | 4 / 23 / 3 |
 | F19 | 30 | 0 | 30 | 0 | 52,8 | 21 / 7 / 2 |
-| F20 | 30 | 0 | 30 | 0 | 15,9 | 0 / 27 / 3 |
-| **Los 20 vuelos** | 600 | 67 | 533 | 0 |  | 189 / 332 / 79 |
+| **Los 19 vuelos** | 570 | 67 | 503 | 0 |  | 189 / 305 / 76 |
 
 **Tabla B.** Heurístico con mejora con el manifiesto contra sin el manifiesto, mismos órdenes.
 
@@ -49,8 +48,7 @@ Las corridas de `run.py` que tenían solo los cuatro vuelos de calibración, en 
 | F17 | 30 | 0 | 30 | 0 | 0,0 | 0 / 30 / 0 |
 | F18 | 30 | 0 | 30 | 0 | 28,8 | 13 / 15 / 2 |
 | F19 | 30 | 0 | 30 | 0 | 18,6 | 4 / 26 / 0 |
-| F20 | 30 | 0 | 30 | 0 | 1,2 | 3 / 27 / 0 |
-| **Los 20 vuelos** | 600 | 84 | 516 | 0 |  | 146 / 417 / 37 |
+| **Los 19 vuelos** | 570 | 84 | 486 | 0 |  | 143 / 390 / 37 |
 
 **Tabla C.** Tamaño del camión. 30 órdenes con uno y con dos camiones por poscosecha y 10 con cada tope; los topes de 500 y 250 cajas no tienen fuente. En cada celda, los cuatro repartos en ese orden.
 
@@ -75,7 +73,6 @@ Las corridas de `run.py` que tenían solo los cuatro vuelos de calibración, en 
 | F17 | 2 / 3 / 9 / 16 | 16 / 16 / 16 / 16 | 16 / 16 / 16 / 16 | 1.368,4 / 1.357,1 / 1.320,1 / 1.288,9 | 1.459,0 / 1.454,2 / 1.454,3 / 1.455,7 | 16; 1.456,1; 10 |
 | F18 | 15 / 30 / 17 / 23 | 14 / 15 / 14 a 15 / 14 a 15 | 14 / 14 a 15 / 14 / 14 a 15 | 1.589,5 / 1.532,8 / 1.563,6 / 1.538,5 | 1.641,9 / 1.591,7 / 1.638,0 / 1.583,3 | 14; 1.650,1; 10 |
 | F19 | 10 / 20 / 13 / 17 | 13 / 13 / 13 / 13 | 13 / 13 / 13 / 13 | 2.016,9 / 1.955,4 / 1.972,9 / 1.961,2 | 2.069,7 / 2.013,7 / 2.061,7 / 2.034,8 | 13; 2.059,5; 10 |
-| F20 | 4 / 8 / 5 / 7 | 6 / 6 a 7 / 6 a 7 / 6 a 7 | 6 / 6 / 6 / 6 a 7 | 3.759,7 / 3.748,6 / 3.752,4 / 3.750,5 | 3.775,5 / 3.772,0 / 3.777,0 / 3.765,3 | 6 a 7; 3.766,0; 10 |
 
 **Tabla D.** Esperar: los camiones se planifican de a uno, o juntando 2 o 4 que llegan seguidos. Un camión por poscosecha, los mismos 10 órdenes, sin el manifiesto.
 
@@ -100,7 +97,6 @@ Las corridas de `run.py` que tenían solo los cuatro vuelos de calibración, en 
 | F17 | 16 / 16 / 16 | 16 / 16 / 16 | 1.368,5 / 1.368,0 / 1.368,0 | 1.459,0 / 1.459,0 / 1.459,0 | 10 |
 | F18 | 14 / 14 / 14 | 14 / 14 / 14 | 1.588,5 / 1.618,1 / 1.644,8 | 1.642,5 / 1.662,8 / 1.681,0 | 10 |
 | F19 | 13 / 13 / 13 | 13 / 13 / 12 a 13 | 2.017,4 / 2.030,5 / 2.044,8 | 2.067,7 / 2.082,4 / 2.114,5 | 10 |
-| F20 | 6 / 6 / 6 | 6 / 6 / 6 | 3.759,3 / 3.759,0 / 3.753,0 | 3.775,0 / 3.775,2 / 3.769,0 | 10 |
 
 **Tabla E.** Seguir un plan armado con el manifiesto antes del primer camión.
 
@@ -125,13 +121,36 @@ Las corridas de `run.py` que tenían solo los cuatro vuelos de calibración, en 
 | F17 | 16 / 16 | 1 / 1 | 4 a 5 / 5 | 8 / 16 | 8 / 16 |
 | F18 | 14 / 14 | 6 a 7 / 5 a 8 | 6 a 8 / 6 a 8 | 31 / 30 | 27 / 27 |
 | F19 | 13 / 13 | 5 a 6 / 5 a 6 | 5 a 6 / 5 a 6 | 13 / 19 | 13 / 19 |
-| F20 | 6 / 6 | 2 a 5 / 2 a 5 | 3 a 5 / 3 a 5 | 40 / 25 | 40 / 25 |
 
-**Tabla F.** Tiempos de cálculo medidos en una sola máquina: Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz, 4 procesadores disponibles, Linux-6.8.0-149-generic-x86_64-with-glibc2.35, Python 3.10.12, un proceso. Los 20 vuelos; por camiones, los órdenes 0, 1 y 2. Es el tiempo del planificador; no cuenta la lectura de los datos (`timing.py`).
+**Tabla F.** Tiempos de cálculo medidos en una sola máquina: Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz, 4 procesadores disponibles, Linux-6.8.0-149-generic-x86_64-with-glibc2.35, Python 3.10.12, un proceso. Los 19 vuelos; por camiones, los órdenes 0, 1 y 2. Es el tiempo del planificador; no cuenta la lectura de los datos (`timing.py`).
 
 | Llegada de la carga | Algoritmo | Corridas | Camiones por vuelo | Segundos de cálculo, vuelo entero: mediana (mínimo a máximo) | Segundos, camión más lento: mediana (máximo) |
 |---|---|---|---|---|---|
-| Información completa | Heurístico base | 20 | 1 | 0,08 (0,03 a 0,11) |  |
-| Información completa | Heurístico con mejora | 20 | 1 | 11,33 (1,19 a 22,20) |  |
-| Por camiones | Heurístico base | 60 | 2 a 22 | 0,13 (0,02 a 0,21) | 0,03 (0,07) |
-| Por camiones | Heurístico con mejora y manifiesto | 60 | 2 a 22 | 46,54 (1,32 a 85,32) | 6,40 (16,17) |
+| Información completa | Heurístico base | 19 | 1 | 0,08 (0,06 a 0,11) |  |
+| Información completa | Heurístico con mejora | 19 | 1 | 11,39 (4,96 a 22,20) |  |
+| Por camiones | Heurístico base | 57 | 2 a 22 | 0,14 (0,06 a 0,21) | 0,03 (0,07) |
+| Por camiones | Heurístico con mejora y manifiesto | 57 | 2 a 22 | 48,53 (7,95 a 85,32) | 6,45 (16,17) |
+
+**Tabla G.** Fuera de la comparación por la regla de carga mínima: F20. No entra en los totales ni en los tiempos de las tablas A a F. Las mismas tablas A a E, con ese vuelo solo.
+
+| Vuelo | Órdenes | Usa menos PAG | Igual | Usa más | Cajas extra, diferencia (media) | PAG fuera de centro de gravedad: menos / igual / más |
+|---|---|---|---|---|---|---|
+| F20 | 30 | 0 | 30 | 0 | 15,9 | 0 / 27 / 3 |
+| **Total** | 30 | 0 | 30 | 0 |  | 0 / 27 / 3 |
+
+| Vuelo | Órdenes | Usa menos PAG | Igual | Usa más | Cajas extra, diferencia (media) | PAG fuera de centro de gravedad: menos / igual / más |
+|---|---|---|---|---|---|---|
+| F20 | 30 | 0 | 30 | 0 | 1,2 | 3 / 27 / 0 |
+| **Total** | 30 | 0 | 30 | 0 |  | 3 / 27 / 0 |
+
+| Vuelo | Camiones: uno / dos por poscosecha / tope 500 / tope 250 | PAG usadas, base | PAG usadas, con mejora | Cajas extra que entran, base (media) | Cajas extra que entran, con mejora (media) | Dos por poscosecha, con mejora y manifiesto: PAG usadas; cajas extra (media); órdenes |
+|---|---|---|---|---|---|---|
+| F20 | 4 / 8 / 5 / 7 | 6 / 6 a 7 / 6 a 7 / 6 a 7 | 6 / 6 / 6 / 6 a 7 | 3.759,7 / 3.748,6 / 3.752,4 / 3.750,5 | 3.775,5 / 3.772,0 / 3.777,0 / 3.765,3 | 6 a 7; 3.766,0; 10 |
+
+| Vuelo | PAG usadas, base: de a 1 / 2 / 4 camiones | PAG usadas, con mejora | Cajas extra que entran, base (media) | Cajas extra que entran, con mejora (media) | Órdenes |
+|---|---|---|---|---|---|
+| F20 | 6 / 6 / 6 | 6 / 6 / 6 | 3.759,3 / 3.759,0 / 3.753,0 | 3.775,0 / 3.775,2 / 3.769,0 | 10 |
+
+| Vuelo | PAG del plan: base / con mejora | PAG en curso a la vez, un camión por poscosecha: plan base / plan con mejora (mínimo a máximo de los 30 órdenes) | Ídem, dos camiones por poscosecha | Cajas en espera (máximo de los 30 órdenes), un camión por poscosecha: plan base / plan con mejora | Ídem, dos camiones por poscosecha |
+|---|---|---|---|---|---|
+| F20 | 6 / 6 | 2 a 5 / 2 a 5 | 3 a 5 / 3 a 5 | 40 / 25 | 40 / 25 |

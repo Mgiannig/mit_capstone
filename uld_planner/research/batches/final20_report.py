@@ -43,12 +43,22 @@ spec = importlib.util.spec_from_file_location("final20", HERE / "final20.py")
 f20 = importlib.util.module_from_spec(spec)
 sys.modules["final20"] = f20
 spec.loader.exec_module(f20)
+spec = importlib.util.spec_from_file_location("flight_set", HERE / "flight_set.py")
+fs = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(fs)
 
 PAR = json.loads((PKG / "calibration" / "escenarios.json").read_text(encoding="utf8"))["parameters"]
 ALGS = ("v0", "v2m")
-GROUPS = [("all", "Los 20 vuelos", "The 20 flights"), ("criterion1", "Los 14 dentro del criterio 1", "The 14 within criterion 1"),
-          ("calibration", "Los 4 de calibración", "The 4 calibration flights"), ("new", "Los 16 que no eran de calibración", "The 16 that were not calibration flights"),
-          ("new_criterion1", "De esos 16, los 10 dentro del criterio 1", "Of those 16, the 10 within criterion 1")]
+
+
+def group_names(d) -> list:
+    """Labels of the groups of flights, with the number of flights in each one."""
+    n = {g: x["flights"] for g, x in d["groups"].items()}
+    return [("all", f"Los {n['all']} vuelos", f"The {n['all']} flights"),
+            ("criterion1", f"Los {n['criterion1']} dentro del criterio 1", f"The {n['criterion1']} within criterion 1"),
+            ("calibration", f"Los {n['calibration']} de calibración", f"The {n['calibration']} calibration flights"),
+            ("new", f"Los {n['new']} que no eran de calibración", f"The {n['new']} that were not calibration flights"),
+            ("new_criterion1", f"De esos {n['new']}, los {n['new_criterion1']} dentro del criterio 1", f"Of those {n['new']}, the {n['new_criterion1']} within criterion 1")]
 
 
 def es(x, nd: int = 1) -> str:
@@ -158,6 +168,7 @@ def build(partial: bool) -> dict:
                                  "c4": 0 <= full2["gain"] <= 15}
         f["v2m_contour_difference"] = stats(b["contours"] - a["contours"] for a, b in zip(f["by_trucks"]["v0"], f["by_trucks"]["v2m"]))
         flights[cid] = f
+    flights, left_out = fs.split(flights)          # rule of minimum load (flight_set.py)
     ids = list(flights)
     member = {"all": ids, "criterion1": [c for c in ids if flights[c]["criterion1"]], "calibration": [c for c in ids if flights[c]["calibration_id"]],
               "new": [c for c in ids if not flights[c]["calibration_id"]],
@@ -222,9 +233,9 @@ def build(partial: bool) -> dict:
             "spearman_share_gain_v0": spearman([flights[c]["share"] for c in cs], gv0) if len(cs) > 2 else None,
             "spearman_share_gain_v2m": spearman([flights[c]["share"] for c in cs], gv2) if len(cs) > 2 else None,
         }
-    runs = {"by_trucks_v0": orders * len(ids), "by_trucks_v2m": orders * len(ids), "full": 2 * len(ids),
+    runs = {"by_trucks_v0": orders * len(ids), "by_trucks_v2m": orders * len(ids), "full": 2 * len(ids), "left_out_by_trucks": 2 * orders * len(left_out),
             "new_flights_run_here": len(f20.done())}
-    return {"orders": orders, "flights": flights, "groups": groups, "runs": runs}
+    return {"orders": orders, "rule": {"min_share": fs.MIN_SHARE, "left_out": list(left_out)}, "flights": flights, "left_out": left_out, "groups": groups, "runs": runs}
 
 
 def counts(c: dict, orders: int, lang: str) -> str:
@@ -286,7 +297,7 @@ def table_groups(d, lang):
              "Heuristic with improvement: gain in points, mean of the flights (smallest to largest)", "Flights in which the heuristic with improvement gains more than the base heuristic",
              "Orders in which the heuristic with improvement uses fewer contours", "Orders in which it uses more", "Orders in which it lets more extra boxes in", "Orders in all"])
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
-    for g, name_es, name_en in GROUPS:
+    for g, name_es, name_en in group_names(d):
         x = d["groups"][g]
         vol = f"{pct(x['real_volume']['min'], f_)} {'a' if lang == 'es' else 'to'} {pct(x['real_volume']['max'], f_)}"
         out.append("| " + " | ".join([name_es if lang == "es" else name_en, str(x["flights"]), vol, rng(x["gain_v0"]), rng(x["gain_v2m"]),
@@ -350,8 +361,8 @@ def table_detail(d, lang):
 
 def table_claims(d, lang):
     f_ = es if lang == "es" else en
-    cols = [("calibration", "Los 4 de calibración", "The 4 calibration flights"), ("new", "Los 16 que no eran de calibración", "The 16 that were not calibration flights"),
-            ("all", "Los 20", "The 20"), ("criterion1", "Los 14 dentro del criterio 1", "The 14 within criterion 1")]
+    names = {g: (a, b) for g, a, b in group_names(d)}
+    cols = [(g, *names[g]) for g in ("calibration", "new", "all", "criterion1")]
     of, to = ("de", "a") if lang == "es" else ("of", "to")
     G = d["groups"]
 
@@ -430,7 +441,8 @@ def check(d) -> list:
                  "same contours, extra boxes, volume and gain. final20.py check also runs 17 of those runs again from the inputs of the 20 flights, with the same result.")
     # An independent run of 3 December (research/blueberries/real_flights_20.py, base heuristic, no pallets): same contours and same volume.
     rec = f20.records()
-    alone = {f["id"]: f for f in json.loads((PKG / "research" / "blueberries" / "resumen_20.json").read_text(encoding="utf8"))["flights"]}
+    alone = json.loads((PKG / "research" / "blueberries" / "resumen_20.json").read_text(encoding="utf8"))
+    alone = {f["id"]: f for f in alone["flights"] + alone.get("left_out", [])}
     for c, f in d["flights"].items():
         assert f["full"]["v0"]["contours"] == alone[c]["flowers_alone_contours"], c
         assert rec[(c, "full", None, "v0")]["volume_share"] == alone[c]["flowers_alone_volume"] == round(f["real_volume"], 4), c
@@ -439,7 +451,7 @@ def check(d) -> list:
     notes.append("No run has a violation other than the center of gravity tolerance (asserted for every run).")
     g = d["groups"]["all"]
     notes.append(f"Runs by trucks: {d['runs']['by_trucks_v0']} of the base heuristic and {d['runs']['by_trucks_v2m']} of the heuristic with improvement and manifest ({d['orders']} arrival orders in each of "
-                 f"the 20 flights); with full information, {d['runs']['full']}. Orders in which boxes that flew were left out: base heuristic {g['orders_with_boxes_left']['v0']}, "
+                 f"the {g['flights']} flights in the comparison); with full information, {d['runs']['full']}. Orders in which boxes that flew were left out: base heuristic {g['orders_with_boxes_left']['v0']}, "
                  f"heuristic with improvement and manifest {g['orders_with_boxes_left']['v2m']}.")
     return notes
 
@@ -450,28 +462,37 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     f20.use_20_flights()
     d = build(a.partial)
-    notes = check(d)
+    notes = check({**d, "flights": {**d["flights"], **d["left_out"]}})       # the checks cover the 20 candidate flights
     d["checks"] = notes
-    slim = {k: v for k, v in d.items() if k != "flights"}
-    slim["flights"] = {c: {k: v for k, v in f.items() if k != "by_trucks"} for c, f in d["flights"].items()}
+    slim = {k: v for k, v in d.items() if k not in ("flights", "left_out")}
+    for key in ("flights", "left_out"):
+        slim[key] = {c: {k: v for k, v in f.items() if k != "by_trucks"} for c, f in d[key].items()}
+    n, n_new, out = len(d["flights"]), d["groups"]["new"]["flights"], {**d, "flights": d["left_out"]}
+    codes = ", ".join(d["left_out"])
     tag = "" if d["orders"] == f20.ORDERS else f"_parcial_{d['orders']}"
     (HERE / f"resumen_final_20{tag}.json").write_text(json.dumps(slim, indent=1, ensure_ascii=False), encoding="utf8")
     (HERE / f"tablas_final_20_es{tag}.md").write_text(
-        "# Tablas en castellano de la comparación de la entrega final en los 20 vuelos (generadas por final20_report.py; no editar a mano)\n\n"
-        "## N1. Los 20 vuelos\n\n" + table_flights(d, "es")
-        + "\n\n## N2. Comparación de la entrega final en los 20 vuelos\n\n" + table_comparison(d, "es")
+        f"# Tablas en castellano de la comparación de la entrega final en los {n} vuelos (generadas por final20_report.py; no editar a mano)\n\n"
+        f"{fs.NOTE_ES} Queda fuera {codes}, que va aparte en la tabla N7. Los archivos conservan `_20` en el nombre: son los 20 candidatos del D3.\n\n"
+        f"## N1. Los {n} vuelos\n\n" + table_flights(d, "es")
+        + f"\n\n## N2. Comparación de la entrega final en los {n} vuelos\n\n" + table_comparison(d, "es")
         + "\n\n## N3. Resumen por grupo de vuelos\n\n" + table_groups(d, "es")
-        + "\n\n## N4. Los criterios de la calibración del D3 en los 20 vuelos\n\n" + table_criteria(d, "es")
+        + f"\n\n## N4. Los criterios de la calibración del D3 en los {n} vuelos\n\n" + table_criteria(d, "es")
         + "\n\n## N5. Detalle por vuelo y alternativa\n\n" + table_detail(d, "es")
-        + "\n\n## N6. Lo que se dijo con cuatro vuelos, en los otros 16\n\n" + table_claims(d, "es") + "\n", encoding="utf8")
+        + f"\n\n## N6. Lo que se dijo con cuatro vuelos, en los otros {n_new}\n\n" + table_claims(d, "es")
+        + f"\n\n## N7. Fuera de la comparación por la regla de carga mínima: {codes}\n\nNo entra en ningún resumen de las tablas N3 y N6. Sus corridas guardadas no cambiaron.\n\n"
+        + table_flights(out, "es") + "\n\n" + table_comparison(out, "es") + "\n\n" + table_criteria(out, "es") + "\n", encoding="utf8")
     (HERE / f"resultados_final_20{tag}.md").write_text(
-        "# The comparison of the final deliverable on the 20 candidate flights of Delivery 3\n\nGenerated by `research/batches/final20_report.py`. One truck per "
+        f"# The comparison of the final deliverable on {n} of the 20 candidate flights of Delivery 3\n\nGenerated by `research/batches/final20_report.py`. {fs.NOTE_EN} "
+        f"It leaves out {codes}, shown apart in section 7. One truck per "
         f"postharvest site, {d['orders']} arrival orders per flight. Heuristic with improvement is the heuristic with improvement and manifest. Preliminary results; the extra boxes measure room "
         "left under the assumptions of the model, not savings.\n\n## Checks\n\n" + "\n".join(f"- {n}" for n in notes)
-        + "\n\n## 1. The 20 flights\n\n" + table_flights(d, "en") + "\n\n## 2. Comparison\n\n" + table_comparison(d, "en")
-        + "\n\n## 3. Summary by group of flights\n\n" + table_groups(d, "en") + "\n\n## 4. The criteria of the calibration of Delivery 3 on the 20 flights\n\n"
+        + f"\n\n## 1. The {n} flights\n\n" + table_flights(d, "en") + "\n\n## 2. Comparison\n\n" + table_comparison(d, "en")
+        + "\n\n## 3. Summary by group of flights\n\n" + table_groups(d, "en") + f"\n\n## 4. The criteria of the calibration of Delivery 3 on the {n} flights\n\n"
         + table_criteria(d, "en") + "\n\n## 5. Detail by flight and alternative\n\n" + table_detail(d, "en")
-        + "\n\n## 6. What was said with four flights, on the other 16\n\n" + table_claims(d, "en") + "\n", encoding="utf8")
+        + f"\n\n## 6. What was said with four flights, on the other {n_new}\n\n" + table_claims(d, "en")
+        + f"\n\n## 7. Left out of the comparison by the rule of minimum load: {codes}\n\nNot in any summary of sections 3 and 6. Its stored runs did not change.\n\n"
+        + table_flights(out, "en") + "\n\n" + table_comparison(out, "en") + "\n\n" + table_criteria(out, "en") + "\n", encoding="utf8")
     print(f"orders in every flight: {d['orders']}")
     print("\n".join(n[:160] for n in notes))
     return 0

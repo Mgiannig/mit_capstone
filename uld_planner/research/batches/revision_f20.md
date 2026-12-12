@@ -83,3 +83,32 @@ La columna es `Date_Departure` de `awb_detail.xlsx`. Los archivos no dicen si es
 
 - En F20 el heurístico base suma 3.760 cajas extra de media por orden: 2,62 veces las 1.435 cajas que volaron en las 22 posiciones, y 23,0% de las cajas extra de los 20 vuelos.
 - En F20 los dos heurísticos usan las mismas PAG en los 30 órdenes sorteados (18 distintos, con 4 camiones): 6 en 30 con el base y 6 en 30 con el de mejora.
+
+## R4. Cuánto mueve cada vuelo las medias (heurístico base, por camiones)
+
+Cada fila dice cómo quedan las medias si se saca solo ese vuelo de los 20.
+
+| Vuelo | Carga sobre el objetivo del avión | Volumen que usó el vuelo real | Camiones | Dentro del criterio 1 | Ganancia (puntos) | Cajas extra sobre lo que voló | Ganancia media de los otros 19 | Cajas extra medias de los otros 19 |
+|---|---|---|---|---|---|---|---|---|
+| F01 | 92,8% | 85,5% | 13 | sí | 3,7 | 4% | 15,2 | 851 |
+| F02 | 92,0% | 84,8% | 17 | sí | 5,9 | 6% | 15,1 | 843 |
+| F03 | 91,8% | 84,6% | 12 | sí | 4,4 | 4% | 15,1 | 850 |
+| F04 | 88,2% | 81,2% | 15 | sí | 6,7 | 6% | 15,0 | 844 |
+| F05 | 87,6% | 80,7% | 21 | no | 6,7 | 6% | 15,0 | 845 |
+| F06 | 87,1% | 80,2% | 12 | sí | 8,0 | 8% | 14,9 | 842 |
+| F07 | 86,4% | 79,5% | 17 | sí | 8,3 | 9% | 14,9 | 836 |
+| F08 | 85,9% | 79,1% | 18 | sí | 8,5 | 8% | 14,9 | 841 |
+| F09 | 85,3% | 78,6% | 13 | sí | 9,3 | 10% | 14,9 | 837 |
+| F10 | 84,5% | 77,8% | 17 | sí | 8,8 | 11% | 14,9 | 838 |
+| F11 | 81,8% | 75,3% | 11 | sí | 12,0 | 13% | 14,7 | 826 |
+| F12 | 81,3% | 74,9% | 12 | sí | 11,2 | 14% | 14,8 | 825 |
+| F13 | 81,0% | 74,6% | 21 | sí | 11,8 | 13% | 14,7 | 833 |
+| F14 | 75,9% | 69,8% | 19 | sí | 15,4 | 22% | 14,6 | 822 |
+| F15 | 71,6% | 66,0% | 22 | no | 19,4 | 28% | 14,3 | 803 |
+| F16 | 70,1% | 64,5% | 13 | no | 19,8 | 32% | 14,3 | 806 |
+| F17 | 68,4% | 63,0% | 2 | no | 21,8 | 37% | 14,2 | 787 |
+| F18 | 62,6% | 57,7% | 15 | no | 26,4 | 48% | 14,0 | 775 |
+| F19 | 55,2% | 50,8% | 10 | sí | 31,7 | 64% | 13,7 | 753 |
+| F20 | 28,3% | 25,0% | 4 | no | 52,3 | 262% | 12,6 | 661 |
+
+- Con los 20 vuelos: ganancia media 14,6 puntos y 816 cajas extra de media.

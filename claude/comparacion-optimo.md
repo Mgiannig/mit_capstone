@@ -8,13 +8,15 @@ Resultados preliminares. Miden qué tan cerca del máximo posible queda cada heu
 
 ---
 
+**Desde el 9-dic F20 queda fuera de la comparación (`DECISIONES.md` 75; `claude/revision-f20.md`).** Regla de carga mínima: entra un vuelo con al menos el 50% del objetivo de CHW del avión. La sección 5 (techo por vuelo), sus números en el resumen, en la sección 8 y en el borrador en inglés se actualizaron ese día a los 19 vuelos; F20 va aparte, al pie de la tabla R4. La comprobación del techo contra el modelo exacto (sección 5.3) sigue hecha con las medidas de los 20 candidatos. La prueba de la fila (secciones 2 a 4) no usa vuelos y no cambia. Lo cambió Claude en otra conversación que la que escribió este documento.
+
 ## 0. Resumen
 
 1. **La primera versión estaba bien calculada, pero el diseño no era el del problema.** Sus números se reproducen (20 de 20 muestras recalculadas dan lo mismo y las tablas regeneradas son idénticas). Pero achicaba el contorno hasta que entrara el 80% de la muestra: con 10 cajas el "contorno" medía 66 por 80 cm y el armado óptimo tenía 5 cajas. No decía de dónde venía el gap ni qué pasaba en un vuelo.
 2. **Segunda versión: una fila del contorno real, sin achicar.** La fila mide 100 cm de largo (un largo de caja; la base útil de la PAG mide 303 cm, así que una PAG son tres filas), 210 de ancho y 254 de alto, con sus cuatro bandas. Se corrieron 390 muestras de 10 a 200 cajas, 30 por tamaño. El óptimo quedó probado en 390 de 390.
 3. **Hasta 60 cajas entra todo**: el óptimo y los dos heurísticos cargan la muestra entera, y no hay nada que comparar. Con 80 cajas entra todo en 6 de 30 muestras y desde 90, en ninguna. En las 175 muestras en que el óptimo no puede cargar todo, **el heurístico con mejora queda a 0,72% del óptimo de media (mediana 0,79%, máximo 2,14%) y el heurístico base a 4,99% (mediana 4,30%, máximo 13,45%)**. El heurístico con mejora carga más que el base en 168 de esas muestras, lo mismo en 7 y menos en 0.
 4. **El gap del heurístico con mejora sale de un solo tipo de caja, la T.** Todas las cajas menos la T tienen anchos múltiplos de 12,5 cm; con ellas una fila admite como máximo 4.226,25 litros (94,4% de la fila). El heurístico con mejora llega siempre a ese volumen. El óptimo carga además 8,4 litros por cada caja T de la muestra (33 cm de ancho, que aprovechan parte de los 10 cm que sobran en la banda de 210): eso se cumple en 120 de las 120 muestras de 100 cajas o más. El heurístico con mejora aprovecha solo una parte de las T.
-5. **En los vuelos enteros hay un techo que se puede calcular, y los dos heurísticos quedan cerca.** Con las medidas de cada vuelo, lo máximo que puede usar cualquier armado con las cajas a lo largo está entre 91,3% y 95,6% del volumen de las 22 posiciones, según el vuelo. Por camiones, el heurístico con mejora y manifiesto alcanza entre 97,0% y 100,0% de ese techo (media de los 20 vuelos 99,0%) y el heurístico base entre 95,9% y 99,7% (media 97,7%). Ninguna corrida guardada pasa el techo.
+5. **En los vuelos enteros hay un techo que se puede calcular, y los dos heurísticos quedan cerca.** Con las medidas de cada vuelo, lo máximo que puede usar cualquier armado con las cajas a lo largo está entre 91,3% y 95,6% del volumen de las 22 posiciones, según el vuelo. Por camiones, el heurístico con mejora y manifiesto alcanza entre 97,0% y 100,0% de ese techo (media de los 19 vuelos 98,9%) y el heurístico base entre 95,9% y 98,9% (media 97,5%). Ninguna corrida guardada pasa el techo.
 6. **El gap del heurístico base en la fila no es lo que pierde en un vuelo.** En la fila la muestra es chica y las cajas grandes se acaban; en un vuelo hay miles de cajas y solo la última PAG se arma con lo que queda. Se ve en la misma prueba: el gap del base baja de 6,0% con 100 cajas a 2,4% con 200.
 7. **Solver.** HiGHS resolvió todo. Gurobi, con la licencia de tamaño limitado, repitió 206 de las 390 muestras y dio el mismo óptimo en 206; las otras 184 pasan el tamaño de esa licencia. Si el manuscrito va a decir "Gurobi", hace falta una licencia académica (sección 6.4).
 8. **Se presenta en el trabajo final; no se quita** (`DECISIONES.md` 70 a 74, de Claude por delegación de Mariano). La prueba principal es la de la fila real; el techo por vuelo va como complemento, presentado como cota; el solver que se nombra es HiGHS, con Gurobi como comprobación; la primera versión queda fuera del manuscrito; no se agrega una regla para las cajas T. El porqué y el material para el manuscrito están en la sección 9.
@@ -35,7 +37,7 @@ Resultados preliminares. Miden qué tan cerca del máximo posible queda cada heu
 |---|---|---|
 | 1 | **El contenedor era un contorno achicado.** Para que hubiera algo que elegir, se escalaba el contorno hasta que entrara el 80% del volumen de la muestra. Con 10 cajas medía 66 por 80 cm y el óptimo cargaba 5 cajas (mediana); con 30 cajas cargaba 19. El óptimo llenaba entre 52% y 96% del contenedor, según cómo cayeran los escalones achicados contra las medidas de las cajas. Solo las muestras de 100 cajas se parecían al contorno real | Una fila del contorno real, sin escalar. Lo que cambia entre muestras es cuántas cajas hay |
 | 2 | **El número de resumen mezclaba esos tamaños** (7,7% y 1,0% sobre las 300 muestras) y no decía de dónde venía el gap | Se separan las muestras en que entra todo de las que no, y se explica el gap (sección 4) |
-| 3 | **No decía nada de una PAG ni de un vuelo**, y el 7,7% del heurístico base se podía leer como lo que pierde en la operación. No es así: en los 20 vuelos, por camiones, el heurístico con mejora y manifiesto usa de media 1,23 puntos de volumen más que el base | Techo de volumen por vuelo, comparado con las corridas guardadas de los 20 vuelos (sección 5) |
+| 3 | **No decía nada de una PAG ni de un vuelo**, y el 7,7% del heurístico base se podía leer como lo que pierde en la operación. No es así: en los 19 vuelos, por camiones, el heurístico con mejora y manifiesto usa de media 1,29 puntos de volumen más que el base | Techo de volumen por vuelo, comparado con las corridas guardadas de los 19 vuelos (sección 5) |
 | 4 | **El modelo con apoyo no cerraba** en 20 de las 300 muestras (corte a los 180 segundos), y en el tamaño real no cierra con HiGHS | Se reemplaza por un certificado por construcción (sección 6.2) |
 | 5 | **La prueba de que el modelo por pares no alcanza no había quedado guardada** | Medida y guardada (sección 6.3) |
 | 6 | **Se medía solo volumen.** La sección 3.3 del D3 dice que el objetivo son los FBE, y el heurístico con mejora compara FBE | El óptimo se calcula con los dos objetivos. Cargan lo mismo en 390 de 390 muestras |
@@ -158,25 +160,26 @@ El techo vale para cualquier armado con las cajas a lo largo, estén o no alinea
 | F17 * | 0,0% | 92,38% | 92,38% | 63,0% | 91,38% (98,9%) | 92,38% (100,0%) | 91,39% (98,9%) | 92,38% (100,0%) |
 | F18 * | 12,6% | 93,35% | 95,62% | 57,7% | 92,84% (97,1%) | 93,19% (97,5%) | 91,99% (96,2%) | 93,02% (97,3%) |
 | F19 | 4,8% | 93,18% | 94,03% | 50,8% | 92,64% (98,5%) | 93,15% (99,1%) | 92,11% (98,0%) | 92,87% (98,8%) |
-| F20 * | 0,2% | 93,23% | 93,25% | 25,0% | 92,91% (99,6%) | 93,15% (99,9%) | 93,00% (99,7%) | 93,22% (100,0%) |
-| **Porcentaje del techo: mínimo, media y máximo de los 20 vuelos** | | | | | 96,9%, 98,5% y 99,7% | 97,5%, 99,3% y 100,0% | 95,9%, 97,7% y 99,7% | 97,0%, 99,0% y 100,0% |
+| **Porcentaje del techo: mínimo, media y máximo de los 19 vuelos** | | | | | 96,9%, 98,4% y 99,7% | 97,5%, 99,2% y 100,0% | 95,9%, 97,5% y 98,9% | 97,0%, 98,9% y 100,0% |
 
 \* Vuelo fuera del criterio 1 de la calibración del D3.
+
+Fuera de la comparación por la regla de carga mínima (`research/batches/flight_set.py`; `claude/DECISIONES.md` 75), F20: techo 93,25%; vuelo real 25,0%; heurístico base con información completa 92,91% (99,6% del techo); heurístico con mejora con información completa 93,15% (99,9% del techo); heurístico base por camiones 93,00% (99,7% del techo); heurístico con mejora y manifiesto por camiones 93,22% (100,0% del techo). No entra en la fila de resumen.
 
 **Qué se ve.**
 
 - **El techo va de 91,3% a 95,6%** del volumen de las 22 posiciones, según las medidas y la cantidad de cajas T de cada vuelo. Usar más que eso no es posible con las cajas a lo largo.
-- **Con información completa**, el heurístico con mejora alcanza entre 97,5% y 100,0% del techo (media 99,3%) y el heurístico base entre 96,9% y 99,7% (media 98,5%).
-- **Por camiones** (media de 30 órdenes de llegada), el heurístico con mejora y manifiesto alcanza entre 97,0% y 100,0% (media 99,0%) y el heurístico base entre 95,9% y 99,7% (media 97,7%). En el peor orden de llegada de cualquier vuelo: 96,5% y 95,5%.
-- **Los vuelos con pocas cajas T quedan pegados al techo.** En los 7 vuelos con menos de 2% de cajas T, el heurístico con mejora y manifiesto por camiones alcanza al menos 99,1% del techo. Los que quedan más lejos son los que tienen más T (F05 y F18, con más de 10% de cajas T): es el mismo efecto de la sección 4.
+- **Con información completa**, el heurístico con mejora alcanza entre 97,5% y 100,0% del techo (media 99,2%) y el heurístico base entre 96,9% y 99,7% (media 98,4%).
+- **Por camiones** (media de 30 órdenes de llegada), el heurístico con mejora y manifiesto alcanza entre 97,0% y 100,0% (media 98,9%) y el heurístico base entre 95,9% y 98,9% (media 97,5%). En el peor orden de llegada de cualquier vuelo: 96,5% y 95,5%.
+- **Los vuelos con pocas cajas T quedan pegados al techo.** En los 6 vuelos con menos de 2% de cajas T, el heurístico con mejora y manifiesto por camiones alcanza al menos 99,1% del techo. Los que quedan más lejos son los que tienen más T (F05 y F18, con más de 10% de cajas T): es el mismo efecto de la sección 4.
 - **Ninguna corrida pasa el techo** (0 casos, contando el mejor orden de cada vuelo).
-- **El techo se alcanza.** En F17 y F20 el heurístico con mejora y manifiesto por camiones queda, de media, a menos de 0,05% del techo. Y en la corrida de comprobación de la sección 5.3, con C1 y todas las cajas ofrecidas de una vez, el heurístico con mejora usa 91,30% del volumen, que es exactamente el techo de ese vuelo: ese armado no se puede mejorar.
+- **El techo se alcanza.** En F17 el heurístico con mejora y manifiesto por camiones queda, de media, a menos de 0,05% del techo (lo mismo pasa en F20, que quedó fuera de la comparación). Y en la corrida de comprobación de la sección 5.3, con C1 y todas las cajas ofrecidas de una vez, el heurístico con mejora usa 91,30% del volumen, que es exactamente el techo de ese vuelo: ese armado no se puede mejorar.
 
 Figura: `uld_planner/research/gap/figura_techo_vuelos_es.png` (en inglés, `figura_techo_vuelos_en.png`).
 
 ### 5.3 Comprobaciones del techo
 
-- **Contra el modelo exacto.** Con las medidas de cada uno de los 20 vuelos se resolvió el modelo de posiciones de una fila, con cajas de sobra de cada tipo y con 0, 1, 3 y 12 cajas T: 80 modelos (cada uno tarda 3 segundos como máximo). El óptimo es igual al techo de una fila en 80 y no quedó probado en 0.
+- **Contra el modelo exacto.** Con las medidas de cada uno de los 20 vuelos candidatos del D3 (F20 incluido) se resolvió el modelo de posiciones de una fila, con cajas de sobra de cada tipo y con 0, 1, 3 y 12 cajas T: 80 modelos (cada uno tarda 3 segundos como máximo). El óptimo es igual al techo de una fila en 80 y no quedó probado en 0.
 - **Los dos heurísticos arman a lo largo.** Se corrieron los dos sobre C1 a C4 con información completa: en las ocho corridas todas las cajas quedan a lo largo (entre 4.450 y 5.734 cajas por corrida), en tres filas que empiezan a los 0, 100 y 200 cm. Ninguna pasa el techo de su vuelo.
 - **Lo que no cubre.** El techo no está demostrado para armados con cajas giradas. La parte del módulo sí vale con cajas giradas (303 cm admite 300 y 210 admite 200 en cualquier sentido); la parte de las T, no. Tampoco tiene en cuenta el peso ni el centro de gravedad, que solo podrían bajarlo.
 
@@ -258,7 +261,7 @@ Sus resultados son correctos y siguen en `research/gap/` (`gap.py`, `resultados_
 - Que hasta 60 cajas la muestra entra entera con los tres métodos, y que en las 175 muestras que no entran el heurístico con mejora queda a 0,72% del óptimo de media (máximo 2,14%) y el base a 4,99% (máximo 13,45%).
 - Que ese gap es prudente: el óptimo no pide apoyo ni centro de gravedad, y en 382 de 390 muestras se mostró que se alcanza con apoyo completo.
 - Que el gap del heurístico con mejora se explica por las cajas T, y que con las otras cajas llega al máximo que admite el contorno.
-- Que en los 20 vuelos, por camiones, el heurístico con mejora y manifiesto usa entre 97,0% y 100,0% del volumen máximo que admite cualquier armado con las cajas a lo largo, y el base entre 95,9% y 99,7%.
+- Que en los 19 vuelos, por camiones, el heurístico con mejora y manifiesto usa entre 97,0% y 100,0% del volumen máximo que admite cualquier armado con las cajas a lo largo, y el base entre 95,9% y 98,9%.
 
 **No se puede decir.**
 
@@ -308,7 +311,7 @@ Las tomó Claude el 9-dic a la noche, por delegación de Mariano (`DECISIONES.md
 | 71 | El techo por vuelo entra al manuscrito como complemento, presentado como cota y no como óptimo: dos o tres oraciones y una figura en resultados, la tabla por vuelo en un apéndice. También entra al informe para los advisors, como resultado y no como pregunta | Es lo único que dice algo de los vuelos enteros, que son los resultados principales del D4, y responde a la crítica de los reviewers sobre el desempeño general del heurístico. Va corto porque nadie lo pidió |
 | 72 | El manuscrito nombra a HiGHS como el solver que probó el óptimo, y a Gurobi como comprobación en las muestras que entran en su licencia de tamaño limitado. Si antes de la entrega hay una licencia académica, se corre todo con Gurobi y se nombra Gurobi | Es lo que se hizo. El óptimo no depende del solver, y en 120 muestras coincide con una cota calculada a mano. Cambia cómo se informa la decisión 8, que decía Gurobi |
 | 73 | La sección 3.6 describe lo que se hizo: muestras de 10 a 200 cajas en una fila del contorno. Se mantiene la cita de Paquay y otros (2018) como referencia de método, con su dato ya verificado, aclarando que es otro problema | El rango "10 a 100" era el de ese artículo; acá hasta 60 cajas entra todo y la prueba útil empieza en 70. La cita se verificó el 9-dic (sección 9.5) |
-| 74 | No se agrega al heurístico con mejora una regla para las cajas T. Va como explicación del gap y como trabajo futuro | Mariano trabaja hasta el 14-dic y cambiar el heurístico obliga a correr de nuevo todos los resultados. Lo que se puede ganar está acotado por el techo: por camiones el heurístico con mejora y manifiesto está, de media, a 1,0% de él. Sigue a la decisión 61 |
+| 74 | No se agrega al heurístico con mejora una regla para las cajas T. Va como explicación del gap y como trabajo futuro | Mariano trabaja hasta el 14-dic y cambiar el heurístico obliga a correr de nuevo todos los resultados. Lo que se puede ganar está acotado por el techo: por camiones el heurístico con mejora y manifiesto está, de media, a 1,0% de él (1,1% con los 19 vuelos, desde el 9-dic). Sigue a la decisión 61 |
 
 ### 9.3 Qué va en el manuscrito y dónde
 
@@ -348,7 +351,7 @@ Table. Gap to the optimum on one row of the contour, by sample size (30 samples 
 
 **C. Ceiling for a whole flight.**
 
-> The same count gives a ceiling for a whole flight: a volume that no arrangement with the boxes placed lengthwise can exceed, computed from the box dimensions and the number of T boxes of each flight. Across the 20 flights the ceiling is between 91.3% and 95.6% of the volume of the 22 positions. With the load arriving by trucks, the heuristic with improvement and manifest reaches between 97.0% and 100.0% of the ceiling (mean 99.0%), and the base heuristic between 95.9% and 99.7% (mean 97.7%). The ceiling is a bound, not a plan: it says how much could be gained at most.
+> The same count gives a ceiling for a whole flight: a volume that no arrangement with the boxes placed lengthwise can exceed, computed from the box dimensions and the number of T boxes of each flight. Across the 19 flights the ceiling is between 91.3% and 95.6% of the volume of the 22 positions. With the load arriving by trucks, the heuristic with improvement and manifest reaches between 97.0% and 100.0% of the ceiling (mean 98.9%), and the base heuristic between 95.9% and 98.9% (mean 97.5%). The ceiling is a bound, not a plan: it says how much could be gained at most.
 
 **D. Limits.**
 
@@ -377,7 +380,7 @@ Desde `uld_planner/`, con PuLP 2.9:
 ```
 PYTHONPATH=src python research/gap/gap_real.py run                 # 390 muestras en la fila real; HiGHS, y Gurobi donde alcanza la licencia limitada
 PYTHONPATH=src python research/gap/gap_real.py run --gurobi all    # todo con Gurobi (pide licencia completa)
-PYTHONPATH=src python research/gap/gap_flights.py bound            # techo de los 20 vuelos
+PYTHONPATH=src python research/gap/gap_flights.py bound            # techo de los 19 vuelos, y de F20 aparte
 PYTHONPATH=src python research/gap/gap_flights.py check            # el techo de una fila contra el modelo exacto
 PYTHONPATH=src python research/gap/gap_flights.py rows             # las cajas de los dos heurísticos quedan a lo largo
 PYTHONPATH=src python research/gap/gap_bigm.py run                 # hasta dónde llega el modelo por pares
@@ -396,4 +399,4 @@ PYTHONPATH=src python -m pytest tests/test_gap_real.py tests/test_gap.py
 | Tests | `tests/test_gap_real.py` (cuatro tests) |
 | Primera versión (sin cambios) | `research/gap/gap.py`, `gap_report.py`, `resultados_gap.jsonl`, `tablas_gap_es.md`, `resumen_gap.json`, `tests/test_gap.py` |
 
-El techo por vuelo lee las corridas guardadas de los 20 vuelos (`research/batches/resumen_final_20.json`) y las medidas de `research/blueberries/demanda_20_vuelos.csv`. Nada de esto modifica `columns.py`, `rebuild.py` ni `exact/mip_packing.py`.
+El techo por vuelo lee las corridas guardadas (`research/batches/resumen_final_20.json`, que separa los 19 vuelos de la comparación y F20) y las medidas de `research/blueberries/demanda_20_vuelos.csv`. Nada de esto modifica `columns.py`, `rebuild.py` ni `exact/mip_packing.py`.

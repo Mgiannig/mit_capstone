@@ -1,5 +1,11 @@
 {
  "target_per_position_kg": 2082.0,
+ "rule": {
+  "min_share": 0.5,
+  "left_out": [
+   "F20"
+  ]
+ },
  "flights": {
   "F01": {
    "id": "F01",
@@ -535,7 +541,9 @@
    "contours_with_violations_r1": 0,
    "violations_r2": [],
    "contours_with_violations_r2": 0
-  },
+  }
+ },
+ "left_out": {
   "F20": {
    "id": "F20",
    "calibration_id": null,
@@ -568,15 +576,15 @@
  },
  "groups": {
   "all": {
-   "flights": 20,
+   "flights": 19,
    "median_contour_share_of_target": {
     "min": 0.9704610951008645,
-    "median": 0.9908741594620557,
+    "median": 0.9907300672430355,
     "max": 1.0160422670509126
    },
    "median_contour_chw_kg": {
     "min": 2020.5,
-    "median": 2063.0,
+    "median": 2062.7,
     "max": 2115.4
    },
    "median_contour_fill": {
@@ -585,35 +593,35 @@
     "max": 0.936
    },
    "actual_share_of_target": {
-    "min": 0.2713945235721227,
-    "median": 0.8315427150465933,
+    "min": 0.5516245506926275,
+    "median": 0.8451802005011603,
     "max": 0.9278550000250765
    },
    "volume_r1": {
-    "min": 0.25,
-    "median": 0.7658499999999999,
+    "min": 0.508,
+    "median": 0.7784,
     "max": 0.8546
    },
    "volume_r2": {
     "min": 0.9024,
-    "median": 0.9113,
+    "median": 0.9105,
     "max": 0.9324
    },
    "gain_points": {
     "min": 4.255226758853592,
-    "median": 10.964691925418713,
-    "max": 52.19890466611417
+    "median": 10.039878951436432,
+    "max": 32.155700434380954
    },
    "contours_r2": {
     "min": 22,
-    "median": 22.0,
+    "median": 22,
     "max": 22
    },
    "stopped_by_r2": [
     "space (no box left fits in the contours)"
    ],
-   "all_loaded_r1": 20,
-   "heuristic_above_actual": 20,
+   "all_loaded_r1": 19,
+   "heuristic_above_actual": 19,
    "other_violations": [
     "center of gravity outside the tolerance"
    ]
@@ -721,52 +729,52 @@
    ]
   },
   "new": {
-   "flights": 16,
+   "flights": 15,
    "median_contour_share_of_target": {
     "min": 0.9704610951008645,
-    "median": 0.9897214217098943,
+    "median": 0.9889529298751201,
     "max": 1.0135926993275697
    },
    "median_contour_chw_kg": {
     "min": 2020.5,
-    "median": 2060.6,
+    "median": 2059.0,
     "max": 2110.3
    },
    "median_contour_fill": {
     "min": 0.894,
-    "median": 0.9115,
+    "median": 0.911,
     "max": 0.934
    },
    "actual_share_of_target": {
-    "min": 0.2713945235721227,
-    "median": 0.8116423954307894,
+    "min": 0.5516245506926275,
+    "median": 0.8128844219881363,
     "max": 0.9182891988351424
    },
    "volume_r1": {
-    "min": 0.25,
-    "median": 0.7475499999999999,
+    "min": 0.508,
+    "median": 0.7487,
     "max": 0.8457
    },
    "volume_r2": {
     "min": 0.9024,
-    "median": 0.91045,
-    "max": 0.9291
+    "median": 0.9104,
+    "max": 0.9284
    },
    "gain_points": {
     "min": 4.9068594380131,
-    "median": 12.25111922927677,
-    "max": 52.19890466611417
+    "median": 11.889504899400993,
+    "max": 32.155700434380954
    },
    "contours_r2": {
     "min": 22,
-    "median": 22.0,
+    "median": 22,
     "max": 22
    },
    "stopped_by_r2": [
     "space (no box left fits in the contours)"
    ],
-   "all_loaded_r1": 16,
-   "heuristic_above_actual": 16,
+   "all_loaded_r1": 15,
+   "heuristic_above_actual": 15,
    "other_violations": [
     "center of gravity outside the tolerance"
    ]

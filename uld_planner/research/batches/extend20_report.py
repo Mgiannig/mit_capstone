@@ -33,6 +33,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import final20 as f20run  # noqa: E402
+import flight_set as fs  # noqa: E402
 
 SUMMARY = HERE / "resumen_extra_20.json"
 TABLES = HERE / "tablas_extra_20_es.md"
@@ -131,11 +132,17 @@ def group(rec, cid, kind, scenario, k, alg, seeds):
     return d
 
 
+def totals(flights: dict) -> dict:
+    tot = lambda key, field: sum(f[key].get(field, 0) for f in flights.values())  # noqa: E731
+    return {key: {field: tot(key, field) for field in ("orders", "fewer", "same", "more", "cg_fewer", "cg_same", "cg_more", "left")}
+            for key in ("improvement_vs_base", "manifest_vs_no_manifest", "manifest_vs_base")}
+
+
 def summary() -> dict:
     sc, rec, follow = records()
     out = {"flights": {}}
     for cid, s in sc.items():
-        f = {"calibration_id": s.get("calibration_id")}
+        f = {"calibration_id": s.get("calibration_id"), "share": s["share_of_aircraft_target"]}
         f["improvement_vs_base"] = paired(rec, cid, "one", "v0", "v2", 30)
         f["manifest_vs_no_manifest"] = paired(rec, cid, "one", "v2", "v2m", 30)
         f["manifest_vs_base"] = paired(rec, cid, "one", "v0", "v2m", 30)
@@ -156,12 +163,14 @@ def summary() -> dict:
                                      "waiting_max": max(r["waiting_max"] for r in rows), "orders_without_waiting": sum(1 for r in rows if r["waiting_max"] == 0)}
         f["follow"] = fo
         out["flights"][cid] = f
-    tot = lambda key, field: sum(f[key].get(field, 0) for f in out["flights"].values())  # noqa: E731
-    out["totals"] = {key: {field: tot(key, field) for field in ("orders", "fewer", "same", "more", "cg_fewer", "cg_same", "cg_more", "left")}
-                     for key in ("improvement_vs_base", "manifest_vs_no_manifest", "manifest_vs_base")}
+    out["flights"], out["left_out"] = fs.split(out["flights"])          # rule of minimum load (flight_set.py)
+    out["rule"] = {"min_share": fs.MIN_SHARE, "left_out": list(out["left_out"])}
+    out["totals"] = totals(out["flights"])
     path = HERE / "tiempos_maquina.jsonl"
     if path.exists():
         rows = [json.loads(line) for line in path.read_text(encoding="utf8").splitlines() if line.strip()]
+        assert {r["flight"] for r in rows} == set(out["flights"]) | set(out["left_out"])
+        rows = [r for r in rows if r["flight"] in out["flights"]]
         g = defaultdict(list)
         for r in rows:
             g[(r["kind"], r["algorithm"])].append(r)
@@ -185,7 +194,7 @@ def t_paired(s, key) -> str:
         rows.append([name(cid, f), d["orders"]] + ([d["fewer"], d["same"], d["more"], es(float(d["extra"])), f"{d['cg_fewer']} / {d['cg_same']} / {d['cg_more']}"]
                                                      if d["orders"] else ["…"] * 5))
     t = s["totals"][key]
-    rows.append(["**Los 20 vuelos**", t["orders"], t["fewer"], t["same"], t["more"], "", f"{t['cg_fewer']} / {t['cg_same']} / {t['cg_more']}"])
+    rows.append([f"**Los {len(s['flights'])} vuelos**" if len(s["flights"]) > 1 else "**Total**", t["orders"], t["fewer"], t["same"], t["more"], "", f"{t['cg_fewer']} / {t['cg_same']} / {t['cg_more']}"])
     return table(head, rows)
 
 
@@ -260,7 +269,10 @@ def t_times(s) -> str:
 def main() -> int:
     s = summary()
     SUMMARY.write_text(json.dumps(s, indent=1), encoding="utf8")
-    parts = ["Las corridas de `run.py` que tenían solo los cuatro vuelos de calibración, en los 20 vuelos (`extend20.py`). Mismos órdenes de llegada y mismo código. "
+    n, codes = len(s["flights"]), ", ".join(s["left_out"])
+    out = {**s, "flights": s["left_out"], "totals": totals(s["left_out"])}
+    parts = [f"Las corridas de `run.py` que tenían solo los cuatro vuelos de calibración, en los {n} vuelos de la comparación (`extend20.py`). {fs.NOTE_ES} "
+             f"Queda fuera {codes}, que va aparte en la tabla G. Mismos órdenes de llegada y mismo código. "
              "PAG usadas: para lo que voló. Cajas extra: las opcionales que todavía entran. Resultados preliminares.",
              "**Tabla A.** Heurístico con mejora sin el manifiesto contra el heurístico base, camión por camión, un camión por poscosecha.\n\n" + t_paired(s, "improvement_vs_base"),
              "**Tabla B.** Heurístico con mejora con el manifiesto contra sin el manifiesto, mismos órdenes.\n\n" + t_paired(s, "manifest_vs_no_manifest"),
@@ -271,8 +283,11 @@ def main() -> int:
     if "times" in s:
         mch = s["times"]["machine"]
         parts.append(f"**Tabla F.** Tiempos de cálculo medidos en una sola máquina: {mch['processor']}, {mch['processors_available']} procesadores disponibles, "
-                     f"{mch['system']}, Python {mch['python']}, un proceso. Los 20 vuelos; por camiones, los órdenes 0, 1 y 2. Es el tiempo del planificador; "
+                     f"{mch['system']}, Python {mch['python']}, un proceso. Los {n} vuelos; por camiones, los órdenes 0, 1 y 2. Es el tiempo del planificador; "
                      "no cuenta la lectura de los datos (`timing.py`).\n\n" + t_times(s))
+    parts.append(f"**Tabla G.** Fuera de la comparación por la regla de carga mínima: {codes}. No entra en los totales ni en los tiempos de las tablas A a F. "
+                 "Las mismas tablas A a E, con ese vuelo solo.\n\n" + "\n\n".join([t_paired(out, "improvement_vs_base"), t_paired(out, "manifest_vs_no_manifest"),
+                                                                                 t_sizes(out), t_waiting(out), t_follow(out)]))
     TABLES.write_text("\n\n".join(parts) + "\n", encoding="utf8")
     t = s["totals"]["improvement_vs_base"]
     print(f"written: {SUMMARY.name}, {TABLES.name}; improvement against base: {t['orders']} orders, fewer contours {t['fewer']}, same {t['same']}, more {t['more']}")

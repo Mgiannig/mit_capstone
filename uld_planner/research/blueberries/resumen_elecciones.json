@@ -170,15 +170,6 @@
    "base_split": 40,
    "top_split": 44,
    "v0x": 18
-  },
-  "F20": {
-   "v0": 44,
-   "side": 44,
-   "flowers_first": 32,
-   "top_v0": 44,
-   "base_split": 44,
-   "top_split": 44,
-   "v0x": 32
   }
  },
  "calibration": {
@@ -221,30 +212,28 @@
  },
  "center_vs_side": {
   "more_in": 19,
-  "equal_in": 1,
+  "equal_in": 0,
   "less_in": 0,
-  "difference_min": 0,
-  "difference_median": 3.0,
+  "difference_min": 1,
+  "difference_median": 3,
   "difference_max": 8,
-  "equal_flights": [
-   "F20"
-  ]
+  "equal_flights": []
  },
  "pallets_first_vs_flowers_first": {
-  "more_in": 20,
+  "more_in": 19,
   "equal_in": 0,
   "less_in": 0,
   "difference_min": 3,
-  "difference_median": 8.5,
+  "difference_median": 8,
   "difference_max": 21,
   "equal_flights": []
  },
  "flowers_first_vs_exclusive": {
   "more_in": 0,
-  "equal_in": 20,
+  "equal_in": 19,
   "less_in": 0,
   "difference_min": 0,
-  "difference_median": 0.0,
+  "difference_median": 0,
   "difference_max": 0,
   "equal_flights": [
    "F01",
@@ -265,31 +254,26 @@
    "F16",
    "F17",
    "F18",
-   "F19",
-   "F20"
+   "F19"
   ]
  },
  "top_v0_vs_base": {
   "more_in": 19,
-  "equal_in": 1,
+  "equal_in": 0,
   "less_in": 0,
-  "difference_min": 0,
-  "difference_median": 2.0,
+  "difference_min": 1,
+  "difference_median": 2,
   "difference_max": 5,
-  "equal_flights": [
-   "F20"
-  ]
+  "equal_flights": []
  },
  "top_split_vs_base_split": {
   "more_in": 19,
-  "equal_in": 1,
+  "equal_in": 0,
   "less_in": 0,
-  "difference_min": 0,
-  "difference_median": 2.5,
+  "difference_min": 1,
+  "difference_median": 3,
   "difference_max": 8,
-  "equal_flights": [
-   "F20"
-  ]
+  "equal_flights": []
  },
  "details": {
   "C1|v0": {
@@ -413,7 +397,13 @@
    "on_top_kg_max": 89.0
   }
  },
- "runs": 4500,
+ "runs": 4275,
+ "rule": {
+  "min_share": 0.5,
+  "left_out": [
+   "F20"
+  ]
+ },
  "checks": [
   "The builder written for the runs with flowers on the pallets, used with the rule of the base heuristic and nothing on the pallets, gives the plan of columns.build box by box (checked on F01 with 0, 3, 5 and 6 pallets).",
   "In the 4500 runs: at most two pallets per contour; the gross weight stays within the payload of the 22 positions; the only thing the validator flags is the center of gravity tolerance; no flower box stands on a pallet except in the two alternatives that allow it. For every flight and alternative the numbers of pallets that fit run from 0 to the maximum, with no gaps.",

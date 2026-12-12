@@ -1,5 +1,7 @@
 # Comparación de la entrega final en los 20 vuelos elegibles
 
+**Aviso del 9-dic-2026: F20 quedó fuera de la comparación (`DECISIONES.md` 75).** Regla de carga mínima: entra un vuelo con al menos el 50% del objetivo de CHW del avión, y F20 voló con el 28,3%. Este documento se escribió con los 20 vuelos y su texto no se reescribió: conserva los números con F20 (600 órdenes, vuelo real de 25,0% a 85,5%, heurístico base hasta 93,0%, seis vuelos fuera del criterio 1, 16 vuelos que no eran de calibración). Los vigentes, con 19 vuelos, están en `claude/resultados-19-vuelos.md` y en `uld_planner/research/batches/tablas_final_20_es.md`: 570 órdenes, vuelo real de 50,8% a 85,5%, heurístico base de 89,2% a 92,5%, cinco vuelos fuera del criterio 1 y 15 que no eran de calibración. No cambia lo que no depende de F20: el heurístico con mejora usa menos PAG en 151 órdenes y en ninguno usa más. Por qué se sacó: `claude/revision-f20.md`.
+
 Fecha: 4-dic-2026 (las corridas terminaron a las 00:27 del 5-dic). Original: `claude/comparacion-20-vuelos.md` en la carpeta del proyecto. En el Project está partido en tres por tamaño: `claude/comparacion-20-vuelos.md` (secciones 0 a 2), `claude/comparacion-20-vuelos-parte2.md` (secciones 3 y 4) y `claude/comparacion-20-vuelos-parte3.md` (secciones 5 a 9).
 
 **Preliminar.** Todo lo que sigue mide lugar disponible bajo los supuestos del modelo. No son ahorros ni un resultado esperable en la operación.

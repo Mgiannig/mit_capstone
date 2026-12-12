@@ -1,6 +1,8 @@
-# Tabla en castellano de los arándanos sobre los 20 vuelos candidatos (generada por real_flights_20_report.py; no editar a mano)
+# Tabla en castellano de los arándanos sobre los 19 vuelos de la comparación (generada por real_flights_20_report.py; no editar a mano)
 
-## W1. Cuántos pallets de arándano entran en cada uno de los 20 vuelos
+Regla de carga mínima, agregada el 9-dic-2026 después de la primera corrida de los 20 vuelos candidatos del D3 (`claude/DECISIONES.md` 75; `claude/revision-f20.md`): entra a la comparación un vuelo con carga registrada de al menos el 50% del objetivo de CHW del avión. Queda fuera F20, que va aparte en la tabla W2.
+
+## W1. Cuántos pallets de arándano entran en cada uno de los 19 vuelos
 
 | Vuelo | Fecha | CHW del vuelo, % de la meta del avión | k_vol | k_weight | Dentro del criterio 1 de la calibración | Cajas de flor en las 22 posiciones | PAG que usa la flor sola, heurístico base | Máximo de pallets, heurístico base | Ídem, heurístico con mejora | Arándano con el máximo del heurístico con mejora (kg) | Ídem, en % del CHW del avión | Qué frena el pallet siguiente | Máximo con un pallet por PAG, heurístico base | Máximo con PAG exclusivas, heurístico base |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -23,4 +25,9 @@
 | F17 | 14-abr | 68,4% | 0,816 | 0,884 | no | 3.691 | 16 | 28 | 28 | 12.656 | 19,6% | espacio | 19 | 12 |
 | F18 | 2-feb | 62,6% | 1,094 | 1,126 | no | 3.311 | 14 | 34 | 34 | 15.368 | 23,8% | espacio | 22 | 16 |
 | F19 | 28-mar | 55,2% | 0,997 | 1,040 | sí | 3.132 | 13 | 39 | 40 | 18.080 | 27,9% | espacio | 22 | 18 |
+
+## W2. Fuera de la comparación por la regla de carga mínima: F20
+
+| Vuelo | Fecha | CHW del vuelo, % de la meta del avión | k_vol | k_weight | Dentro del criterio 1 de la calibración | Cajas de flor en las 22 posiciones | PAG que usa la flor sola, heurístico base | Máximo de pallets, heurístico base | Ídem, heurístico con mejora | Arándano con el máximo del heurístico con mejora (kg) | Ídem, en % del CHW del avión | Qué frena el pallet siguiente | Máximo con un pallet por PAG, heurístico base | Máximo con PAG exclusivas, heurístico base |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | F20 | 30-abr | 28,3% | 0,991 | 1,160 | no | 1.435 | 6 | 44 | 44 | 19.888 | 30,7% | tope de 44 pallets | 22 | 32 |

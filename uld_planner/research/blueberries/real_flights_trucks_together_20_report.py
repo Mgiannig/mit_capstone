@@ -29,6 +29,11 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import real_flights_trucks_together_20 as m  # noqa: E402
+import importlib.util  # noqa: E402
+
+spec = importlib.util.spec_from_file_location("flight_set", HERE.parent / "batches" / "flight_set.py")
+fs = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(fs)
 
 tt = m.tt
 SUMMARY = HERE / "resumen_camiones_juntos_20.json"
@@ -74,6 +79,10 @@ def summary() -> dict:
                 "seconds_per_run": round(sum(r["seconds"] for r in both) / max(1, sum(r["runs"] for r in both)), 1),
                 "hours": round(sum(r["seconds"] for r in both) / 3600, 2)}
         out["flights"][cid] = f
+    kept = [cid for cid, s in sc.items() if fs.in_comparison(s["share_of_aircraft_target"])]          # rule of minimum load (flight_set.py)
+    out["left_out"] = {cid: f for cid, f in out["flights"].items() if cid not in kept}
+    out["flights"] = {cid: f for cid, f in out["flights"].items() if cid in kept}
+    out["rule"] = {"min_share": fs.MIN_SHARE, "left_out": list(out["left_out"])}
     done = [f for f in out["flights"].values() if "v2m" in f]
     out["totals"] = {"flights_with_v0": len(done), "v0_cases": sum(f["v0_cases"] for f in done), "v0_runs": sum(f["v0"]["runs"] for f in done),
                      "v2m_cases": sum(f["v2m"]["cases"] for f in done), "v2m_more": sum(f["v2m"]["more"] for f in done),
@@ -117,18 +126,20 @@ def main() -> int:
     s = summary()
     SUMMARY.write_text(json.dumps(s, indent=1), encoding="utf8")
     t = s["totals"]
+    n, codes, out = len(s["flights"]), ", ".join(s["left_out"]), {**s, "flights": s["left_out"]}
     notes = {
-        "es": (f"Arándanos por camiones en los 20 vuelos, con el arándano llegando en un camión más. Heurístico base: todos los casos de {t['flights_with_v0']} vuelos "
+        "es": (f"Arándanos por camiones en los {n} vuelos de la comparación, con el arándano llegando en un camión más. Heurístico base: todos los casos de {t['flights_with_v0']} vuelos "
                f"({t['v0_cases']} casos, {t['v0_runs']} corridas). Heurístico con mejora y manifiesto: dos casos por orden de llegada ({t['v2m_cases']} casos, "
                f"{t['v2m_hours']} horas de cálculo); entra más que con el heurístico base en {t['v2m_more']}, lo mismo en {t['v2m_same']} y menos en {t['v2m_fewer']}. "
-               "Un caso es un orden de llegada de los camiones de flor y una posición del camión de arándano. Resultados preliminares.\n\n"),
-        "en": (f"Blueberry pallets by trucks on the 20 flights, the blueberries arriving in one more truck. Base heuristic: every case of {t['flights_with_v0']} flights "
+               f"Un caso es un orden de llegada de los camiones de flor y una posición del camión de arándano. {fs.NOTE_ES} Queda fuera {codes}, que va aparte al final. Resultados preliminares.\n\n"),
+        "en": (f"Blueberry pallets by trucks on {n} of the 20 candidate flights, the blueberries arriving in one more truck. Base heuristic: every case of {t['flights_with_v0']} flights "
                f"({t['v0_cases']} cases, {t['v0_runs']} runs). Heuristic with improvement and manifest: two cases per arrival order ({t['v2m_cases']} cases, "
                f"{t['v2m_hours']} hours of computing); it fits more than the base heuristic in {t['v2m_more']}, the same in {t['v2m_same']} and fewer in {t['v2m_fewer']}. "
-               "A case is an arrival order of the flower trucks and a position of the blueberry truck. Preliminary results.\n\n"),
+               f"A case is an arrival order of the flower trucks and a position of the blueberry truck. {fs.NOTE_EN} It leaves out {codes}, shown apart at the end. Preliminary results.\n\n"),
     }
     for lang, path in TABLES.items():
-        path.write_text(notes[lang] + table(s, lang) + "\n", encoding="utf8")
+        apart = {"es": f"\n\nFuera de la comparación por la regla de carga mínima: {codes}.\n\n", "en": f"\n\nLeft out of the comparison by the rule of minimum load: {codes}.\n\n"}
+        path.write_text(notes[lang] + table(s, lang) + apart[lang] + table(out, lang) + "\n", encoding="utf8")
     print(f"written: {SUMMARY.name}, {TABLES['es'].name}, {TABLES['en'].name}; flights complete with the base heuristic: {t['flights_with_v0']}; "
           f"cases with improvement: {t['v2m_cases']} (more {t['v2m_more']}, same {t['v2m_same']}, fewer {t['v2m_fewer']})")
     return 0

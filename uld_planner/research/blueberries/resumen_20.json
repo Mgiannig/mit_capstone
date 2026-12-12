@@ -398,36 +398,15 @@
    "payload_left_at_max_v2": 3863.0,
    "kg_v2": 18080.0,
    "share_pct_v2": 27.9
-  },
-  {
-   "id": "F20",
-   "calibration_id": null,
-   "date": "2026-04-30",
-   "share": 0.28330783377378027,
-   "k_vol": 0.9911816926693677,
-   "k_weight": 1.1601711691525585,
-   "in_range": false,
-   "max": {
-    "v0": 44,
-    "v2": 44,
-    "v0c1": 22,
-    "v0x": 32
-   },
-   "stop": "limit of 44 pallets",
-   "flowers_alone_contours": 6,
-   "flowers_alone_volume": 0.25,
-   "payload_left_at_max_v2": 15725.0,
-   "kg_v2": 19888.0,
-   "share_pct_v2": 30.7
   }
  ],
  "all": {
   "v0": {
-   "n": 20,
+   "n": 19,
    "min": 5,
-   "median": 13.5,
-   "max": 44,
-   "at_least_8": 18,
+   "median": 12,
+   "max": 39,
+   "at_least_8": 17,
    "values": [
     5,
     6,
@@ -447,16 +426,15 @@
     26,
     28,
     34,
-    39,
-    44
+    39
    ]
   },
   "v2": {
-   "n": 20,
+   "n": 19,
    "min": 5,
-   "median": 14.5,
-   "max": 44,
-   "at_least_8": 18,
+   "median": 13,
+   "max": 40,
+   "at_least_8": 17,
    "values": [
     5,
     6,
@@ -476,16 +454,15 @@
     26,
     28,
     34,
-    40,
-    44
+    40
    ]
   },
   "v0c1": {
-   "n": 20,
+   "n": 19,
    "min": 4,
-   "median": 9.0,
+   "median": 8,
    "max": 22,
-   "at_least_8": 14,
+   "at_least_8": 13,
    "values": [
     4,
     4,
@@ -505,16 +482,15 @@
     17,
     19,
     22,
-    22,
     22
    ]
   },
   "v0x": {
-   "n": 20,
+   "n": 19,
    "min": 2,
-   "median": 6.0,
-   "max": 32,
-   "at_least_8": 7,
+   "median": 6,
+   "max": 18,
+   "at_least_8": 6,
    "values": [
     2,
     2,
@@ -534,8 +510,7 @@
     12,
     12,
     16,
-    18,
-    32
+    18
    ]
   }
  },
@@ -645,15 +620,14 @@
   "F19"
  ],
  "two_vs_one": {
-  "two_more_in": 20,
+  "two_more_in": 19,
   "equal_in": 0,
   "one_more_in": 0
  },
  "mixed_vs_exclusive": {
-  "mixed_more_in": 20
+  "mixed_more_in": 19
  },
  "stops": {
-  "limit of 44 pallets": 1,
   "space": 19
  },
  "out_of_range": [
@@ -661,8 +635,7 @@
   "F15",
   "F16",
   "F17",
-  "F18",
-  "F20"
+  "F18"
  ],
  "runs": {
   "v0": 900,
@@ -671,6 +644,35 @@
   "v0x": 900
  },
  "seconds_v2_max": 23.28,
+ "left_out": [
+  {
+   "id": "F20",
+   "calibration_id": null,
+   "date": "2026-04-30",
+   "share": 0.28330783377378027,
+   "k_vol": 0.9911816926693677,
+   "k_weight": 1.1601711691525585,
+   "in_range": false,
+   "max": {
+    "v0": 44,
+    "v2": 44,
+    "v0c1": 22,
+    "v0x": 32
+   },
+   "stop": "limit of 44 pallets",
+   "flowers_alone_contours": 6,
+   "flowers_alone_volume": 0.25,
+   "payload_left_at_max_v2": 15725.0,
+   "kg_v2": 19888.0,
+   "share_pct_v2": 30.7
+  }
+ ],
+ "rule": {
+  "min_share": 0.5,
+  "left_out": [
+   "F20"
+  ]
+ },
  "checks": [
   "In the 20 flights the flowers alone fit with the base heuristic. For base heuristic (two pallets per contour, one per contour and exclusive contours) the numbers of pallets that fit run from 0 to the maximum without gaps. Heuristic with improvement fits at least as many pallets as the base heuristic, and the three numbers after its maximum do not fit (or the limit of 44 pallets is reached).",
   "The four calibration flights give the same maxima as research/blueberries/resultados_vuelos.json (base heuristic, heuristic with improvement and exclusive contours).",

@@ -69,7 +69,8 @@ def test_the_calibration_on_the_20_flights_gives_table_5_3_of_delivery_3_for_c1_
     monkeypatch.setitem(sys.modules, "calibration20_under_test", module)
     spec.loader.exec_module(module)
     d = module.build()            # its own checks: C1 to C4 equal the stored calibration, R2 equals the runs of final20.py
-    f = d["flights"]
+    f = {**d["flights"], **d["left_out"]}            # the 20 candidate flights; the rule of minimum load leaves F20 out of the comparison
+    assert len(d["flights"]) == 19 and list(d["left_out"]) == ["F20"] and d["groups"]["all"]["flights"] == 19
     four = ["F01", "F02", "F09", "F11"]
     assert [f[c]["calibration_id"] for c in four] == ["C1", "C2", "C3", "C4"]
     assert [round(f[c]["median_contour_chw_kg"]) for c in four] == [2063, 2115, 2063, 2086]

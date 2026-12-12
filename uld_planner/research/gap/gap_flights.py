@@ -152,9 +152,11 @@ def ceiling(types: Dict[str, dict], positions: int = batches.POSITIONS) -> dict:
 
 
 def bound() -> dict:
-    summary = json.loads(SUMMARY20.read_text(encoding="utf8"))["flights"]
+    summary = json.loads(SUMMARY20.read_text(encoding="utf8"))
+    left_out = summary.get("left_out", {})          # rule of minimum load (research/batches/flight_set.py): shown apart
+    summary = {**summary["flights"], **left_out}
     total = batches.VOLUME_M3
-    out = {"volume_22_positions_m3": total, "flights": {}}
+    out = {"volume_22_positions_m3": total, "flights": {}, "left_out": {}}
     for f, types in sorted(flights().items()):
         c = ceiling(types)
         s = summary[f]
@@ -165,7 +167,7 @@ def bound() -> dict:
                 "improvement_manifest_trucks_mean": s["trucks_summary"]["v2m"]["volume"]["mean"],
                 "improvement_manifest_trucks_min": s["trucks_summary"]["v2m"]["volume"]["min"],
                 "improvement_manifest_trucks_max": s["trucks_summary"]["v2m"]["volume"]["max"]}
-        out["flights"][f] = {"calibration_id": s.get("calibration_id"), "criterion1": s.get("criterion1"), "k_vol": s["k_vol"],
+        out["left_out" if f in left_out else "flights"][f] = {"calibration_id": s.get("calibration_id"), "criterion1": s.get("criterion1"), "k_vol": s["k_vol"],
                              "t_share_of_boxes": c["t_boxes_offered"] / sum(v["flown"] + v["extra"] for v in types.values()),
                              **c, "module_share": c["module_m3"] / total, "ceiling_share": share, "runs": runs,
                              "of_ceiling": {k: v / share for k, v in runs.items()},

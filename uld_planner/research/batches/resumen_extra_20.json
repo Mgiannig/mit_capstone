@@ -2,6 +2,7 @@
  "flights": {
   "F01": {
    "calibration_id": "C1",
+   "share": 0.9279057907181604,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -295,6 +296,7 @@
   },
   "F02": {
    "calibration_id": "C2",
+   "share": 0.9203022856877927,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 2,
@@ -588,6 +590,7 @@
   },
   "F03": {
    "calibration_id": null,
+   "share": 0.9183550465946497,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -881,6 +884,7 @@
   },
   "F04": {
    "calibration_id": null,
+   "share": 0.8820220378011653,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -1174,6 +1178,7 @@
   },
   "F05": {
    "calibration_id": null,
+   "share": 0.8761185034076684,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 3,
@@ -1467,6 +1472,7 @@
   },
   "F06": {
    "calibration_id": null,
+   "share": 0.871173134282226,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -1760,6 +1766,7 @@
   },
   "F07": {
    "calibration_id": null,
+   "share": 0.8635541749733414,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -2053,6 +2060,7 @@
   },
   "F08": {
    "calibration_id": null,
+   "share": 0.8588406200256541,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -2346,6 +2354,7 @@
   },
   "F09": {
    "calibration_id": "C3",
+   "share": 0.8534779853802525,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 29,
@@ -2639,6 +2648,7 @@
   },
   "F10": {
    "calibration_id": null,
+   "share": 0.8452872177662386,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 5,
@@ -2932,6 +2942,7 @@
   },
   "F11": {
    "calibration_id": "C4",
+   "share": 0.8180413247407545,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -3225,6 +3236,7 @@
   },
   "F12": {
    "calibration_id": null,
+   "share": 0.8128950499945911,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -3518,6 +3530,7 @@
   },
   "F13": {
    "calibration_id": null,
+   "share": 0.8102214598111487,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -3811,6 +3824,7 @@
   },
   "F14": {
    "calibration_id": null,
+   "share": 0.7588668922991331,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 13,
@@ -4104,6 +4118,7 @@
   },
   "F15": {
    "calibration_id": null,
+   "share": 0.7164448977699476,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 14,
@@ -4397,6 +4412,7 @@
   },
   "F16": {
    "calibration_id": null,
+   "share": 0.7010987992025592,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 1,
@@ -4690,6 +4706,7 @@
   },
   "F17": {
    "calibration_id": null,
+   "share": 0.683851824377579,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -4983,6 +5000,7 @@
   },
   "F18": {
    "calibration_id": null,
+   "share": 0.6260064598884201,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -5276,6 +5294,7 @@
   },
   "F19": {
    "calibration_id": null,
+   "share": 0.5515168374364443,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -5566,9 +5585,12 @@
      }
     }
    }
-  },
+  }
+ },
+ "left_out": {
   "F20": {
    "calibration_id": null,
+   "share": 0.28330783377378027,
    "improvement_vs_base": {
     "orders": 30,
     "fewer": 0,
@@ -5861,34 +5883,40 @@
    }
   }
  },
+ "rule": {
+  "min_share": 0.5,
+  "left_out": [
+   "F20"
+  ]
+ },
  "totals": {
   "improvement_vs_base": {
-   "orders": 600,
+   "orders": 570,
    "fewer": 67,
-   "same": 533,
+   "same": 503,
    "more": 0,
    "cg_fewer": 189,
-   "cg_same": 332,
-   "cg_more": 79,
+   "cg_same": 305,
+   "cg_more": 76,
    "left": 0
   },
   "manifest_vs_no_manifest": {
-   "orders": 600,
+   "orders": 570,
    "fewer": 84,
-   "same": 516,
+   "same": 486,
    "more": 0,
-   "cg_fewer": 146,
-   "cg_same": 417,
+   "cg_fewer": 143,
+   "cg_same": 390,
    "cg_more": 37,
    "left": 0
   },
   "manifest_vs_base": {
-   "orders": 600,
+   "orders": 570,
    "fewer": 151,
-   "same": 449,
+   "same": 419,
    "more": 0,
    "cg_fewer": 273,
-   "cg_same": 271,
+   "cg_same": 241,
    "cg_more": 56,
    "left": 0
   }
@@ -5903,10 +5931,10 @@
   },
   "groups": {
    "full|v0": {
-    "runs": 20,
-    "flights": 20,
+    "runs": 19,
+    "flights": 19,
     "seconds_median": 0.08,
-    "seconds_min": 0.03,
+    "seconds_min": 0.06,
     "seconds_max": 0.11,
     "worst_truck_median": 0.08,
     "worst_truck_max": 0.11,
@@ -5916,10 +5944,10 @@
     ]
    },
    "trucks|v0": {
-    "runs": 60,
-    "flights": 20,
-    "seconds_median": 0.13,
-    "seconds_min": 0.02,
+    "runs": 57,
+    "flights": 19,
+    "seconds_median": 0.14,
+    "seconds_min": 0.06,
     "seconds_max": 0.21,
     "worst_truck_median": 0.03,
     "worst_truck_max": 0.07,
@@ -5929,12 +5957,12 @@
     ]
    },
    "full|v2": {
-    "runs": 20,
-    "flights": 20,
-    "seconds_median": 11.33,
-    "seconds_min": 1.19,
+    "runs": 19,
+    "flights": 19,
+    "seconds_median": 11.39,
+    "seconds_min": 4.96,
     "seconds_max": 22.2,
-    "worst_truck_median": 11.33,
+    "worst_truck_median": 11.39,
     "worst_truck_max": 22.2,
     "trucks": [
      1,
@@ -5942,12 +5970,12 @@
     ]
    },
    "trucks|v2m": {
-    "runs": 60,
-    "flights": 20,
-    "seconds_median": 46.54,
-    "seconds_min": 1.32,
+    "runs": 57,
+    "flights": 19,
+    "seconds_median": 48.53,
+    "seconds_min": 7.95,
     "seconds_max": 85.32,
-    "worst_truck_median": 6.404999999999999,
+    "worst_truck_median": 6.45,
     "worst_truck_max": 16.17,
     "trucks": [
      2,

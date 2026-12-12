@@ -2,11 +2,13 @@
 
 **Qué es.** Hasta el 6-dic, de todo lo que se corrió por camiones solo la comparación de la entrega final estaba en los 20 vuelos elegibles del D3 (`claude/comparacion-20-vuelos.md`). Lo demás seguía con los cuatro vuelos de calibración (C1 a C4): el heurístico con mejora sin el manifiesto, el tamaño del camión, esperar, seguir un plan armado con el manifiesto, los tiempos de cálculo y los arándanos por camiones. El 6-dic a la noche Mariano pidió ampliar todo a los 20 vuelos (`DECISIONES.md` 59 y 64). Este documento tiene esos resultados. Lo hizo Claude entre la noche del 6-dic y el 7-dic-2026.
 
+**Desde el 9-dic F20 queda fuera de la comparación (`DECISIONES.md` 75; `claude/revision-f20.md`).** Regla de carga mínima: entra un vuelo con al menos el 50% del objetivo de CHW del avión, y F20 voló con el 28,3%. Este documento se regeneró el 9-dic: sus tablas y sus números son de los 19 vuelos de la comparación. Las corridas se hicieron con los 20 candidatos y no cambiaron; las de F20 están aparte, en la tabla G de `uld_planner/research/batches/tablas_extra_20_es.md` y al pie de `uld_planner/research/blueberries/tablas_camiones_juntos_20_es.md`. Donde el texto dice "los 16 vuelos nuevos" habla de las corridas que se hicieron, que incluyen a F20; en la comparación quedan 15.
+
 **Nombres (`DECISIONES.md` 52).** "Heurístico base" es el heurístico del D3 y "heurístico con mejora" es el que le suma la fase de mejora (destruir y reconstruir). En el código y en los nombres de archivos siguen figurando como `v0` y `v2` (`v2m` cuando usa el manifiesto).
 
-**Los 20 vuelos.** F01 a F20, del más lleno al más vacío. F01, F02, F09 y F11 son C1 a C4. Seis quedan fuera del criterio 1 de la calibración del D3 (F05, F15, F16, F17, F18 y F20; `claude/comparacion-20-vuelos.md`). Los 16 que no son de calibración no se usaron para diseñar ni ajustar ningún heurístico: el diseño quedó como estaba (`DECISIONES.md` 61).
+**Los 19 vuelos.** F01 a F19, del más lleno al más vacío. F01, F02, F09 y F11 son C1 a C4. Cinco quedan fuera del criterio 1 de la calibración del D3 (F05, F15, F16, F17 y F18; `claude/comparacion-20-vuelos.md`). Los 15 que no son de calibración no se usaron para diseñar ni ajustar ningún heurístico: el diseño quedó como estaba (`DECISIONES.md` 61). F20, el vigésimo candidato del D3, queda fuera por la regla de carga mínima.
 
-**Estado.** Secciones 1 a 6: completas. Sección 7 (arándanos por camiones): heurístico base, completo; heurístico con mejora y manifiesto, completo con dos casos por orden: los 30 órdenes en los 20 vuelos.
+**Estado.** Secciones 1 a 6: completas. Sección 7 (arándanos por camiones): heurístico base, completo; heurístico con mejora y manifiesto, completo con dos casos por orden: los 30 órdenes en los 19 vuelos.
 
 Resultados preliminares; no son ahorros.
 
@@ -14,13 +16,13 @@ Resultados preliminares; no son ahorros.
 
 ## 0. Resumen
 
-1. **Sin el manifiesto, el heurístico con mejora nunca usa más PAG que el heurístico base** en los 600 órdenes de llegada (30 por vuelo): usa menos en 67 e igual en 533. Carga más cajas extra en los 20 vuelos (sección 2).
-2. **El manifiesto suma sobre eso.** Con el manifiesto usa menos PAG que sin él en 84 de 600 órdenes y nunca más. Contra el heurístico base son 151 de 600, el mismo número de `claude/comparacion-20-vuelos.md` (sección 2).
-3. **Con camiones más chicos entran menos cajas extra; la cantidad de PAG casi no cambia.** De media en los 20 vuelos, con el heurístico base entran 816 cajas extra con un camión por poscosecha y 778 con dos; con el heurístico con mejora, 882 y 839. Ninguna corrida deja sin cargar cajas de las que volaron (sección 3).
-4. **Esperar suma poco y nunca resta PAG.** Juntar 2 o 4 camiones antes de planificar sube las cajas extra de 817 a 827 y 839 con el heurístico base, y de 883 a 896 y 905 con el heurístico con mejora (medias de los 20 vuelos; sección 4).
+1. **Sin el manifiesto, el heurístico con mejora nunca usa más PAG que el heurístico base** en los 570 órdenes de llegada (30 por vuelo): usa menos en 67 e igual en 503. Carga más cajas extra en los 19 vuelos (sección 2).
+2. **El manifiesto suma sobre eso.** Con el manifiesto usa menos PAG que sin él en 84 de 570 órdenes y nunca más. Contra el heurístico base son 151 de 570, el mismo número de `claude/comparacion-20-vuelos.md` (sección 2).
+3. **Con camiones más chicos entran menos cajas extra; la cantidad de PAG casi no cambia.** De media en los 19 vuelos, con el heurístico base entran 661 cajas extra con un camión por poscosecha y 621 con dos; con el heurístico con mejora, 730 y 685. Ninguna corrida deja sin cargar cajas de las que volaron (sección 3).
+4. **Esperar suma poco y nunca resta PAG.** Juntar 2 o 4 camiones antes de planificar sube las cajas extra de 662 a 673 y 686 con el heurístico base, y de 731 a 744 y 755 con el heurístico con mejora (medias de los 19 vuelos; sección 4).
 5. **Seguir un plan pide más PAG en curso a la vez:** hasta 16 (F14 y F16), contra hasta 13 planificando camión por camión (sección 5).
-6. **Tiempos, medidos en una sola máquina.** El heurístico base tarda décimas de segundo por vuelo. El heurístico con mejora y manifiesto, por camiones, tarda 46,5 segundos por vuelo de mediana y 85,3 como máximo; el camión más lento, 6,4 segundos de mediana y 16,2 como máximo (sección 6).
-7. **Arándanos por camiones.** Con el heurístico con mejora y manifiesto, en los 1.171 casos corridos entra más que con el heurístico base en 510, lo mismo en 661 y menos en 0. Lo que entra en todos los órdenes cuando el arándano llega después de toda la flor cambia en 4 vuelos; el momento en que llega el arándano mueve el resultado más que el heurístico (sección 7).
+6. **Tiempos, medidos en una sola máquina.** El heurístico base tarda décimas de segundo por vuelo. El heurístico con mejora y manifiesto, por camiones, tarda 48,5 segundos por vuelo de mediana y 85,3 como máximo; el camión más lento, 6,5 segundos de mediana y 16,2 como máximo (sección 6).
+7. **Arándanos por camiones.** Con el heurístico con mejora y manifiesto, en los 1.114 casos corridos entra más que con el heurístico base en 510, lo mismo en 604 y menos en 0. Lo que entra en todos los órdenes cuando el arándano llega después de toda la flor cambia en 4 vuelos; el momento en que llega el arándano mueve el resultado más que el heurístico (sección 7).
 
 ---
 
@@ -37,7 +39,7 @@ Las mismas corridas que `uld_planner/research/batches/run.py` hace sobre C1 a C4
 **Comprobaciones.**
 
 - Las filas de C1 de las tablas A, C, D y E dan lo mismo que las tablas de `claude/baches-camiones-resultados.md` (5.1, 7.1, 7.2 y 6.2), que salen de otro script (`tablas_es.py`).
-- El total de la comparación con el manifiesto contra el heurístico base (151 de 600 órdenes con menos PAG) es el de `claude/comparacion-20-vuelos.md`.
+- El total de la comparación con el manifiesto contra el heurístico base (151 de 570 órdenes con menos PAG) es el de `claude/comparacion-20-vuelos.md`.
 - Dos tests nuevos (`uld_planner/tests/test_extend20.py`): F11 corrido como C4 da los camiones y las corridas guardadas de C4 en tres repartos, y la búsqueda de pallets de la sección 7 da el número de la grilla completa de C4. Con ellos, en la copia de Claude pasan 120 tests y se saltean 3 (los que piden los Excel del sponsor).
 - En ninguna de las corridas quedan sin cargar cajas de las que volaron.
 
@@ -68,14 +70,13 @@ Las mismas corridas que `uld_planner/research/batches/run.py` hace sobre C1 a C4
 | F17 | 30 | 0 | 30 | 0 | 90,6 | 12 / 18 / 0 |
 | F18 | 30 | 0 | 30 | 0 | 52,4 | 4 / 23 / 3 |
 | F19 | 30 | 0 | 30 | 0 | 52,8 | 21 / 7 / 2 |
-| F20 | 30 | 0 | 30 | 0 | 15,9 | 0 / 27 / 3 |
-| **Los 20 vuelos** | 600 | 67 | 533 | 0 |  | 189 / 332 / 79 |
+| **Los 19 vuelos** | 570 | 67 | 503 | 0 |  | 189 / 305 / 76 |
 
 **Qué se ve.**
 
-- Nunca usa más PAG. Usa menos en 67 de 600 órdenes, repartidos en 7 vuelos (F02, F05, F09, F10, F14, F15 y F16). En los otros 13 vuelos usa las mismas PAG en los 30 órdenes.
-- Carga más cajas extra en los 20 vuelos: entre 15,9 y 103,6 cajas más de media, según el vuelo.
-- Centro de gravedad: deja menos PAG fuera de la tolerancia en 189 órdenes, las mismas en 332 y más en 79. No es una restricción en ninguno de los dos heurísticos (`claude/auditoria-heuristicos.md`, hallazgo 1).
+- Nunca usa más PAG. Usa menos en 67 de 570 órdenes, repartidos en 7 vuelos (F02, F05, F09, F10, F14, F15 y F16). En los otros 12 vuelos usa las mismas PAG en los 30 órdenes.
+- Carga más cajas extra en los 19 vuelos: entre 25,1 y 103,6 cajas más de media, según el vuelo.
+- Centro de gravedad: deja menos PAG fuera de la tolerancia en 189 órdenes, las mismas en 305 y más en 76. No es una restricción en ninguno de los dos heurísticos (`claude/auditoria-heuristicos.md`, hallazgo 1).
 
 **Tabla B.** Heurístico con mejora con el manifiesto contra sin el manifiesto, mismos órdenes.
 
@@ -100,14 +101,13 @@ Las mismas corridas que `uld_planner/research/batches/run.py` hace sobre C1 a C4
 | F17 | 30 | 0 | 30 | 0 | 0,0 | 0 / 30 / 0 |
 | F18 | 30 | 0 | 30 | 0 | 28,8 | 13 / 15 / 2 |
 | F19 | 30 | 0 | 30 | 0 | 18,6 | 4 / 26 / 0 |
-| F20 | 30 | 0 | 30 | 0 | 1,2 | 3 / 27 / 0 |
-| **Los 20 vuelos** | 600 | 84 | 516 | 0 |  | 146 / 417 / 37 |
+| **Los 19 vuelos** | 570 | 84 | 486 | 0 |  | 143 / 390 / 37 |
 
 **Qué se ve.**
 
-- Con el manifiesto usa menos PAG en 84 de 600 órdenes (7 vuelos: F02, F07, F09, F10, F11, F13 y F14) y nunca más.
+- Con el manifiesto usa menos PAG en 84 de 570 órdenes (7 vuelos: F02, F07, F09, F10, F11, F13 y F14) y nunca más.
 - Las cajas extra suben en casi todos los vuelos (hasta 46,9 de media). Bajan solo en F06 (5,9 cajas menos de media); no revisé por qué.
-- Juntando las dos tablas: con el manifiesto, contra el heurístico base, usa menos PAG en 151 de 600 órdenes, las mismas en 449 y nunca más. Es la comparación de la entrega final (`claude/comparacion-20-vuelos.md`).
+- Juntando las dos tablas: con el manifiesto, contra el heurístico base, usa menos PAG en 151 de 570 órdenes, las mismas en 419 y nunca más. Es la comparación de la entrega final (`claude/comparacion-20-vuelos.md`).
 
 ---
 
@@ -138,14 +138,13 @@ No se sabe cuántas cajas trae un camión, y ya no se va a saber (`DECISIONES.md
 | F17 | 2 / 3 / 9 / 16 | 16 / 16 / 16 / 16 | 16 / 16 / 16 / 16 | 1.368,4 / 1.357,1 / 1.320,1 / 1.288,9 | 1.459,0 / 1.454,2 / 1.454,3 / 1.455,7 | 16; 1.456,1; 10 |
 | F18 | 15 / 30 / 17 / 23 | 14 / 15 / 14 a 15 / 14 a 15 | 14 / 14 a 15 / 14 / 14 a 15 | 1.589,5 / 1.532,8 / 1.563,6 / 1.538,5 | 1.641,9 / 1.591,7 / 1.638,0 / 1.583,3 | 14; 1.650,1; 10 |
 | F19 | 10 / 20 / 13 / 17 | 13 / 13 / 13 / 13 | 13 / 13 / 13 / 13 | 2.016,9 / 1.955,4 / 1.972,9 / 1.961,2 | 2.069,7 / 2.013,7 / 2.061,7 / 2.034,8 | 13; 2.059,5; 10 |
-| F20 | 4 / 8 / 5 / 7 | 6 / 6 a 7 / 6 a 7 / 6 a 7 | 6 / 6 / 6 / 6 a 7 | 3.759,7 / 3.748,6 / 3.752,4 / 3.750,5 | 3.775,5 / 3.772,0 / 3.777,0 / 3.765,3 | 6 a 7; 3.766,0; 10 |
 
 **Qué se ve.**
 
-- **Cajas extra.** Con camiones más chicos entran menos. Medias de los 20 vuelos, heurístico base: 815,9 con un camión por poscosecha, 777,5 con dos, 799,5 con tope de 500 y 778,6 con tope de 250. Heurístico con mejora: 882,2, 839,0, 875,6 y 845,1. Con dos camiones por poscosecha entran menos cajas extra que con uno en 20 de los 20 vuelos con el heurístico base y en 20 con el heurístico con mejora. Las medias con tope son de 10 órdenes y las otras de 30.
-- **PAG usadas.** Casi no cambian. El máximo de PAG usadas sube respecto de un camión por poscosecha en 4 vuelos con dos camiones, en 3 con tope de 500 y en 4 con tope de 250 (heurístico base); con el heurístico con mejora, en 4, 0 y 4.
+- **Cajas extra.** Con camiones más chicos entran menos. Medias de los 19 vuelos, heurístico base: 660,9 con un camión por poscosecha, 621,2 con dos, 644,1 con tope de 500 y 622,2 con tope de 250. Heurístico con mejora: 729,9, 684,6, 722,9 y 691,4. Con dos camiones por poscosecha entran menos cajas extra que con uno en 19 de los 19 vuelos con el heurístico base y en 19 con el heurístico con mejora. Las medias con tope son de 10 órdenes y las otras de 30.
+- **PAG usadas.** Casi no cambian. El máximo de PAG usadas sube respecto de un camión por poscosecha en 3 vuelos con dos camiones, en 2 con tope de 500 y en 3 con tope de 250 (heurístico base); con el heurístico con mejora, en 4, 0 y 3.
 - **Con mejora, en los cuatro repartos, entra más que con el base.** La diferencia entre heurísticos es mayor que la diferencia entre repartos.
-- **Dos camiones por poscosecha con el manifiesto** (200 órdenes: 10 por vuelo). Contra el mismo reparto sin el manifiesto usa menos PAG en 45, las mismas en 154 y más en 1; entran 49,3 cajas extra más de media. Contra el heurístico base usa menos PAG en 88 y más en 0.
+- **Dos camiones por poscosecha con el manifiesto** (190 órdenes: 10 por vuelo). Contra el mismo reparto sin el manifiesto usa menos PAG en 45, las mismas en 145 y más en 0; entran 52,4 cajas extra más de media. Contra el heurístico base usa menos PAG en 88 y más en 0.
 - **Nada queda sin cargar.** En las corridas de los cuatro repartos todas las cajas que volaron quedan a bordo (cajas sin cargar: 0).
 
 ---
@@ -177,13 +176,12 @@ En vez de planificar cada camión cuando llega, se juntan los que llegan seguido
 | F17 | 16 / 16 / 16 | 16 / 16 / 16 | 1.368,5 / 1.368,0 / 1.368,0 | 1.459,0 / 1.459,0 / 1.459,0 | 10 |
 | F18 | 14 / 14 / 14 | 14 / 14 / 14 | 1.588,5 / 1.618,1 / 1.644,8 | 1.642,5 / 1.662,8 / 1.681,0 | 10 |
 | F19 | 13 / 13 / 13 | 13 / 13 / 12 a 13 | 2.017,4 / 2.030,5 / 2.044,8 | 2.067,7 / 2.082,4 / 2.114,5 | 10 |
-| F20 | 6 / 6 / 6 | 6 / 6 / 6 | 3.759,3 / 3.759,0 / 3.753,0 | 3.775,0 / 3.775,2 / 3.769,0 | 10 |
 
 **Qué se ve.**
 
-- **Cajas extra.** Suben al juntar camiones. Medias de los 20 vuelos, heurístico base: 816,6 de a uno, 827,0 de a dos y 839,4 de a cuatro. Heurístico con mejora: 883,5, 895,6 y 905,3. Suben en 17 y 18 de los 20 vuelos con el heurístico base (de a dos y de a cuatro) y en 17 y 17 con el heurístico con mejora.
+- **Cajas extra.** Suben al juntar camiones. Medias de los 19 vuelos, heurístico base: 661,7 de a uno, 672,7 de a dos y 686,1 de a cuatro. Heurístico con mejora: 731,3, 744,1 y 754,5. Suben en 17 y 18 de los 19 vuelos con el heurístico base (de a dos y de a cuatro) y en 16 y 17 con el heurístico con mejora.
 - **PAG usadas.** Nunca suben (vuelos en los que la media sube: 0). Bajan en 3 y 3 vuelos con el heurístico base, y en 6 y 8 con el heurístico con mejora.
-- **El efecto es chico al lado del de la fase de mejora.** Planificar de a cuatro camiones con el heurístico base (839,4 cajas extra) deja menos que planificar de a uno con el heurístico con mejora (883,5).
+- **El efecto es chico al lado del de la fase de mejora.** Planificar de a cuatro camiones con el heurístico base (686,1 cajas extra) deja menos que planificar de a uno con el heurístico con mejora (731,3).
 
 ---
 
@@ -214,12 +212,11 @@ El plan completo se arma antes del primer camión y cada caja va al lugar que el
 | F17 | 16 / 16 | 1 / 1 | 4 a 5 / 5 | 8 / 16 | 8 / 16 |
 | F18 | 14 / 14 | 6 a 7 / 5 a 8 | 6 a 8 / 6 a 8 | 31 / 30 | 27 / 27 |
 | F19 | 13 / 13 | 5 a 6 / 5 a 6 | 5 a 6 / 5 a 6 | 13 / 19 | 13 / 19 |
-| F20 | 6 / 6 | 2 a 5 / 2 a 5 | 3 a 5 / 3 a 5 | 40 / 25 | 40 / 25 |
 
 **Qué se ve.**
 
 - **PAG del plan.** El plan del heurístico con mejora usa una PAG menos que el del base en 4 vuelos (F07, F08, F11 y F13).
-- **PAG en curso a la vez.** Hasta 16, en F14 y F16. Con los cuatro vuelos de calibración el máximo era 14. Planificando camión por camión, en los 20 vuelos y con un camión por poscosecha, el máximo de PAG abiertas entre camiones es 13 con el heurístico base y 13 con el heurístico con mejora y manifiesto.
+- **PAG en curso a la vez.** Hasta 16, en F14 y F16. Con los cuatro vuelos de calibración el máximo era 14. Planificando camión por camión, en los 19 vuelos y con un camión por poscosecha, el máximo de PAG abiertas entre camiones es 13 con el heurístico base y 13 con el heurístico con mejora y manifiesto.
 - **Cajas en espera.** Hasta 125 con el plan del heurístico base y hasta 235 con el del heurístico con mejora.
 - Cuántas PAG se pueden tener abiertas a la vez al final de la cinta era una pregunta para Elite que no se va a responder (`DECISIONES.md` 63; `PENDIENTES.md`, sección 3, pregunta 2). Queda como supuesto a declarar.
 
@@ -230,7 +227,7 @@ El plan completo se arma antes del primer camión y cada caja va al lugar que el
 Mauricio pidió una tabla de tiempos de cómputo (comentario 40 del feedback del D3). Los tiempos guardados en las corridas anteriores salieron de la copia de trabajo de Claude y no dicen en qué máquina. El 6-dic Mariano aceptó medirlos de nuevo en su computadora (`DECISIONES.md` 62).
 
 - **Máquina:** Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz. Las corridas se hicieron en el entorno Linux que la app de Claude usa en esa computadora: una máquina virtual con 4 procesadores, Linux-6.8.0-149-generic-x86_64-with-glibc2.35, Python 3.10.12. Un solo proceso, una corrida por vez.
-- **Qué se midió:** los 20 vuelos. Información completa con los dos heurísticos; por camiones (un camión por poscosecha, órdenes 0, 1 y 2) con el heurístico base y con el heurístico con mejora y manifiesto. Son 160 corridas.
+- **Qué se midió:** los 19 vuelos de la comparación (la medición se hizo con los 20 candidatos; F20 no entra en la tabla). Información completa con los dos heurísticos; por camiones (un camión por poscosecha, órdenes 0, 1 y 2) con el heurístico base y con el heurístico con mejora y manifiesto. Son 152 corridas.
 - **Qué mide:** el tiempo del planificador. No cuenta leer los datos ni las cajas extra, que se planifican después de completar el vuelo.
 - **Script y archivos:** `uld_planner/research/batches/timing.py`; `tiempos_maquina.jsonl` y `tiempos_maquina_info.json` en la misma carpeta.
 
@@ -238,28 +235,28 @@ Mauricio pidió una tabla de tiempos de cómputo (comentario 40 del feedback del
 
 | Llegada de la carga | Algoritmo | Corridas | Camiones por vuelo | Segundos de cálculo, vuelo entero: mediana (mínimo a máximo) | Segundos, camión más lento: mediana (máximo) |
 |---|---|---|---|---|---|
-| Información completa | Heurístico base | 20 | 1 | 0,08 (0,03 a 0,11) |  |
-| Información completa | Heurístico con mejora | 20 | 1 | 11,33 (1,19 a 22,20) |  |
-| Por camiones | Heurístico base | 60 | 2 a 22 | 0,13 (0,02 a 0,21) | 0,03 (0,07) |
-| Por camiones | Heurístico con mejora y manifiesto | 60 | 2 a 22 | 46,54 (1,32 a 85,32) | 6,40 (16,17) |
+| Información completa | Heurístico base | 19 | 1 | 0,08 (0,06 a 0,11) |  |
+| Información completa | Heurístico con mejora | 19 | 1 | 11,39 (4,96 a 22,20) |  |
+| Por camiones | Heurístico base | 57 | 2 a 22 | 0,14 (0,06 a 0,21) | 0,03 (0,07) |
+| Por camiones | Heurístico con mejora y manifiesto | 57 | 2 a 22 | 48,53 (7,95 a 85,32) | 6,45 (16,17) |
 
 **Qué se ve.**
 
 - El heurístico base tarda décimas de segundo por vuelo, con información completa y por camiones.
-- El heurístico con mejora y manifiesto, por camiones, tarda 46,5 segundos por vuelo de mediana (entre 1,3 y 85,3). Ese es el total del vuelo, repartido entre sus camiones: el camión más lento tarda 6,4 segundos de mediana y 16,2 como máximo.
+- El heurístico con mejora y manifiesto, por camiones, tarda 48,5 segundos por vuelo de mediana (entre 8,0 y 85,3). Ese es el total del vuelo, repartido entre sus camiones: el camión más lento tarda 6,5 segundos de mediana y 16,2 como máximo.
 - Los vuelos se llenan en un lapso de 2 a 6 horas (`DECISIONES.md` 29), así que entre un camión y el siguiente hay minutos. El cálculo no es lo que limita.
 - Es una máquina virtual dentro de la computadora, no el sistema operativo directo. En el Python de Windows de esa computadora no se midió.
 
 ---
 
-## 7. Arándanos por camiones en los 20 vuelos
+## 7. Arándanos por camiones en los 19 vuelos
 
 El supuesto es el del 3-dic, confirmado el 6-dic (`DECISIONES.md` 44 y 50): el arándano llega en un camión más, en cualquier momento de la ventana en la que llegan los camiones de flor. Toda la flor del vuelo va a bordo; se busca cuántos pallets completos entran. Un **caso** es un orden de llegada de los camiones de flor y una posición del camión de arándano entre ellos. Es el análisis de `claude/arandanos-vuelos-reales.md`, sección 5.2, que estaba hecho con C1 a C4.
 
 **Qué se corrió.**
 
-- **Heurístico base: todos los casos.** Todas las posiciones del camión de arándano y los 30 órdenes: 9.120 casos en 20 vuelos (33.457 corridas).
-- **Heurístico con mejora y manifiesto: dos casos por orden** (`DECISIONES.md` 64): el camión de arándano después de toda la flor, y una posición sorteada para ese orden. Estado: completo con dos casos por orden: los 30 órdenes en los 20 vuelos. Son 1.171 casos y 29,6 horas de cálculo, sumando los dos procesos que corrieron a la vez. Son menos de dos casos por orden porque en algunos órdenes la posición sorteada es la última. La grilla completa con este heurístico serían 9.120 casos; Claude la estimó en unas 78 horas de cálculo en dos núcleos y Mariano decidió no correrla.
+- **Heurístico base: todos los casos.** Todas las posiciones del camión de arándano y los 30 órdenes: 8.970 casos en 19 vuelos (33.157 corridas).
+- **Heurístico con mejora y manifiesto: dos casos por orden** (`DECISIONES.md` 64): el camión de arándano después de toda la flor, y una posición sorteada para ese orden. Estado: completo con dos casos por orden: los 30 órdenes en los 19 vuelos. Son 1.114 casos y 29,6 horas de cálculo, sumando los dos procesos que corrieron a la vez. Son menos de dos casos por orden porque en algunos órdenes la posición sorteada es la última. La grilla completa con este heurístico serían 8.970 casos en los 19 vuelos (9.120 con F20); con los 20 vuelos Claude la estimó en unas 78 horas de cálculo en dos núcleos y Mariano decidió no correrla.
 - **Script:** `uld_planner/research/blueberries/real_flights_trucks_together_20.py`; tablas con `real_flights_trucks_together_20_report.py`.
 
 **Cómo se busca el número con el heurístico base.** Primero se corre un pallet: eso dice cuántas PAG siguen vacías cuando llega el camión de arándano. Los pallets solo van a PAG vacías, hasta dos en cada una, así que no puede entrar más que el doble de esa cantidad. Desde ese tope (o desde el máximo con información completa más uno, si es menor) se baja de a un pallet hasta que entra. En la grilla completa de C1 a C4, que probó todos los números, esta búsqueda da el mismo resultado en los 1.740 casos (`real_flights_trucks_together_20.py check`).
@@ -287,15 +284,20 @@ El supuesto es el del 3-dic, confirmado el 6-dic (`DECISIONES.md` 44 y 50): el a
 | F17 | 2 | 28 | 12 | 28 | 53% de 90 | 12 (12); órdenes: 30 | 21 de 30 (21 de 30) | 1 / 51 / 0 | 2 |
 | F18 | 15 | 34 | 16 | 30 | 49% de 480 | 16 (16); órdenes: 30 | 17 de 30 (17 de 30) | 12 / 47 / 0 | 2 |
 | F19 | 10 | 39 | 18 | 38 | 37% de 330 | 18 (18); órdenes: 30 | 11 de 30 (11 de 30) | 8 / 50 / 0 | 2 |
+
+Fuera de la comparación por la regla de carga mínima: F20.
+
+| Vuelo | Camiones de flor | Máximo con información completa (heurístico base) | Heurístico base: entra en todos los casos | Heurístico base: entra si el arándano llega antes que toda la flor (N) | Heurístico base: casos en los que entran N o más | Con mejora y manifiesto, arándano después de toda la flor: entra en todos los órdenes probados (heurístico base en los mismos órdenes) | Con mejora y manifiesto, posición sorteada: órdenes en los que entran N o más (heurístico base en los mismos casos) | Casos en los que con mejora entra más / igual / menos que con el heurístico base | Mayor diferencia (pallets) |
+|---|---|---|---|---|---|---|---|---|---|
 | F20 | 4 | 44 | 32 | 44 | 20% de 150 | 32 (32); órdenes: 30 | 7 de 30 (7 de 30) | 0 / 57 / 0 | 0 |
 
 **Qué se ve.**
 
-- **Heurístico base.** Lo que entra en todos los casos es siempre lo que entra cuando el arándano llega después de toda la flor: los pallets solo pueden ir a las PAG que siguen vacías. N o más entra en entre 20% y 92% de los casos, según el vuelo: en 16 de los 20 vuelos, en más de la mitad de los casos. En los vuelos más vacíos N es alto, porque si el arándano llega primero casi todas las PAG están vacías, y baja mucho cuando llega más tarde.
-- **Heurístico con mejora y manifiesto.** En los 1.171 casos corridos entra más que con el heurístico base en 510, lo mismo en 661 y menos en 0. La diferencia más grande es de 3 pallets.
+- **Heurístico base.** Lo que entra en todos los casos es siempre lo que entra cuando el arándano llega después de toda la flor: los pallets solo pueden ir a las PAG que siguen vacías. N o más entra en entre 37% y 92% de los casos, según el vuelo: en 16 de los 19 vuelos, en más de la mitad de los casos. En los vuelos más vacíos N es alto, porque si el arándano llega primero casi todas las PAG están vacías, y baja mucho cuando llega más tarde.
+- **Heurístico con mejora y manifiesto.** En los 1.114 casos corridos entra más que con el heurístico base en 510, lo mismo en 604 y menos en 0. La diferencia más grande es de 3 pallets.
 - **El peor caso mejora en pocos vuelos.** Con el arándano después de toda la flor, lo que entra en todos los órdenes probados cambia en 4 vuelos: F05, 4 en vez de 2; F09, 6 en vez de 4; F15, 12 en vez de 10; F16, 12 en vez de 10.
-- **N o más, con una posición sorteada.** Con el heurístico con mejora y manifiesto entran N o más pallets en 471 de los 600 órdenes (78%); con el heurístico base, en los mismos casos, en 461 (77%). Sube en 7 vuelos (F02, F03, F08, F10, F11, F14 y F15) y no baja en ninguno. N es el del heurístico base en cada vuelo.
-- **Ese porcentaje no se compara con el de todos los casos.** Es una muestra de 30 casos por vuelo, y las posiciones sorteadas son las mismas fracciones de la ventana en los 20 vuelos, porque la posición depende solo del número de orden (función `drawn` de `real_flights_trucks_together.py`): lo que le toca a la muestra le toca a todos los vuelos a la vez. La posición media sorteada queda entre 0,45 y 0,47 de la ventana, según el vuelo (0,50 sería el medio). Con el heurístico base, que tiene los dos números, la muestra da N o más en 77% de los casos y todos los casos dan 70% (media de los 20 vuelos). La muestra queda por encima en 19 vuelos, igual en 1 y por debajo en 0; la diferencia es de 5,5 puntos de mediana y 16,7 como máximo (F17). El 78% del heurístico con mejora se lee contra el 77% del base en los mismos casos. Con todos los casos, el porcentaje del heurístico con mejora no está medido.
+- **N o más, con una posición sorteada.** Con el heurístico con mejora y manifiesto entran N o más pallets en 464 de los 570 órdenes (81%); con el heurístico base, en los mismos casos, en 454 (80%). Sube en 7 vuelos (F02, F03, F08, F10, F11, F14 y F15) y no baja en ninguno. N es el del heurístico base en cada vuelo.
+- **Ese porcentaje no se compara con el de todos los casos.** Es una muestra de 30 casos por vuelo, y las posiciones sorteadas son las mismas fracciones de la ventana en los 19 vuelos, porque la posición depende solo del número de orden (función `drawn` de `real_flights_trucks_together.py`): lo que le toca a la muestra le toca a todos los vuelos a la vez. La posición media sorteada queda entre 0,46 y 0,47 de la ventana, según el vuelo (0,50 sería el medio). Con el heurístico base, que tiene los dos números, la muestra da N o más en 80% de los casos y todos los casos dan 73% (media de los 19 vuelos). La muestra queda por encima en 18 vuelos, igual en 1 y por debajo en 0; la diferencia es de 5,6 puntos de mediana y 16,7 como máximo (F17). El 81% del heurístico con mejora se lee contra el 80% del base en los mismos casos. Con todos los casos, el porcentaje del heurístico con mejora no está medido.
 - **Lectura.** El momento en que llega el arándano mueve el resultado mucho más que el heurístico. Cómo llegaría es un supuesto que no se va a poder confirmar con Elite (`DECISIONES.md` 63).
 
 ---
@@ -304,8 +306,8 @@ El supuesto es el del 3-dic, confirmado el 6-dic (`DECISIONES.md` 44 y 50): el a
 
 **Se puede decir.**
 
-- Que lo que se había visto con cuatro vuelos se sostiene con 20: sin el manifiesto, el heurístico con mejora nunca usa más PAG que el base y carga más cajas extra; el manifiesto suma; el tamaño del camión y la espera mueven las cajas extra y casi no mueven las PAG.
-- Que los 16 vuelos nuevos no participaron del diseño ni del ajuste de los heurísticos.
+- Que lo que se había visto con cuatro vuelos se sostiene con 19: sin el manifiesto, el heurístico con mejora nunca usa más PAG que el base y carga más cajas extra; el manifiesto suma; el tamaño del camión y la espera mueven las cajas extra y casi no mueven las PAG.
+- Que los 15 vuelos nuevos de la comparación no participaron del diseño ni del ajuste de los heurísticos.
 - Cuánto tarda cada heurístico en una máquina descrita.
 
 **No se puede decir.**

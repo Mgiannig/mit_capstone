@@ -1,6 +1,8 @@
 # Tablas en castellano de las tres elecciones de las PAG combinadas (generadas por real_flights_choices_report.py; no editar a mano)
 
-## Z1. Máximo de pallets con cada alternativa, en los 20 vuelos
+Regla de carga mínima, agregada el 9-dic-2026 después de la primera corrida de los 20 vuelos candidatos del D3 (`claude/DECISIONES.md` 75; `claude/revision-f20.md`): entra a la comparación un vuelo con carga registrada de al menos el 50% del objetivo de CHW del avión. Queda fuera F20, que va aparte en la tabla Z3.
+
+## Z1. Máximo de pallets con cada alternativa, en los 19 vuelos
 
 | Vuelo | Base: pallets en el centro, nada encima, pallets primero | Pallets contra un costado (sin la regla del centro) | Flor primero y pallets en las PAG que queden vacías | Flor encima permitida, apilando como el heurístico base | Regla SPLIT, nada encima | Regla SPLIT, flor encima permitida |
 |---|---|---|---|---|---|---|
@@ -23,7 +25,6 @@
 | F17 | 28 | 22 | 12 | 29 | 28 | 29 |
 | F18 | 34 | 26 | 16 | 37 | 34 | 40 |
 | F19 | 39 | 32 | 18 | 44 | 40 | 44 |
-| F20 | 44 | 44 | 32 | 44 | 44 | 44 |
 
 ## Z2. Los cuatro vuelos de calibración: el plan con el máximo de cada alternativa
 
@@ -53,3 +54,9 @@
 | C4 | Flor encima permitida, apilando como el heurístico base | 18 | 9 | 1 | 90 | 60,9 | 60,9 | 0,96 |
 | C4 | Regla SPLIT, nada encima | 16 | 8 | 1 | 0 | 0,0 | 0,0 | 0,96 |
 | C4 | Regla SPLIT, flor encima permitida | 20 | 10 | 1 | 201 | 82,0 | 89,0 | 0,96 |
+
+## Z3. Fuera de la comparación por la regla de carga mínima: F20
+
+| Vuelo | Base: pallets en el centro, nada encima, pallets primero | Pallets contra un costado (sin la regla del centro) | Flor primero y pallets en las PAG que queden vacías | Flor encima permitida, apilando como el heurístico base | Regla SPLIT, nada encima | Regla SPLIT, flor encima permitida |
+|---|---|---|---|---|---|---|
+| F20 | 44 | 44 | 32 | 44 | 44 | 44 |

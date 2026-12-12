@@ -28,14 +28,16 @@ V0, V2 = "#257de0", "#f47230"          # two categorical hues, checked for color
 
 TEXT = {
     "es": {"title": "Volumen usado en las 22 posiciones de la cubierta principal",
-           "subtitle": "Los 20 vuelos elegibles del D3. Con el heurístico: lo que voló más las cajas extra que entran,\nmedia de {n} órdenes de llegada por camiones. Resultados preliminares; no son ahorros.",
+           "subtitle": "Los {m} vuelos de la comparación. Con el heurístico: lo que voló más las cajas extra que entran,\nmedia de {n} órdenes de llegada por camiones. Resultados preliminares; no son ahorros.",
            "real": "Vuelo real (sin heurístico)", "v0": "Heurístico base", "v2": "Heurístico con mejora y manifiesto",
            "x": "Volumen de las cajas sobre el volumen de las 22 posiciones", "note": "* Fuera del criterio 1 de la calibración del D3 (k_vol o k_weight fuera de 0,90 a 1,10).",
+           "out": "{codes} no entra: voló con menos del {share} del objetivo de CHW del avión (regla de carga mínima).",
            "dec": ","},
     "en": {"title": "Volume used in the 22 main deck positions",
-           "subtitle": "The 20 eligible flights of Delivery 3. With the heuristic: what flew plus the extra boxes that fit,\nmean of {n} truck arrival orders. Preliminary results; not savings.",
+           "subtitle": "The {m} flights of the comparison. With the heuristic: what flew plus the extra boxes that fit,\nmean of {n} truck arrival orders. Preliminary results; not savings.",
            "real": "Real flight (no heuristic)", "v0": "Base heuristic", "v2": "Heuristic with improvement and manifest",
            "x": "Volume of the boxes over the volume of the 22 positions", "note": "* Outside criterion 1 of the calibration of Delivery 3 (k_vol or k_weight outside 0.90 to 1.10).",
+           "out": "{codes} is left out: it flew with less than {share} of the chargeable weight target of the aircraft (rule of minimum load).",
            "dec": "."},
 }
 
@@ -58,9 +60,10 @@ def draw(d: dict, lang: str, out: Path) -> None:
         ax.scatter([v2], [yi - DODGE], s=42, marker="D", facecolor=V2, edgecolor="white", linewidth=1.0, zorder=5)
     ax.set_yticks(y)
     ax.set_yticklabels([f["id"] + (f" ({f['calibration_id']})" if f["calibration_id"] else "") + ("" if f["criterion1"] else " *") for f in flights], color=INK)
-    ax.set_xlim(20, 100)
-    ax.set_xticks(range(20, 101, 10))
-    ax.set_xticklabels([f"{v}%" for v in range(20, 101, 10)], color=INK2)
+    lo = 10 * int((100 * min(f["real_volume"] for f in flights) - 5) // 10)
+    ax.set_xlim(lo, 100)
+    ax.set_xticks(range(lo, 101, 10))
+    ax.set_xticklabels([f"{v}%" for v in range(lo, 101, 10)], color=INK2)
     ax.set_ylim(-0.8, len(flights) - 0.2)
     ax.set_xlabel(t["x"], color=INK2, labelpad=8)
     ax.grid(axis="x", color=GRID, lw=0.8, zorder=0)
@@ -74,9 +77,11 @@ def draw(d: dict, lang: str, out: Path) -> None:
                Line2D([], [], marker="D", ls="", markersize=6.5, markerfacecolor=V2, markeredgecolor="white", label=t["v2"])]
     fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.085, 0.905), ncol=3, frameon=False, labelcolor=INK, handletextpad=0.3, columnspacing=1.6, fontsize=9)
     fig.text(0.1, 0.975, t["title"], fontsize=12.5, fontweight="bold", color=INK, va="top")
-    fig.text(0.1, 0.947, t["subtitle"].format(n=d["orders"]), fontsize=8.6, color=INK2, va="top", linespacing=1.35)
-    fig.text(0.1, 0.012, t["note"], fontsize=8, color=INK2, va="bottom")
-    fig.subplots_adjust(left=0.135, right=0.965, top=0.865, bottom=0.1)
+    fig.text(0.1, 0.947, t["subtitle"].format(n=d["orders"], m=len(flights)), fontsize=8.6, color=INK2, va="top", linespacing=1.35)
+    left_out = d.get("rule", {}).get("left_out", [])
+    note = t["note"] + ("\n" + t["out"].format(codes=", ".join(left_out), share=f"{d['rule']['min_share']:.0%}") if left_out else "")
+    fig.text(0.1, 0.012, note, fontsize=8, color=INK2, va="bottom", linespacing=1.35)
+    fig.subplots_adjust(left=0.135, right=0.965, top=0.865, bottom=0.12 if left_out else 0.1)
     fig.savefig(out, facecolor="white")
     plt.close(fig)
 

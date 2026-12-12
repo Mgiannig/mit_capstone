@@ -79,10 +79,11 @@ Volumen usado sobre el de las 22 posiciones, con las cajas extra. Entre parénte
 | F17 * | 0,0% | 92,38% | 92,38% | 63,0% | 91,38% (98,9%) | 92,38% (100,0%) | 91,39% (98,9%) | 92,38% (100,0%) |
 | F18 * | 12,6% | 93,35% | 95,62% | 57,7% | 92,84% (97,1%) | 93,19% (97,5%) | 91,99% (96,2%) | 93,02% (97,3%) |
 | F19 | 4,8% | 93,18% | 94,03% | 50,8% | 92,64% (98,5%) | 93,15% (99,1%) | 92,11% (98,0%) | 92,87% (98,8%) |
-| F20 * | 0,2% | 93,23% | 93,25% | 25,0% | 92,91% (99,6%) | 93,15% (99,9%) | 93,00% (99,7%) | 93,22% (100,0%) |
-| **Porcentaje del techo: mínimo, media y máximo de los 20 vuelos** | | | | | 96,9%, 98,5% y 99,7% | 97,5%, 99,3% y 100,0% | 95,9%, 97,7% y 99,7% | 97,0%, 99,0% y 100,0% |
+| **Porcentaje del techo: mínimo, media y máximo de los 19 vuelos** | | | | | 96,9%, 98,4% y 99,7% | 97,5%, 99,2% y 100,0% | 95,9%, 97,5% y 98,9% | 97,0%, 98,9% y 100,0% |
 
 \* Vuelo fuera del criterio 1 de la calibración del D3.
+
+Fuera de la comparación por la regla de carga mínima (`research/batches/flight_set.py`; `claude/DECISIONES.md` 75), F20: techo 93,25%; vuelo real 25,0%; heurístico base con información completa 92,91% (99,6% del techo); heurístico con mejora con información completa 93,15% (99,9% del techo); heurístico base por camiones 93,00% (99,7% del techo); heurístico con mejora y manifiesto por camiones 93,22% (100,0% del techo). No entra en la fila de resumen.
 
 Comprobación del techo con el modelo exacto: 80 modelos de una fila (las medidas de cada vuelo, con 0, 1, 3 y 12 cajas T); el óptimo es igual al techo de una fila en 80 y no quedó probado en 0.
 

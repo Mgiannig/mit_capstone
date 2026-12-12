@@ -1,4 +1,4 @@
-Blueberry pallets by trucks on the 20 flights, the blueberries arriving in one more truck. Base heuristic: every case of 20 flights (9120 cases, 33457 runs). Heuristic with improvement and manifest: two cases per arrival order (1171 cases, 29.6 hours of computing); it fits more than the base heuristic in 510, the same in 661 and fewer in 0. A case is an arrival order of the flower trucks and a position of the blueberry truck. Preliminary results.
+Blueberry pallets by trucks on 19 of the 20 candidate flights, the blueberries arriving in one more truck. Base heuristic: every case of 19 flights (8970 cases, 33157 runs). Heuristic with improvement and manifest: two cases per arrival order (1114 cases, 29.6 hours of computing); it fits more than the base heuristic in 510, the same in 604 and fewer in 0. A case is an arrival order of the flower trucks and a position of the blueberry truck. Rule of minimum load, added on 9 December 2026 after the first run of the 20 candidate flights of Delivery 3: a flight enters the comparison with a recorded load of at least 50% of the chargeable weight target of the aircraft. It leaves out F20, shown apart at the end. Preliminary results.
 
 | Flight | Flower trucks | Maximum with full information (base heuristic) | Base heuristic: fits in every case | Base heuristic: fits when the blueberries arrive before every flower truck (N) | Base heuristic: cases in which N or more fit | With improvement and manifest, blueberries after every flower truck: fits in every order tried (base heuristic in the same orders) | With improvement and manifest, drawn position: orders in which N or more fit (base heuristic in the same cases) | Cases in which improvement fits more / the same / fewer than the base heuristic | Largest difference (pallets) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -21,4 +21,9 @@ Blueberry pallets by trucks on the 20 flights, the blueberries arriving in one m
 | F17 | 2 | 28 | 12 | 28 | 53% of 90 | 12 (12); orders: 30 | 21 of 30 (21 of 30) | 1 / 51 / 0 | 2 |
 | F18 | 15 | 34 | 16 | 30 | 49% of 480 | 16 (16); orders: 30 | 17 of 30 (17 of 30) | 12 / 47 / 0 | 2 |
 | F19 | 10 | 39 | 18 | 38 | 37% of 330 | 18 (18); orders: 30 | 11 of 30 (11 of 30) | 8 / 50 / 0 | 2 |
+
+Left out of the comparison by the rule of minimum load: F20.
+
+| Flight | Flower trucks | Maximum with full information (base heuristic) | Base heuristic: fits in every case | Base heuristic: fits when the blueberries arrive before every flower truck (N) | Base heuristic: cases in which N or more fit | With improvement and manifest, blueberries after every flower truck: fits in every order tried (base heuristic in the same orders) | With improvement and manifest, drawn position: orders in which N or more fit (base heuristic in the same cases) | Cases in which improvement fits more / the same / fewer than the base heuristic | Largest difference (pallets) |
+|---|---|---|---|---|---|---|---|---|---|
 | F20 | 4 | 44 | 32 | 44 | 20% of 150 | 32 (32); orders: 30 | 7 of 30 (7 of 30) | 0 / 57 / 0 | 0 |

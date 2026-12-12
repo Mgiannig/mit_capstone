@@ -1,6 +1,8 @@
-# Tablas en castellano de la comparación de la entrega final en los 20 vuelos (generadas por final20_report.py; no editar a mano)
+# Tablas en castellano de la comparación de la entrega final en los 19 vuelos (generadas por final20_report.py; no editar a mano)
 
-## N1. Los 20 vuelos
+Regla de carga mínima, agregada el 9-dic-2026 después de la primera corrida de los 20 vuelos candidatos del D3 (`claude/DECISIONES.md` 75; `claude/revision-f20.md`): entra a la comparación un vuelo con carga registrada de al menos el 50% del objetivo de CHW del avión. Queda fuera F20, que va aparte en la tabla N7. Los archivos conservan `_20` en el nombre: son los 20 candidatos del D3.
+
+## N1. Los 19 vuelos
 
 | Vuelo | Fecha | Grupo en el D3 | Carga del avión sobre el objetivo (CHW) | Cajas en las 22 posiciones | Volumen que usó el vuelo real | Posiciones equivalentes por peso | k_vol | k_weight | Dentro del criterio 1 | Camiones | Cajas por camión: mediana (mínimo a máximo) | Órdenes de llegada distintos entre los sorteados |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -23,9 +25,8 @@
 | F17 | 2026-04-14 | Elegible, no seleccionado | 68,4% | 3.691 | 63,0% | 15,05 | 0,816 | 0,884 | no | 2 | 1.846 (1 a 3.690) | 2 |
 | F18 | 2026-02-02 | Elegible, no seleccionado | 62,6% | 3.311 | 57,7% | 13,78 | 1,094 | 1,126 | no | 15 | 161 (5 a 829) | 30 |
 | F19 | 2026-03-28 | Elegible, no seleccionado | 55,2% | 3.132 | 50,8% | 12,14 | 0,997 | 1,040 | sí | 10 | 168 (2 a 1.630) | 30 |
-| F20 | 2026-04-30 | Elegible, no seleccionado | 28,3% | 1.435 | 25,0% | 5,97 | 0,991 | 1,160 | no | 4 | 363 (42 a 667) | 18 |
 
-## N2. Comparación de la entrega final en los 20 vuelos
+## N2. Comparación de la entrega final en los 19 vuelos
 
 | Vuelo | Sin heurístico (vuelo real): volumen usado | Heurístico base: PAG usadas para lo que voló | Heurístico con mejora: PAG usadas para lo que voló | Heurístico base: cajas extra que entran (media) | Heurístico con mejora: cajas extra que entran (media) | Heurístico base: volumen usado (media) | Heurístico con mejora: volumen usado (media) | Heurístico base: ganancia sobre el vuelo real (puntos, media) | Heurístico con mejora: ganancia sobre el vuelo real (puntos, media) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -48,19 +49,18 @@
 | F17 | 63,0% | 16 en las 30 | 16 en las 30 | 1.368 | 1.459 | 91,4% | 92,4% | 21,8 | 22,6 |
 | F18 | 57,7% | 14 en las 30 | 14 en las 30 | 1.589 | 1.671 | 92,0% | 93,0% | 26,4 | 27,2 |
 | F19 | 50,8% | 13 en las 30 | 13 en las 30 | 2.017 | 2.088 | 92,1% | 92,9% | 31,7 | 32,3 |
-| F20 | 25,0% | 6 en las 30 | 6 en las 30 | 3.760 | 3.777 | 93,0% | 93,2% | 52,3 | 52,4 |
 
 ## N3. Resumen por grupo de vuelos
 
 | Grupo | Vuelos | Volumen que usó el vuelo real (mínimo a máximo) | Heurístico base: ganancia en puntos, media de los vuelos (mínimo a máximo) | Heurístico con mejora: ganancia en puntos, media de los vuelos (mínimo a máximo) | Vuelos en que el heurístico con mejora gana más que el heurístico base | Órdenes en que el heurístico con mejora usa menos PAG | Órdenes en que usa más PAG | Órdenes en que deja entrar más cajas extra | Órdenes en total |
 |---|---|---|---|---|---|---|---|---|---|
-| Los 20 vuelos | 20 | 25,0% a 85,5% | 14,6 (3,7 a 52,3) | 15,5 (4,3 a 52,4) | 20 de 20 | 151 | 0 | 600 | 600 |
+| Los 19 vuelos | 19 | 50,8% a 85,5% | 12,6 (3,7 a 31,7) | 13,6 (4,3 a 32,3) | 19 de 19 | 151 | 0 | 570 | 570 |
 | Los 14 dentro del criterio 1 | 14 | 50,8% a 85,5% | 10,4 (3,7 a 31,7) | 11,4 (4,3 a 32,3) | 14 de 14 | 133 | 0 | 420 | 420 |
 | Los 4 de calibración | 4 | 75,3% a 85,5% | 7,7 (3,7 a 12,0) | 8,6 (4,3 a 13,0) | 4 de 4 | 64 | 0 | 120 | 120 |
-| Los 16 que no eran de calibración | 16 | 25,0% a 84,6% | 16,3 (4,4 a 52,3) | 17,3 (5,1 a 52,4) | 16 de 16 | 87 | 0 | 480 | 480 |
-| De esos 16, los 10 dentro del criterio 1 | 10 | 50,8% a 84,6% | 11,5 (4,4 a 31,7) | 12,6 (5,1 a 32,3) | 10 de 10 | 69 | 0 | 300 | 300 |
+| Los 15 que no eran de calibración | 15 | 50,8% a 84,6% | 13,9 (4,4 a 31,7) | 14,9 (5,1 a 32,3) | 15 de 15 | 87 | 0 | 450 | 450 |
+| De esos 15, los 10 dentro del criterio 1 | 10 | 50,8% a 84,6% | 11,5 (4,4 a 31,7) | 12,6 (5,1 a 32,3) | 10 de 10 | 69 | 0 | 300 | 300 |
 
-## N4. Los criterios de la calibración del D3 en los 20 vuelos
+## N4. Los criterios de la calibración del D3 en los 19 vuelos
 
 | Vuelo | Criterio 1: k_vol y k_weight entre 0,90 y 1,10 | Criterio 2: carga todo lo que voló | PAG usadas (heurístico base, información completa) | Posiciones equivalentes más una | Criterio 3: no usa más PAG que eso | Ganancia (puntos) | Criterio 4: ganancia entre 0 y 15 puntos | Heurístico con mejora con información completa: PAG usadas | Ídem: ganancia (puntos) | Por camiones, heurístico base: órdenes que cumplen el criterio 3 | Por camiones, heurístico con mejora: órdenes que cumplen el criterio 3 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -83,7 +83,6 @@
 | F17 | no cumple | cumple | 16 | 16,05 | cumple | 21,8 | no cumple | 16 | 22,6 | 30 de 30 | 30 de 30 |
 | F18 | no cumple | cumple | 14 | 14,78 | cumple | 27,0 | no cumple | 14 | 27,3 | 30 de 30 | 30 de 30 |
 | F19 | cumple | cumple | 13 | 13,14 | cumple | 32,2 | no cumple | 13 | 32,5 | 30 de 30 | 30 de 30 |
-| F20 | no cumple | cumple | 6 | 6,97 | cumple | 52,2 | no cumple | 6 | 52,4 | 30 de 30 | 30 de 30 |
 
 ## N5. Detalle por vuelo y alternativa
 
@@ -127,28 +126,42 @@
 | F18 | Heurístico con mejora y manifiesto, por camiones | 14 en las 30 | 1.671 (1.655 a 1.684) | 93,0% (92,8% a 93,2%) | 27,2 (27,0 a 27,3) | 3.410 (3.322) | el espacio en las 30 | 0,63 | 18,7 |
 | F19 | Heurístico base, por camiones | 13 en las 30 | 2.017 (1.998 a 2.046) | 92,1% (91,9% a 92,4%) | 31,7 (31,6 a 32,0) | 4.368 (4.226) | el espacio en las 30 | 0,90 | 0,1 |
 | F19 | Heurístico con mejora y manifiesto, por camiones | 13 en las 30 | 2.088 (2.057 a 2.110) | 92,9% (92,6% a 93,1%) | 32,3 (32,1 a 32,5) | 4.041 (3.960) | el espacio en las 30 | 0,13 | 8,8 |
-| F20 | Heurístico base, por camiones | 6 en las 30 | 3.760 (3.752 a 3.767) | 93,0% (92,9% a 93,1%) | 52,3 (52,2 a 52,3) | 3.150 (3.107) | el espacio en las 30 | 0,90 | 0,0 |
-| F20 | Heurístico con mejora y manifiesto, por camiones | 6 en las 30 | 3.777 (3.760 a 3.783) | 93,2% (93,0% a 93,2%) | 52,4 (52,3 a 52,5) | 3.043 (3.027) | el espacio en las 30 | 0,90 | 0,9 |
 
-## N6. Lo que se dijo con cuatro vuelos, en los otros 16
+## N6. Lo que se dijo con cuatro vuelos, en los otros 15
 
-| Medida | Los 4 de calibración | Los 16 que no eran de calibración | Los 20 | Los 14 dentro del criterio 1 |
+| Medida | Los 4 de calibración | Los 15 que no eran de calibración | Los 19 vuelos | Los 14 dentro del criterio 1 |
 |---|---|---|---|---|
-| Órdenes de llegada corridos, por heurístico | 120 | 480 | 600 | 420 |
-| Órdenes en que el heurístico base carga todo lo que voló | 120 de 120 | 480 de 480 | 600 de 600 | 420 de 420 |
-| Órdenes en que el heurístico con mejora carga todo lo que voló | 120 de 120 | 480 de 480 | 600 de 600 | 420 de 420 |
-| Órdenes en que el heurístico con mejora usa más PAG que el heurístico base | 0 de 120 | 0 de 480 | 0 de 600 | 0 de 420 |
-| Órdenes en que el heurístico con mejora usa menos PAG que el heurístico base | 64 de 120 | 87 de 480 | 151 de 600 | 133 de 420 |
-| Vuelos en que eso pasa en algún orden | 3 de 4 | 7 de 16 | 10 de 20 | 7 de 14 |
-| Órdenes en que el heurístico con mejora deja entrar más cajas extra que el heurístico base | 120 de 120 | 480 de 480 | 600 de 600 | 420 de 420 |
-| Cajas extra de más con el heurístico con mejora, por orden: media (mínimo a máximo) | 73 (7 a 132) | 85 (7 a 183) | 83 (7 a 183) | 82 (7 a 160) |
-| Volumen usado con el heurístico base, por vuelo: mínimo a máximo | 90,2% a 92,5% | 89,2% a 93,0% | 89,2% a 93,0% | 89,2% a 92,5% |
-| Volumen usado con el heurístico con mejora, por vuelo: mínimo a máximo | 91,1% a 93,4% | 90,5% a 93,2% | 90,5% a 93,4% | 90,7% a 93,4% |
-| Ganancia del heurístico con mejora por encima del heurístico base, en puntos, por vuelo: media (mínimo a máximo) | 0,90 (0,66 a 1,20) | 0,96 (0,17 a 1,66) | 0,95 (0,17 a 1,66) | 1,03 (0,59 a 1,66) |
-| Vuelos en que el heurístico con mejora gana más que el heurístico base | 4 de 4 | 16 de 16 | 20 de 20 | 14 de 14 |
-| Heurístico base por camiones contra heurístico base con información completa, en puntos, por vuelo: media (mínimo a máximo) | -0,69 (-0,81 a -0,60) | -0,58 (-0,90 a 0,07) | -0,60 (-0,90 a 0,07) | -0,68 (-0,90 a -0,26) |
-| Heurístico con mejora por camiones contra heurístico base con información completa, en puntos, por vuelo: media (mínimo a máximo) | 0,21 (0,06 a 0,45) | 0,38 (0,05 a 0,84) | 0,34 (0,05 a 0,84) | 0,35 (0,06 a 0,84) |
-| Órdenes en que el heurístico base por camiones usa más PAG que con información completa | 60 de 120 | 78 de 480 | 138 de 600 | 120 de 420 |
-| Órdenes en que el heurístico con mejora por camiones usa más PAG que el heurístico con mejora con información completa | 26 de 120 | 81 de 480 | 107 de 600 | 107 de 420 |
-| Qué frenó las cajas extra, heurístico base | el espacio en 120 | el espacio en 480 | el espacio en 600 | el espacio en 420 |
-| Qué frenó las cajas extra, heurístico con mejora | el espacio en 120 | el espacio en 480 | el espacio en 600 | el espacio en 420 |
+| Órdenes de llegada corridos, por heurístico | 120 | 450 | 570 | 420 |
+| Órdenes en que el heurístico base carga todo lo que voló | 120 de 120 | 450 de 450 | 570 de 570 | 420 de 420 |
+| Órdenes en que el heurístico con mejora carga todo lo que voló | 120 de 120 | 450 de 450 | 570 de 570 | 420 de 420 |
+| Órdenes en que el heurístico con mejora usa más PAG que el heurístico base | 0 de 120 | 0 de 450 | 0 de 570 | 0 de 420 |
+| Órdenes en que el heurístico con mejora usa menos PAG que el heurístico base | 64 de 120 | 87 de 450 | 151 de 570 | 133 de 420 |
+| Vuelos en que eso pasa en algún orden | 3 de 4 | 7 de 15 | 10 de 19 | 7 de 14 |
+| Órdenes en que el heurístico con mejora deja entrar más cajas extra que el heurístico base | 120 de 120 | 450 de 450 | 570 de 570 | 420 de 420 |
+| Cajas extra de más con el heurístico con mejora, por orden: media (mínimo a máximo) | 73 (7 a 132) | 90 (11 a 183) | 86 (7 a 183) | 82 (7 a 160) |
+| Volumen usado con el heurístico base, por vuelo: mínimo a máximo | 90,2% a 92,5% | 89,2% a 92,1% | 89,2% a 92,5% | 89,2% a 92,5% |
+| Volumen usado con el heurístico con mejora, por vuelo: mínimo a máximo | 91,1% a 93,4% | 90,5% a 93,0% | 90,5% a 93,4% | 90,7% a 93,4% |
+| Ganancia del heurístico con mejora por encima del heurístico base, en puntos, por vuelo: media (mínimo a máximo) | 0,90 (0,66 a 1,20) | 1,01 (0,59 a 1,66) | 0,99 (0,59 a 1,66) | 1,03 (0,59 a 1,66) |
+| Vuelos en que el heurístico con mejora gana más que el heurístico base | 4 de 4 | 15 de 15 | 19 de 19 | 14 de 14 |
+| Heurístico base por camiones contra heurístico base con información completa, en puntos, por vuelo: media (mínimo a máximo) | -0,69 (-0,81 a -0,60) | -0,63 (-0,90 a 0,01) | -0,64 (-0,90 a 0,01) | -0,68 (-0,90 a -0,26) |
+| Heurístico con mejora por camiones contra heurístico base con información completa, en puntos, por vuelo: media (mínimo a máximo) | 0,21 (0,06 a 0,45) | 0,39 (0,05 a 0,84) | 0,35 (0,05 a 0,84) | 0,35 (0,06 a 0,84) |
+| Órdenes en que el heurístico base por camiones usa más PAG que con información completa | 60 de 120 | 78 de 450 | 138 de 570 | 120 de 420 |
+| Órdenes en que el heurístico con mejora por camiones usa más PAG que el heurístico con mejora con información completa | 26 de 120 | 81 de 450 | 107 de 570 | 107 de 420 |
+| Qué frenó las cajas extra, heurístico base | el espacio en 120 | el espacio en 450 | el espacio en 570 | el espacio en 420 |
+| Qué frenó las cajas extra, heurístico con mejora | el espacio en 120 | el espacio en 450 | el espacio en 570 | el espacio en 420 |
+
+## N7. Fuera de la comparación por la regla de carga mínima: F20
+
+No entra en ningún resumen de las tablas N3 y N6. Sus corridas guardadas no cambiaron.
+
+| Vuelo | Fecha | Grupo en el D3 | Carga del avión sobre el objetivo (CHW) | Cajas en las 22 posiciones | Volumen que usó el vuelo real | Posiciones equivalentes por peso | k_vol | k_weight | Dentro del criterio 1 | Camiones | Cajas por camión: mediana (mínimo a máximo) | Órdenes de llegada distintos entre los sorteados |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| F20 | 2026-04-30 | Elegible, no seleccionado | 28,3% | 1.435 | 25,0% | 5,97 | 0,991 | 1,160 | no | 4 | 363 (42 a 667) | 18 |
+
+| Vuelo | Sin heurístico (vuelo real): volumen usado | Heurístico base: PAG usadas para lo que voló | Heurístico con mejora: PAG usadas para lo que voló | Heurístico base: cajas extra que entran (media) | Heurístico con mejora: cajas extra que entran (media) | Heurístico base: volumen usado (media) | Heurístico con mejora: volumen usado (media) | Heurístico base: ganancia sobre el vuelo real (puntos, media) | Heurístico con mejora: ganancia sobre el vuelo real (puntos, media) |
+|---|---|---|---|---|---|---|---|---|---|
+| F20 | 25,0% | 6 en las 30 | 6 en las 30 | 3.760 | 3.777 | 93,0% | 93,2% | 52,3 | 52,4 |
+
+| Vuelo | Criterio 1: k_vol y k_weight entre 0,90 y 1,10 | Criterio 2: carga todo lo que voló | PAG usadas (heurístico base, información completa) | Posiciones equivalentes más una | Criterio 3: no usa más PAG que eso | Ganancia (puntos) | Criterio 4: ganancia entre 0 y 15 puntos | Heurístico con mejora con información completa: PAG usadas | Ídem: ganancia (puntos) | Por camiones, heurístico base: órdenes que cumplen el criterio 3 | Por camiones, heurístico con mejora: órdenes que cumplen el criterio 3 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| F20 | no cumple | cumple | 6 | 6,97 | cumple | 52,2 | no cumple | 6 | 52,4 | 30 de 30 | 30 de 30 |

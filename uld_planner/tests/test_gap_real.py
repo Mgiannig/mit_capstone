@@ -60,7 +60,8 @@ def test_ceiling_of_a_flight_is_never_below_what_was_loaded():
     if not gap_flights.DEMAND20.exists() or not gap_flights.SUMMARY20.exists():
         pytest.skip("the runs of the 20 flights are not here")
     out = gap_flights.bound()
-    assert len(out["flights"]) == 20
-    for f, d in out["flights"].items():
+    every = {**out["flights"], **out["left_out"]}          # the 20 candidate flights; the rule of minimum load leaves F20 out of the summaries
+    assert len(every) == 20 and list(out["left_out"]) == ["F20"]
+    for f, d in every.items():
         assert d["above_ceiling"] == [], f
         assert d["module_share"] <= d["ceiling_share"] <= 1.0

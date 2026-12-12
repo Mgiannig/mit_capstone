@@ -69,10 +69,14 @@ def main() -> int:
     fl, one, table = load()
     t = records(fl, one, table)
     f20 = t[t.id == OUT_ID].iloc[0]
-    fin = json.loads((HERE / "resumen_final_20.json").read_text(encoding="utf8"))["flights"]
-    extra = json.loads((HERE / "resumen_extra_20.json").read_text(encoding="utf8"))["flights"]
-    berries = json.loads((HERE.parent / "blueberries" / "resumen_20.json").read_text(encoding="utf8"))["flights"]
-    trucks = json.loads((HERE.parent / "blueberries" / "resumen_camiones_juntos_20.json").read_text(encoding="utf8"))["flights"]
+    fin = json.loads((HERE / "resumen_final_20.json").read_text(encoding="utf8"))
+    fin = {**fin["flights"], **fin.get("left_out", {})}          # the 20 candidate flights: those in the comparison and the one left out
+    extra = json.loads((HERE / "resumen_extra_20.json").read_text(encoding="utf8"))
+    extra = {**extra["flights"], **extra.get("left_out", {})}
+    berries = json.loads((HERE.parent / "blueberries" / "resumen_20.json").read_text(encoding="utf8"))
+    berries = berries["flights"] + berries.get("left_out", [])
+    trucks = json.loads((HERE.parent / "blueberries" / "resumen_camiones_juntos_20.json").read_text(encoding="utf8"))
+    trucks = {**trucks["flights"], **trucks.get("left_out", {})}
     target = float(table.chw_kg.iloc[0] / table.share_of_767_target.iloc[0])
 
     L = ["# Revisión del vuelo F20 (generado por review_f20.py; no editar a mano)", "",
@@ -158,6 +162,15 @@ def main() -> int:
           f"- En {OUT_ID} los dos heurísticos usan las mismas PAG en los 30 órdenes sorteados ({x['distinct_orders']} distintos, con {x['trucks']} camiones): "
           f"{', '.join(f'{k} en {v}' for k, v in x['trucks_summary']['v0']['contours'].items())} con el base y "
           f"{', '.join(f'{k} en {v}' for k, v in x['trucks_summary']['v2m']['contours'].items())} con el de mejora."]
+    L += ["", "## R4. Cuánto mueve cada vuelo las medias (heurístico base, por camiones)", "",
+          "Cada fila dice cómo quedan las medias si se saca solo ese vuelo de los 20.", "",
+          "| Vuelo | Carga sobre el objetivo del avión | Volumen que usó el vuelo real | Camiones | Dentro del criterio 1 | Ganancia (puntos) | Cajas extra sobre lo que voló | Ganancia media de los otros 19 | Cajas extra medias de los otros 19 |",
+          "|---|---|---|---|---|---|---|---|---|"]
+    for i in ids:
+        others = [k for k in ids if k != i]
+        L.append(f"| {i} | {pct(fin[i]['share'])}% | {pct(fin[i]['real_volume'])}% | {fin[i]['trucks']} | {'sí' if fin[i]['criterion1'] else 'no'} | {es(tr(i, 'v0', 'gain'))} | "
+                 f"{es(100 * tr(i, 'v0', 'extra') / fin[i]['boxes'], 0)}% | {es(st.mean(tr(k, 'v0', 'gain') for k in others))} | {es(st.mean(tr(k, 'v0', 'extra') for k in others), 0)} |")
+    L += ["", f"- Con los 20 vuelos: ganancia media {es(st.mean(tr(k, 'v0', 'gain') for k in ids))} puntos y {es(st.mean(tr(k, 'v0', 'extra') for k in ids), 0)} cajas extra de media."]
     OUT.write_text("\n".join(L) + "\n", encoding="utf8")
     print("written", OUT.name, "|", OUT_ID, f20.code, f20.date, "| departures", [(stamp(a), n, round(c)) for a, n, c in f20.by_dep], "| span", round(f20.span_h, 1), "h | by gross", f20.by_gross)
     return 0

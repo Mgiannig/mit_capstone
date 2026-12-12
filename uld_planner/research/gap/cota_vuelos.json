@@ -1824,7 +1824,9 @@
     "improvement_manifest_trucks_max": 0.9896590102398113
    },
    "above_ceiling": []
-  },
+  }
+ },
+ "left_out": {
   "F20": {
    "calibration_id": null,
    "criterion1": false,
